@@ -1,0 +1,80 @@
+{
+  "category": "anchors",
+  "$comment": "Anchor plates (art doc §3.4): picked once, then passed as style references to every production call. Written to assets/anchors/, not public/.",
+  "defaults": {
+    "format": "webp",
+    "suffix": "default",
+    "refs": [],
+    "claude": {
+      "skip": "Anchor plates are style references for photographic image models (such as Codex). The claude provider draws flat vector prints and passes the art direction in text, so it does not need them."
+    }
+  },
+  "assets": [
+    {
+      "name": "palette-card",
+      "aspect": "1:1",
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "png",
+      "suffix": "none",
+      "prompt": "Flat palette swatch card of the Mirazh palette, 70/20/10 proportion of neutrals, pastels and accents.",
+      "procedural": {
+        "kind": "paletteCard",
+        "only": true
+      },
+      "finish": {
+        "palettePull": 0,
+        "grain": 0.01,
+        "pullShadowsToTeal": 0
+      }
+    },
+    {
+      "name": "seabed-ship",
+      "aspect": "3:2",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "A rusted cargo ship sitting upright on a dried white salt-crusted seabed, far from any water, telephoto lens from 400 metres, late afternoon sun at a low angle, long shadow across the salt, a pale pink brine pool in the foreground, dead-level horizon with heat haze, empty pale sky."
+    },
+    {
+      "name": "tower-mural",
+      "aspect": "2:3",
+      "size": [
+        1024,
+        1536
+      ],
+      "prompt": "A 16-storey prefabricated concrete housing block photographed from across a wide empty road, its entire blank end wall covered by a monumental mosaic mural of a stylised diver among geometric fish in cobalt blue, sulfur yellow and mint, low raking sun, laundry on balconies, a few 1970s three-box cars parked in front, telephoto compression."
+    },
+    {
+      "name": "port-crane",
+      "aspect": "3:2",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "Detail of a sulfur-yellow port gantry crane leg and a row of iron bollards on an old quay that now ends in dry sand, a crisp white salt line one metre above head height runs across the steel, the concrete and every bollard at the same level, hard white noon light, short teal shadows."
+    },
+    {
+      "name": "sanatorium-terrace",
+      "aspect": "3:2",
+      "size": [
+        1536,
+        1024
+      ],
+      "prompt": "A white stepped modernist sanatorium of concrete terraces on a hillside, mint-green balcony panels, sun-rotted canvas awnings, cypress trees, looking out over a vast white salt flat where a bay used to be, a concrete pier ending in sand, late afternoon light."
+    },
+    {
+      "name": "studio-portrait",
+      "aspect": "4:5",
+      "size": [
+        1024,
+        1280
+      ],
+      "suffix": "portrait",
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A dock worker in his forties, flat cap, weathered face, direct calm gaze, plain painted backdrop in sanatorium mint. Head and shoulders."
+    }
+  ]
+}

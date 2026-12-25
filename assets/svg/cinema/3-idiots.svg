@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536">
+<defs>
+<clipPath id="pic"><rect x="24" y="24" width="976" height="1056"/></clipPath>
+<pattern id="dOx" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="4" fill="#A6452A"/></pattern>
+<pattern id="dTeal" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.4" fill="#2F4A52"/></pattern>
+<pattern id="dBand" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="3" fill="#2F4A52"/></pattern>
+<pattern id="dApr" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2" fill="#A6452A"/></pattern>
+<pattern id="dSul" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.6" fill="#E8A77C"/></pattern>
+<mask id="vg"><rect x="0" y="0" width="1024" height="1536" fill="#FFFFFF"/><circle cx="600" cy="520" r="520" fill="#000000"/></mask>
+<polygon id="star" points="0,-20 4.7,-6.5 19,-6.2 7.6,2.5 11.8,16.2 0,8 -11.8,16.2 -7.6,2.5 -19,-6.2 -4.7,-6.5"/>
+<rect id="cf" x="-8" y="-3.5" width="16" height="7"/>
+<path id="arch" d="M0,952 V884 A22,22 0 0 1 44,884 V952 Z"/>
+<g id="page"><polygon points="-30,-40 18,-40 30,-28 30,40 -30,40" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="3"/><polygon points="18,-40 18,-28 30,-28" fill="#CFC6B4" stroke="#1B1D1F" stroke-width="3"/></g>
+<g id="ttl" fill="none" stroke-linejoin="miter" stroke-miterlimit="6">
+<path d="M86,1156 L274,1156 L168,1272 C250,1262 290,1310 288,1350 C286,1405 240,1430 186,1430 C140,1430 104,1414 80,1390" stroke-linecap="square"/>
+<path d="M362,1200 V1410" transform="translate(0,-10) rotate(-3 362 1305)" stroke-linecap="square"/>
+<path d="M404,1200 V1410 H430 C480,1410 486,1360 486,1305 C486,1250 480,1200 430,1200 Z" transform="translate(0,8) rotate(2 445 1305)"/>
+<path d="M528,1200 V1410" transform="translate(0,-14) rotate(4 528 1305)" stroke-linecap="square"/>
+<path d="M613,1200 C650,1200 656,1250 656,1305 C656,1360 650,1410 613,1410 C576,1410 570,1360 570,1305 C570,1250 576,1200 613,1200 Z" transform="translate(0,6) rotate(-3 613 1305)"/>
+<path d="M700,1200 H790 M745,1200 V1410" transform="translate(0,-8) rotate(3 745 1305)" stroke-linecap="square"/>
+<path d="M908,1216 C892,1202 872,1198 858,1200 C830,1204 830,1240 840,1262 C852,1290 912,1300 912,1350 C912,1395 886,1410 862,1410 C846,1410 836,1406 828,1396" transform="translate(0,10) rotate(-4 870 1305)" stroke-linecap="square"/>
+</g>
+</defs>
+
+<rect x="0" y="0" width="1024" height="1536" fill="#9C7A2E"/>
+<rect x="14" y="14" width="996" height="1508" fill="#CFC6B4"/>
+
+<g clip-path="url(#pic)">
+<rect x="24" y="24" width="976" height="1056" fill="#FFA24A"/>
+<path fill="#E6B81C" d="M600,520 L2000,520 L1973.1,793.1 Z M600,520 L1893.5,1055.8 L1764.1,1297.8 Z M600,520 L1589.9,1509.9 L1377.8,1684.1 Z M600,520 L1135.8,1813.5 L873.1,1893.1 Z M600,520 L600,1920 L326.9,1893.1 Z M600,520 L64.2,1813.5 L-177.8,1684.1 Z M600,520 L-389.9,1509.9 L-564.1,1297.8 Z M600,520 L-693.5,1055.8 L-773.1,793.1 Z M600,520 L-800,520 L-773.1,246.9 Z M600,520 L-693.5,-15.8 L-564.1,-257.8 Z M600,520 L-389.9,-469.9 L-177.8,-644.1 Z M600,520 L64.2,-773.5 L326.9,-853.1 Z M600,520 L600,-880 L873.1,-853.1 Z M600,520 L1135.8,-773.5 L1377.8,-644.1 Z M600,520 L1589.9,-469.9 L1764.1,-257.8 Z M600,520 L1893.5,-15.8 L1973.1,246.9 Z"/>
+<rect x="24" y="24" width="976" height="1056" fill="url(#dOx)" mask="url(#vg)"/>
+<circle cx="600" cy="520" r="150" fill="#E8A77C"/>
+<circle cx="600" cy="520" r="150" fill="url(#dSul)"/>
+<circle cx="600" cy="520" r="112" fill="#F1ECE1"/>
+
+<!-- lawn -->
+<path d="M24,952 L1000,934 L1000,1080 L24,1080 Z" fill="#9CC5B3"/>
+<path d="M24,1010 L1000,990 L1000,1080 L24,1080 Z" fill="url(#dTeal)"/>
+
+<!-- side wing -->
+<rect x="110" y="858" width="140" height="96" fill="#E8A77C"/>
+<rect x="100" y="844" width="160" height="16" fill="#CFC6B4"/>
+<use href="#arch" x="132"/><use href="#arch" x="190"/>
+
+<!-- college -->
+<rect x="250" y="790" width="540" height="164" fill="#E8A77C"/>
+<rect x="520" y="790" width="270" height="164" fill="url(#dApr)"/>
+<rect x="236" y="770" width="568" height="22" fill="#CFC6B4"/>
+<g fill="#2F4A52">
+<rect x="276" y="808" width="30" height="40"/><rect x="340" y="808" width="30" height="40"/><rect x="404" y="808" width="30" height="40"/><rect x="468" y="808" width="30" height="40"/><rect x="540" y="808" width="30" height="40"/><rect x="604" y="808" width="30" height="40"/><rect x="668" y="808" width="30" height="40"/><rect x="732" y="808" width="30" height="40"/>
+<use href="#arch" x="270"/><use href="#arch" x="334"/><use href="#arch" x="398"/><use href="#arch" x="462"/><use href="#arch" x="534"/><use href="#arch" x="598"/><use href="#arch" x="662"/><use href="#arch" x="726"/>
+</g>
+<rect x="430" y="700" width="180" height="72" fill="#CFC6B4"/>
+<g fill="#2F4A52"><rect x="448" y="716" width="14" height="42"/><rect x="480" y="716" width="14" height="42"/><rect x="512" y="716" width="14" height="42"/><rect x="544" y="716" width="14" height="42"/><rect x="576" y="716" width="14" height="42"/></g>
+<path d="M416,702 A104,104 0 0 1 624,702 Z" fill="#9CC5B3"/>
+<path d="M520,598 A104,104 0 0 1 624,702 L520,702 Z" fill="url(#dTeal)"/>
+<rect x="408" y="696" width="224" height="10" fill="#1B1D1F"/>
+<line x1="520" y1="598" x2="520" y2="560" stroke="#1B1D1F" stroke-width="6"/>
+<circle cx="520" cy="556" r="9" fill="#E6B81C" stroke="#1B1D1F" stroke-width="3"/>
+
+<!-- water tower -->
+<g stroke="#1B1D1F" stroke-width="8" fill="none"><path d="M838,952 L862,790 M932,952 L908,790 M846,900 L924,860 M850,860 L920,900"/></g>
+<rect x="840" y="722" width="90" height="70" fill="#A9C4D4" stroke="#1B1D1F" stroke-width="5"/>
+<rect x="885" y="722" width="45" height="70" fill="url(#dTeal)"/>
+<polygon points="830,724 940,724 885,688" fill="#1B1D1F"/>
+
+<!-- fallen bicycle -->
+<g fill="none" stroke="#1B1D1F" stroke-width="7" stroke-linecap="round">
+<ellipse cx="680" cy="1032" rx="46" ry="20"/><ellipse cx="800" cy="1018" rx="46" ry="20"/>
+<path d="M680,1032 L730,1012 L800,1018 L760,1000 L730,1012 M760,1000 L752,988 M800,1018 L812,994 L830,990"/>
+</g>
+
+<!-- leap shadows -->
+<g fill="#2F4A52"><ellipse cx="220" cy="1050" rx="70" ry="10"/><ellipse cx="500" cy="1030" rx="56" ry="8"/><ellipse cx="800" cy="1000" rx="44" ry="6"/></g>
+
+<!-- speed lines -->
+<g stroke="#F1ECE1" stroke-width="7" stroke-linecap="round"><path d="M170,930 L160,980 M214,936 L210,1000 M256,930 L262,978 M470,680 L462,730 M512,684 L510,746 M556,680 L560,724 M760,450 L752,500 M800,452 L798,516 M842,450 L846,494"/></g>
+
+<!-- figure 1 star-jump -->
+<g fill="#16272B" stroke="#16272B" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="210" cy="588" r="36" stroke="none"/>
+<polygon points="178,628 242,628 264,792 156,792" stroke-width="8"/>
+<path d="M190,648 L110,560 L90,516 M230,648 L310,560 L330,516 M188,782 L120,880 L100,906 M232,782 L300,880 L324,902" fill="none" stroke-width="38"/>
+</g>
+
+<!-- satchel -->
+<path d="M520,436 Q450,388 372,390" fill="none" stroke="#1B1D1F" stroke-width="8"/>
+<g transform="translate(340,378) rotate(-28)"><rect x="-38" y="-28" width="76" height="58" fill="#5A1E1B" stroke="#1B1D1F" stroke-width="5"/><path d="M-38,-28 H38 V-2 L0,8 L-38,-2 Z" fill="#9C7A2E" stroke="#1B1D1F" stroke-width="5"/></g>
+
+<!-- figure 2 heel-click -->
+<g fill="none" stroke="#16272B" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="535" cy="372" r="36" fill="#16272B" stroke="none"/>
+<path d="M528,414 L500,540" stroke-width="60"/>
+<path d="M526,432 L600,370 L640,298 M518,438 L450,470 L410,448 M498,535 L428,582 L484,646 M508,535 L578,586 L512,650" stroke-width="36"/>
+</g>
+
+<!-- figure 3 windmill -->
+<path d="M710,93 A140,140 0 0 1 907,110 M932,248 A140,140 0 0 1 848,332" fill="none" stroke="#F1ECE1" stroke-width="9" stroke-linecap="round" stroke-dasharray="26 16"/>
+<g fill="none" stroke="#16272B" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="806" cy="138" r="34" fill="#16272B" stroke="none"/>
+<path d="M800,178 L786,300" stroke-width="56"/>
+<path d="M798,200 L730,160 L700,100 M802,200 L870,242 L920,292 M784,296 L735,350 L700,412 M792,296 L855,346 L880,412" stroke-width="34"/>
+</g>
+
+<!-- grad cap -->
+<path d="M470,150 A110,110 0 0 1 640,70 M650,170 A90,90 0 0 1 520,190" fill="none" stroke="#F1ECE1" stroke-width="7" stroke-linecap="round"/>
+<g transform="translate(570,116) rotate(-22)">
+<path d="M-34,6 L-30,36 Q0,48 30,36 L34,6 Z" fill="#1B1D1F"/>
+<polygon points="0,-28 72,0 0,28 -72,0" fill="#1B1D1F" stroke="#16272B" stroke-width="3"/>
+<path d="M0,0 L50,22 L54,52" fill="none" stroke="#E6B81C" stroke-width="6"/>
+<rect x="46" y="48" width="16" height="22" fill="#E6B81C"/>
+</g>
+
+<!-- pages, compass, plane -->
+<use href="#page" transform="translate(400,236) rotate(-24)"/>
+<use href="#page" transform="translate(930,470) rotate(18)"/>
+<use href="#page" transform="translate(110,410) rotate(12) scale(0.85)"/>
+<use href="#page" transform="translate(668,640) rotate(-38) scale(0.8)"/>
+<g transform="translate(250,210) rotate(28)" stroke="#1B1D1F" stroke-linecap="round" fill="none">
+<path d="M0,-22 L0,0 M0,0 L-26,84 M0,0 L24,82" stroke-width="7"/>
+<circle cx="0" cy="0" r="9" fill="#E6B81C" stroke-width="3"/>
+</g>
+<path d="M800,600 Q840,640 880,575" fill="none" stroke="#F1ECE1" stroke-width="5" stroke-dasharray="12 10"/>
+<g transform="translate(940,540) rotate(-16)">
+<polygon points="0,0 -96,-24 -62,12" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="3"/>
+<polygon points="0,0 -62,12 -56,30" fill="#CFC6B4" stroke="#1B1D1F" stroke-width="3"/>
+</g>
+
+<!-- confetti -->
+<use href="#cf" fill="#1F4FA3" transform="translate(120,300) rotate(30)"/>
+<use href="#cf" fill="#C8321E" transform="translate(180,250) rotate(-20)"/>
+<use href="#cf" fill="#F1ECE1" transform="translate(330,120) rotate(60)"/>
+<use href="#cf" fill="#9CC5B3" transform="translate(420,170) rotate(10)"/>
+<use href="#cf" fill="#1F4FA3" transform="translate(680,230) rotate(-45)"/>
+<use href="#cf" fill="#C8321E" transform="translate(720,300) rotate(25)"/>
+<use href="#cf" fill="#A9C4D4" transform="translate(940,180) rotate(70)"/>
+<use href="#cf" fill="#F1ECE1" transform="translate(960,380) rotate(-10)"/>
+<use href="#cf" fill="#1F4FA3" transform="translate(880,640) rotate(40)"/>
+<use href="#cf" fill="#C8321E" transform="translate(400,560) rotate(-60)"/>
+<use href="#cf" fill="#9CC5B3" transform="translate(340,480) rotate(15)"/>
+<use href="#cf" fill="#A9C4D4" transform="translate(80,520) rotate(-35)"/>
+<use href="#cf" fill="#F1ECE1" transform="translate(100,680) rotate(50)"/>
+<use href="#cf" fill="#C8321E" transform="translate(380,700) rotate(-15)"/>
+<use href="#cf" fill="#1F4FA3" transform="translate(640,420) rotate(80)"/>
+<use href="#cf" fill="#9CC5B3" transform="translate(240,60) rotate(-50)"/>
+<use href="#cf" fill="#C8321E" transform="translate(880,60) rotate(20)"/>
+<use href="#cf" fill="#A9C4D4" transform="translate(620,40) rotate(-70)"/>
+<use href="#cf" fill="#1F4FA3" transform="translate(60,140) rotate(35)"/>
+<use href="#cf" fill="#F1ECE1" transform="translate(700,520) rotate(-25)"/>
+<use href="#cf" fill="#C8321E" transform="translate(960,700) rotate(55)"/>
+<use href="#cf" fill="#9CC5B3" transform="translate(300,620) rotate(-80)"/>
+
+<!-- stars -->
+<use href="#star" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="2" transform="translate(150,190) scale(1.2)"/>
+<use href="#star" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="2" transform="translate(940,270) rotate(15)"/>
+<use href="#star" fill="#E6B81C" stroke="#1B1D1F" stroke-width="2" transform="translate(660,170) scale(0.9)"/>
+<use href="#star" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="2" transform="translate(70,600) scale(0.8)"/>
+<use href="#star" fill="#E6B81C" stroke="#1B1D1F" stroke-width="2" transform="translate(420,640) scale(1.1) rotate(-10)"/>
+<use href="#star" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="2" transform="translate(960,860) scale(0.8)"/>
+<use href="#star" fill="#F1ECE1" stroke="#1B1D1F" stroke-width="2" transform="translate(370,60) scale(0.7)"/>
+<use href="#star" fill="#E6B81C" stroke="#1B1D1F" stroke-width="2" transform="translate(60,800) scale(0.7)"/>
+</g>
+
+<!-- title band -->
+<rect x="24" y="1080" width="976" height="432" fill="#16272B"/>
+<rect x="24" y="1080" width="976" height="432" fill="url(#dBand)"/>
+<rect x="24" y="1072" width="976" height="14" fill="#C8321E"/>
+<rect x="24" y="1086" width="976" height="6" fill="#E6B81C"/>
+
+<use href="#ttl" stroke="#1B1D1F" stroke-width="52" transform="translate(28,28)"/>
+<g stroke-width="44">
+<use href="#ttl" stroke="#1F4FA3" transform="translate(20,20)"/>
+<use href="#ttl" stroke="#1F4FA3" transform="translate(14,14)"/>
+<use href="#ttl" stroke="#1F4FA3" transform="translate(8,8)"/>
+</g>
+<use href="#ttl" stroke="#1B1D1F" stroke-width="48"/>
+<path d="M86,1156 L274,1156 L168,1272 C250,1262 290,1310 288,1350 C286,1405 240,1430 186,1430 C140,1430 104,1414 80,1390" fill="none" stroke="#1B1D1F" stroke-width="62" stroke-linecap="square"/>
+<path d="M86,1156 L274,1156 L168,1272 C250,1262 290,1310 288,1350 C286,1405 240,1430 186,1430 C140,1430 104,1414 80,1390" fill="none" stroke="#1F4FA3" stroke-width="52" stroke-linecap="square" transform="translate(10,10)"/>
+<use href="#ttl" stroke="#E6B81C" stroke-width="38"/>
+<path d="M86,1156 L274,1156 L168,1272 C250,1262 290,1310 288,1350 C286,1405 240,1430 186,1430 C140,1430 104,1414 80,1390" fill="none" stroke="#E6B81C" stroke-width="50" stroke-linecap="square"/>
+<path d="M92,1150 L230,1150 M356,1196 V1240 M410,1206 V1250" fill="none" stroke="#F1ECE1" stroke-width="8" stroke-linecap="square"/>
+
+<!-- sparks off letters -->
+<g stroke="#FFA24A" stroke-width="7" stroke-linecap="round"><path d="M180,1118 L172,1100 M220,1116 L232,1098 M262,1120 L280,1110 M538,1166 L548,1146 M745,1170 L745,1150 M900,1180 L916,1162 M370,1168 L358,1152"/></g>
+<use href="#star" fill="#F1ECE1" transform="translate(320,1130) scale(1.1)"/>
+<use href="#star" fill="#E6B81C" transform="translate(478,1166) scale(0.8)"/>
+<use href="#star" fill="#F1ECE1" transform="translate(660,1160) scale(0.9) rotate(20)"/>
+<use href="#star" fill="#E6B81C" transform="translate(960,1150) scale(1.1)"/>
+<use href="#star" fill="#F1ECE1" transform="translate(830,1160) scale(0.6)"/>
+<use href="#star" fill="#F1ECE1" transform="translate(56,1130) scale(0.7)"/>
+<use href="#star" fill="#E6B81C" transform="translate(966,1460) scale(0.7)"/>
+<use href="#star" fill="#E6B81C" transform="translate(330,1470) scale(0.6)"/>
+<rect x="24" y="1492" width="976" height="6" fill="#9C7A2E"/>
+</svg>

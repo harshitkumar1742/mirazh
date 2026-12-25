@@ -1,0 +1,4 @@
+# UI critique, round 5 — Fable critic, screenshot-only — 7/10 (plateau: 6.5 → 6.5 → 6.5 → 7 → 7)
+Menu 8 · HUD 6 · district 7.5 · brief 6.5 · result/fail/impound 6.5 · chart 8 · pause 5.5 · archive 6.5.
+Gaps: five paper objects on screen at rest; permanent severity legend in the pace strip; telegram too big, soft tear; cryptic pursuit plate symbols; tiny top-left notice; seal collides with ISSUED text and with amounts; "Nothing remitted" dead quadrant; result cards 660px vs briefs 520px; pause is a web modal with a black header bar; menu bar reads as web tabs; chart names lack knockout, soundings scattered, grid regular; archive repeats "CODE (PROCEDURAL)" 20×, thumbnails ~64px, detail shows pixel dimensions; tiling paper texture.
+Lead decision: final UI round (cap iterations). No tilt/shadow (critic has alternated on this for three rounds; flat matches art direction §2.7).

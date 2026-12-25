@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600">
+<defs>
+<pattern id="chk" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+<rect width="100" height="100" fill="#F1ECE1"/>
+<rect width="50" height="50" fill="#1F4FA3"/>
+<rect x="50" y="50" width="50" height="50" fill="#1F4FA3"/>
+</pattern>
+<path id="sc" d="M-64,10 A32,24 0 0 0 0,10 A32,24 0 0 0 64,10 A32,24 0 0 0 128,10" fill="none" stroke-width="15"/>
+<pattern id="w1" x="66" y="750" width="64" height="50" patternUnits="userSpaceOnUse"><rect width="64" height="50" fill="#1F4FA3"/><use href="#sc" stroke="#2F4A52"/></pattern>
+<pattern id="w2" x="66" y="750" width="64" height="50" patternUnits="userSpaceOnUse"><rect width="64" height="50" fill="#1F4FA3"/><use href="#sc" stroke="#9CC5B3"/></pattern>
+<pattern id="w3" x="66" y="750" width="64" height="50" patternUnits="userSpaceOnUse"><rect width="64" height="50" fill="#9CC5B3"/><use href="#sc" stroke="#1F4FA3"/></pattern>
+<pattern id="w4" x="66" y="750" width="64" height="50" patternUnits="userSpaceOnUse"><rect width="64" height="50" fill="#9CC5B3"/><use href="#sc" stroke="#F1ECE1"/></pattern>
+<pattern id="w5" x="66" y="750" width="64" height="50" patternUnits="userSpaceOnUse"><rect width="64" height="50" fill="#F1ECE1"/><use href="#sc" stroke="#9CC5B3"/></pattern>
+<clipPath id="field"><rect x="66" y="66" width="768" height="1468"/></clipPath>
+<clipPath id="sky"><rect x="66" y="66" width="768" height="690"/></clipPath>
+<path id="steps" d="M-200,900 H130 V1000 H194 V1100 H258 V1200 H322 V1250 H578 V1200 H642 V1100 H706 V1000 H770 V900 H1100" fill="none" stroke-linejoin="miter"/>
+<circle id="disc" r="44" fill="#2F4A52"/>
+<g id="m1"><use href="#disc"/><path d="M0,-44 A44,44 0 0 1 0,44 A24,44 0 0 0 0,-44 Z" fill="#F1ECE1"/></g>
+<g id="m2"><use href="#disc"/><path d="M0,-44 A44,44 0 0 1 0,44 A12,44 0 0 0 0,-44 Z" fill="#F1ECE1"/></g>
+<g id="m3"><use href="#disc"/><path d="M0,-44 A44,44 0 0 1 0,44 Z" fill="#F1ECE1"/></g>
+<g id="m4"><use href="#disc"/><path d="M0,-44 A44,44 0 0 1 0,44 A13,44 0 0 1 0,-44 Z" fill="#F1ECE1"/></g>
+<g id="m5"><use href="#disc"/><path d="M0,-44 A44,44 0 0 1 0,44 A26,44 0 0 1 0,-44 Z" fill="#F1ECE1"/></g>
+<polygon id="ray" points="-19,-66 0,-130 19,-66"/>
+<g id="rays4"><use href="#ray"/><use href="#ray" transform="rotate(90)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(270)"/></g>
+<g id="rays12"><use href="#rays4"/><use href="#rays4" transform="rotate(30)"/><use href="#rays4" transform="rotate(60)"/></g>
+<polygon id="longHand" points="-14,84 -14,-240 0,-304 14,-240 14,84"/>
+<polygon id="shortHand" points="-14,70 -14,-64 -34,-128 0,-198 34,-128 14,-64 14,70"/>
+</defs>
+
+<rect width="900" height="1600" fill="url(#chk)"/>
+
+<g clip-path="url(#field)">
+<rect x="66" y="66" width="768" height="1468" fill="#E9DDC6"/>
+
+<!-- sky rays -->
+<g clip-path="url(#sky)">
+<rect x="66" y="66" width="768" height="690" fill="#F1ECE1"/>
+<circle cx="450" cy="480" r="500" fill="none" stroke="#9CC5B3" stroke-width="600" stroke-dasharray="65.4 65.5" stroke-dashoffset="32.7"/>
+<circle cx="66" cy="66" r="116" fill="#2F4A52"/>
+<circle cx="66" cy="66" r="100" fill="#A6452A"/>
+<circle cx="66" cy="66" r="62" fill="#2F4A52"/>
+<circle cx="66" cy="66" r="46" fill="#E6B81C"/>
+<circle cx="834" cy="66" r="116" fill="#2F4A52"/>
+<circle cx="834" cy="66" r="100" fill="#A6452A"/>
+<circle cx="834" cy="66" r="62" fill="#2F4A52"/>
+<circle cx="834" cy="66" r="46" fill="#E6B81C"/>
+</g>
+
+<!-- dry sand strata -->
+<rect x="66" y="1090" width="768" height="50" fill="#F1ECE1"/>
+<rect x="66" y="1190" width="768" height="50" fill="#F1ECE1"/>
+<rect x="66" y="1290" width="768" height="50" fill="#F1ECE1"/>
+<rect x="66" y="1390" width="768" height="50" fill="#F1ECE1"/>
+<rect x="66" y="1490" width="768" height="44" fill="#CFC6B4"/>
+
+<!-- old shorelines, stepping inward -->
+<use href="#steps" stroke="#2F4A52" stroke-width="232"/>
+<use href="#steps" stroke="#A6452A" stroke-width="200"/>
+<use href="#steps" stroke="#F1ECE1" stroke-width="136"/>
+<use href="#steps" stroke="#E6B81C" stroke-width="88"/>
+<use href="#steps" stroke="#2F4A52" stroke-width="32"/>
+
+<!-- water tiers -->
+<rect x="66" y="750" width="768" height="150" fill="url(#w1)"/>
+<rect x="130" y="900" width="640" height="100" fill="url(#w2)"/>
+<rect x="194" y="1000" width="512" height="100" fill="url(#w3)"/>
+<rect x="258" y="1100" width="384" height="100" fill="url(#w4)"/>
+<rect x="322" y="1200" width="256" height="50" fill="url(#w5)"/>
+<g fill="#2F4A52">
+<rect x="66" y="738" width="768" height="16"/>
+<rect x="66" y="892" width="768" height="16"/>
+<rect x="130" y="992" width="640" height="16"/>
+<rect x="194" y="1092" width="512" height="16"/>
+<rect x="258" y="1192" width="384" height="16"/>
+</g>
+
+<!-- stranded freighter -->
+<g stroke="#2F4A52" stroke-width="16" stroke-linejoin="miter">
+<rect x="520" y="1394" width="34" height="30" fill="#1F4FA3"/>
+<rect x="482" y="1416" width="90" height="34" fill="#F1ECE1"/>
+<polygon points="276,1446 624,1446 592,1504 318,1504" fill="#A6452A"/>
+</g>
+<rect x="338" y="1404" width="16" height="40" fill="#2F4A52"/>
+<rect x="410" y="1404" width="16" height="40" fill="#2F4A52"/>
+<rect x="196" y="1500" width="508" height="16" fill="#2F4A52"/>
+</g>
+
+<!-- clock -->
+<g transform="translate(450 480)">
+<circle r="374" fill="#2F4A52"/>
+<circle r="357" fill="#E6B81C"/>
+<circle r="341" fill="none" stroke="#A6452A" stroke-width="32" stroke-dasharray="36 142.5" stroke-dashoffset="18"/>
+<circle r="326" fill="#2F4A52"/>
+<circle r="310" fill="#1F4FA3"/>
+<circle r="205" fill="#2F4A52"/>
+<circle r="188" fill="#F1ECE1"/>
+<circle r="169" fill="none" stroke="#A6452A" stroke-width="38" stroke-dasharray="44.2 44.3" stroke-dashoffset="22.1"/>
+<circle r="151" fill="#2F4A52"/>
+<circle r="135" fill="#9CC5B3"/>
+
+<!-- twelve moons -->
+<g transform="translate(0 -257)"><use href="#disc"/><circle r="36" fill="none" stroke="#9CC5B3" stroke-width="16"/></g>
+<use href="#m1" transform="translate(128.5 -222.6)"/>
+<use href="#m2" transform="translate(222.6 -128.5)"/>
+<use href="#m3" transform="translate(257 0)"/>
+<use href="#m4" transform="translate(222.6 128.5)"/>
+<use href="#m5" transform="translate(128.5 222.6)"/>
+<circle cx="0" cy="257" r="46" fill="#F1ECE1"/>
+<use href="#m5" transform="translate(-128.5 222.6) scale(-1 1)"/>
+<use href="#m4" transform="translate(-222.6 128.5) scale(-1 1)"/>
+<use href="#m3" transform="translate(-257 0) scale(-1 1)"/>
+<use href="#m2" transform="translate(-222.6 -128.5) scale(-1 1)"/>
+<use href="#m1" transform="translate(-128.5 -222.6) scale(-1 1)"/>
+
+<!-- sun -->
+<use href="#rays12" fill="#A6452A" transform="rotate(15)"/>
+<use href="#rays12" fill="#E6B81C"/>
+<circle r="86" fill="#2F4A52"/>
+<circle r="70" fill="#E6B81C"/>
+
+<!-- hands -->
+<g transform="rotate(285)">
+<use href="#shortHand" fill="#2F4A52" stroke="#2F4A52" stroke-width="30"/>
+<use href="#shortHand" fill="#F1ECE1"/>
+</g>
+<g transform="rotate(45)">
+<use href="#longHand" fill="#2F4A52" stroke="#2F4A52" stroke-width="28"/>
+<use href="#longHand" fill="#F1ECE1"/>
+</g>
+<circle r="44" fill="#2F4A52"/>
+<circle r="28" fill="#A6452A"/>
+</g>
+
+<!-- inner frame line -->
+<rect x="58" y="58" width="784" height="1484" fill="none" stroke="#2F4A52" stroke-width="16"/>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600">
+<defs>
+<pattern id="chk" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+<rect width="100" height="100" fill="#F1ECE1"/>
+<rect width="50" height="50" fill="#1F4FA3"/>
+<rect x="50" y="50" width="50" height="50" fill="#1F4FA3"/>
+</pattern>
+<pattern id="stripes" x="64" y="64" width="772" height="184" patternUnits="userSpaceOnUse">
+<rect width="772" height="184" fill="#F1ECE1"/>
+<rect width="772" height="76" fill="#9CC5B3"/>
+<rect y="92" width="772" height="76" fill="#A9C4D4"/>
+</pattern>
+<clipPath id="front">
+<rect x="372" y="525" width="156" height="127"/>
+<rect x="372" y="783" width="156" height="127"/>
+</clipPath>
+<path id="line" d="M270 455C270 520 310 547 370 565L530 614A42 42 0 0 1 530 694L370 743A42 42 0 0 0 370 823L530 872A42 42 0 0 1 530 952L440 980"/>
+<polygon id="tw" points="-14,-20 2,-20 14,20 -2,20"/>
+<g id="rope">
+<use href="#line" fill="none" stroke="#2F4A52" stroke-width="62"/>
+<use href="#line" fill="none" stroke="#F1ECE1" stroke-width="40"/>
+<g fill="#A9C4D4">
+<use href="#tw" transform="translate(275 491) rotate(80)"/>
+<use href="#tw" transform="translate(297.5 527.6) rotate(44)"/>
+<use href="#tw" transform="translate(336.5 552.9) rotate(24)"/>
+<use href="#tw" transform="translate(390 571.1) rotate(17)"/>
+<use href="#tw" transform="translate(430 583.4) rotate(17)"/>
+<use href="#tw" transform="translate(470 595.6) rotate(17)"/>
+<use href="#tw" transform="translate(510 607.9) rotate(17)"/>
+<use href="#tw" transform="translate(545.4 622.7) rotate(41.3)"/>
+<use href="#tw" transform="translate(559.7 654.2) rotate(90)"/>
+<use href="#tw" transform="translate(545.4 685.7) rotate(138.7)"/>
+<use href="#tw" transform="translate(354.6 751.7) rotate(138.7)"/>
+<use href="#tw" transform="translate(340.3 783.2) rotate(90)"/>
+<use href="#tw" transform="translate(354.6 814.7) rotate(41.3)"/>
+<use href="#tw" transform="translate(390 829.1) rotate(17)"/>
+<use href="#tw" transform="translate(430 841.4) rotate(17)"/>
+<use href="#tw" transform="translate(470 853.6) rotate(17)"/>
+<use href="#tw" transform="translate(510 865.9) rotate(17)"/>
+<use href="#tw" transform="translate(545.4 880.7) rotate(41.3)"/>
+<use href="#tw" transform="translate(559.7 912.2) rotate(90)"/>
+<use href="#tw" transform="translate(545.4 943.7) rotate(138.7)"/>
+</g>
+</g>
+<path id="arms" d="M210 905C222 1060 330 1150 450 1200C570 1150 678 1060 690 905L614 905C604 990 545 1050 450 1075C355 1050 296 990 286 905Z"/>
+<polygon id="flukeL" points="212,770 304,935 180,935"/>
+<polygon id="flukeR" points="688,770 596,935 720,935"/>
+<polygon id="shank" points="403,330 497,330 518,1120 382,1120"/>
+<polygon id="star" points="0,-100 28.2,-38.8 95.1,-30.9 45.7,14.8 58.8,80.9 0,48 -58.8,80.9 -45.7,14.8 -95.1,-30.9 -28.2,-38.8"/>
+<g id="starfish" stroke-linejoin="round">
+<use href="#star" fill="#2F4A52" stroke="#2F4A52" stroke-width="44"/>
+<use href="#star" fill="#E8A77C" stroke="#E8A77C" stroke-width="22"/>
+<path d="M0 0L0 -72M0 0L68.5 -22.2M0 0L42.3 58.2M0 0L-42.3 58.2M0 0L-68.5 -22.2" fill="none" stroke="#A6452A" stroke-width="17"/>
+</g>
+</defs>
+
+<rect width="900" height="1600" fill="url(#chk)"/>
+<rect x="50" y="50" width="800" height="1500" fill="#2F4A52"/>
+<rect x="64" y="64" width="772" height="1472" fill="url(#stripes)"/>
+
+<ellipse cx="450" cy="690" rx="378" ry="588" fill="#2F4A52"/>
+<ellipse cx="450" cy="690" rx="367" ry="577" fill="#F1ECE1"/>
+<ellipse cx="450" cy="690" rx="330" ry="540" fill="#1F4FA3"/>
+
+<use href="#rope"/>
+
+<g fill="#2F4A52" stroke="#2F4A52" stroke-width="22" stroke-linejoin="round">
+<circle cx="450" cy="275" r="62" fill="none" stroke-width="66"/>
+<use href="#shank"/>
+<rect x="236" y="420" width="428" height="70"/>
+<circle cx="236" cy="455" r="46"/>
+<circle cx="664" cy="455" r="46"/>
+<use href="#arms"/>
+<use href="#flukeL"/>
+<use href="#flukeR"/>
+</g>
+
+<g fill="#E6B81C">
+<use href="#arms"/>
+<path d="M210 905C222 1060 330 1150 450 1200C570 1150 678 1060 690 905L662 905C650 1040 560 1118 450 1160C340 1118 250 1040 238 905Z" fill="#FFA24A"/>
+<use href="#flukeL"/>
+<use href="#flukeR"/>
+<rect x="236" y="420" width="428" height="70"/>
+<rect x="236" y="464" width="428" height="26" fill="#FFA24A"/>
+<circle cx="236" cy="455" r="46"/>
+<circle cx="664" cy="455" r="46"/>
+<use href="#shank"/>
+<polygon points="470,356 497.7,356 518,1120 518,1133 478,1149" fill="#FFA24A"/>
+<circle cx="450" cy="275" r="62" fill="none" stroke="#E6B81C" stroke-width="44"/>
+</g>
+<polygon points="450,421 484,455 450,489 416,455" fill="#A6452A"/>
+
+<g clip-path="url(#front)">
+<use href="#rope"/>
+</g>
+
+<use href="#starfish" transform="translate(190 1410) rotate(-12) scale(1.02)"/>
+<use href="#starfish" transform="translate(450 1418) scale(1.02)"/>
+<use href="#starfish" transform="translate(710 1410) rotate(12) scale(1.02)"/>
+</svg>

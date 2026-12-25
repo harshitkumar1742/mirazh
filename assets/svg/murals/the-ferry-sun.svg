@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600">
+<defs>
+<pattern id="chk" width="100" height="100" patternUnits="userSpaceOnUse">
+<rect width="100" height="100" fill="#F1ECE1"/>
+<rect width="50" height="50" fill="#1F4FA3"/>
+<rect x="50" y="50" width="50" height="50" fill="#1F4FA3"/>
+</pattern>
+<clipPath id="scene"><rect x="66" y="66" width="768" height="1468"/></clipPath>
+<clipPath id="hullClip"><polygon points="104,990 620,990 812,946 734,1160 146,1160"/></clipPath>
+<polygon id="wedge" points="0,0 -171,-1300 171,-1300"/>
+<g id="wedge3"><use href="#wedge"/><use href="#wedge" transform="rotate(30)"/><use href="#wedge" transform="rotate(60)"/></g>
+<polygon id="spearL" points="-36,-284 0,-392 36,-284" fill="#E6B81C" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<g id="spearL3"><use href="#spearL" transform="rotate(15)"/><use href="#spearL" transform="rotate(45)"/><use href="#spearL" transform="rotate(75)"/></g>
+<polygon id="spearS" points="-34,-284 0,-354 34,-284" fill="#A6452A" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<g id="spearS3"><use href="#spearS"/><use href="#spearS" transform="rotate(30)"/><use href="#spearS" transform="rotate(60)"/></g>
+<polygon id="pt" points="-27,-92 0,-172 27,-92" fill="#E6B81C"/>
+<g id="pt3"><use href="#pt"/><use href="#pt" transform="rotate(30)"/><use href="#pt" transform="rotate(60)"/></g>
+<g id="sc"><circle r="64" fill="#2F4A52"/><circle r="49" fill="#1F4FA3"/><circle r="31" fill="#F1ECE1"/><circle r="15" fill="#1F4FA3"/></g>
+<g id="sm"><circle r="64" fill="#2F4A52"/><circle r="49" fill="#9CC5B3"/><circle r="31" fill="#1F4FA3"/><circle r="15" fill="#F1ECE1"/></g>
+<g id="ss"><circle r="64" fill="#2F4A52"/><circle r="49" fill="#E6B81C"/><circle r="31" fill="#A6452A"/><circle r="15" fill="#F1ECE1"/></g>
+<g id="odd">
+<use href="#sc" x="66"/><use href="#sc" x="194"/><use href="#sc" x="322"/><use href="#sc" x="450"/><use href="#sc" x="578"/><use href="#sc" x="706"/><use href="#sc" x="834"/>
+</g>
+<g id="even">
+<use href="#sm" x="130"/><use href="#sm" x="258"/><use href="#ss" x="386"/><use href="#ss" x="514"/><use href="#sm" x="642"/><use href="#sm" x="770"/>
+</g>
+<path id="gull" d="M-92,-26 Q-48,-62 0,-10 Q48,-62 92,-26 Q46,-16 20,26 L0,52 L-20,26 Q-46,-16 -92,-26 Z" fill="#F1ECE1" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<path id="boat" d="M-50,-16 H50 Q42,20 22,20 H-22 Q-42,20 -50,-16 Z" fill="#A6452A"/>
+</defs>
+
+<rect width="900" height="1600" fill="url(#chk)"/>
+<g fill="#A6452A">
+<rect x="0" y="0" width="50" height="50"/><rect x="850" y="0" width="50" height="50"/>
+<rect x="0" y="1550" width="50" height="50"/><rect x="850" y="1550" width="50" height="50"/>
+</g>
+<rect x="50" y="50" width="800" height="1500" fill="#2F4A52"/>
+
+<g clip-path="url(#scene)">
+<rect x="66" y="66" width="768" height="1468" fill="#1F4FA3"/>
+
+<g transform="translate(450 480)">
+<g fill="#9CC5B3">
+<use href="#wedge3"/><use href="#wedge3" transform="rotate(90)"/><use href="#wedge3" transform="rotate(180)"/><use href="#wedge3" transform="rotate(270)"/>
+</g>
+<use href="#spearS3"/><use href="#spearS3" transform="rotate(90)"/><use href="#spearS3" transform="rotate(180)"/><use href="#spearS3" transform="rotate(270)"/>
+<use href="#spearL3"/><use href="#spearL3" transform="rotate(90)"/><use href="#spearL3" transform="rotate(180)"/><use href="#spearL3" transform="rotate(270)"/>
+<circle r="298" fill="#2F4A52"/>
+<circle r="282" fill="#E6B81C"/>
+<circle r="255" fill="none" stroke="#A6452A" stroke-width="54" stroke-dasharray="33.4 33.4"/>
+<circle r="229" fill="#2F4A52"/>
+<circle r="213" fill="#F1ECE1"/>
+<circle r="182" fill="#A6452A"/>
+<use href="#pt3"/><use href="#pt3" transform="rotate(90)"/><use href="#pt3" transform="rotate(180)"/><use href="#pt3" transform="rotate(270)"/>
+<circle r="102" fill="#2F4A52"/>
+<circle r="86" fill="#E6B81C"/>
+<circle r="54" fill="#F1ECE1"/>
+<circle r="30" fill="#A6452A"/>
+</g>
+
+<use href="#gull" transform="translate(172 156) rotate(-10)"/>
+<use href="#gull" transform="translate(734 146) rotate(12) scale(0.95)"/>
+<use href="#gull" transform="translate(166 806) rotate(8) scale(0.92)"/>
+<use href="#gull" transform="translate(724 832) rotate(-12) scale(1.05)"/>
+
+<use href="#odd" y="1098"/>
+
+<g stroke-linejoin="round">
+<path d="M490,752 V628 M452,672 H528" fill="none" stroke="#2F4A52" stroke-width="17"/>
+<path d="M730,970 V900" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<polygon points="262,820 250,680 350,680 372,820" fill="#A6452A"/>
+<polygon points="254,728 357.5,728 363,766 257.4,766" fill="#E6B81C"/>
+<polygon points="250,680 350,680 354,704 252,704" fill="#2F4A52"/>
+<polygon points="262,820 250,680 350,680 372,820" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<polygon points="410,820 410,744 556,744 580,820" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<path d="M432,784 H546" fill="none" stroke="#1F4FA3" stroke-width="32" stroke-dasharray="26 18"/>
+<polygon points="190,904 190,820 594,820 614,904" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<use href="#boat" x="262" y="862"/><use href="#boat" x="394" y="862"/><use href="#boat" x="526" y="862"/>
+<polygon points="150,990 150,904 634,904 662,990" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<path d="M176,947 H620" fill="none" stroke="#1F4FA3" stroke-width="38" stroke-dasharray="28 24"/>
+<polygon points="104,990 620,990 812,946 734,1160 146,1160" fill="#F1ECE1"/>
+<g clip-path="url(#hullClip)">
+<rect x="90" y="1048" width="740" height="22" fill="#1F4FA3"/>
+<rect x="90" y="1070" width="740" height="100" fill="#A6452A"/>
+</g>
+<g fill="#2F4A52">
+<circle cx="176" cy="1022" r="12"/><circle cx="236" cy="1022" r="12"/><circle cx="296" cy="1022" r="12"/><circle cx="356" cy="1022" r="12"/><circle cx="416" cy="1022" r="12"/><circle cx="476" cy="1022" r="12"/><circle cx="536" cy="1022" r="12"/><circle cx="596" cy="1022" r="12"/><circle cx="656" cy="1022" r="12"/>
+</g>
+<polygon points="104,990 620,990 812,946 734,1160 146,1160" fill="none" stroke="#2F4A52" stroke-width="17"/>
+</g>
+
+<rect x="66" y="1150" width="768" height="384" fill="#2F4A52"/>
+<use href="#even" y="1150"/>
+<use href="#odd" y="1202"/><use href="#ss" x="450" y="1202"/>
+<use href="#even" y="1254"/>
+<use href="#odd" y="1306"/><use href="#ss" x="450" y="1306"/>
+<use href="#even" y="1358"/>
+<use href="#odd" y="1410"/><use href="#ss" x="322" y="1410"/><use href="#ss" x="450" y="1410"/><use href="#ss" x="578" y="1410"/>
+<use href="#even" y="1462"/>
+<use href="#odd" y="1514"/><use href="#ss" x="322" y="1514"/><use href="#ss" x="450" y="1514"/><use href="#ss" x="578" y="1514"/>
+<use href="#even" y="1566"/>
+</g>
+</svg>

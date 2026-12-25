@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+<defs>
+<pattern id="dBack" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.2" fill="#8C8474"/></pattern>
+<pattern id="dBackL" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="1.8" fill="#8C8474"/></pattern>
+<pattern id="dCheek" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="3" cy="3" r="2.2" fill="#E8A77C"/></pattern>
+<pattern id="dSkin" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="3.5" cy="3.5" r="1.6" fill="#E8A77C"/></pattern>
+<pattern id="dTaupe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(60)"><circle cx="4" cy="4" r="2.6" fill="#8C8474"/></pattern>
+<pattern id="dTeal" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3" cy="3" r="2" fill="#2F4A52"/></pattern>
+<pattern id="dBone" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="2.8" fill="#CFC6B4"/></pattern>
+<pattern id="dTaupeS" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4.5" cy="4.5" r="1.8" fill="#8C8474"/></pattern>
+<clipPath id="frame"><rect x="26" y="26" width="748" height="948"/></clipPath>
+<path id="head" d="M418 146 C352 144 300 178 280 236 C268 272 264 306 264 340 C264 356 274 366 274 382 C274 398 262 410 262 432 C262 462 266 486 270 508 C274 546 290 580 316 606 C338 628 366 638 398 637 C446 636 494 612 524 572 C540 550 552 520 558 490 C586 462 602 410 602 350 C602 232 532 149 418 146 Z"/>
+<clipPath id="headC"><use href="#head"/></clipPath>
+<path id="suit" d="M24 806 C62 748 150 724 214 694 C250 676 276 660 294 636 L578 600 C606 648 664 676 716 704 C752 724 768 748 778 776 L778 980 L24 980 Z"/>
+<clipPath id="suitC"><use href="#suit"/></clipPath>
+<path id="tie" d="M340 694 L402 690 L396 744 L424 976 L332 976 L354 746 Z"/>
+<path id="ear" d="M532 388 C530 360 546 342 566 345 C586 349 592 372 587 398 C584 418 573 430 569 446 C566 464 558 480 546 478 C536 476 535 458 536 440 Z"/>
+<path id="handAll" d="M642 832 L600 814 L560 784 L522 754 L480 736 L446 733 L430 741 L428 752 L440 762 L474 767 L502 782 L512 796 L470 786 L424 787 L406 794 L372 820 L353 842 L351 852 L361 858 L380 852 L350 868 L334 888 L334 898 L344 903 L364 896 L356 904 L342 922 L343 931 L353 935 L374 927 L390 920 L384 928 L374 942 L376 950 L386 953 L404 945 L430 929 L504 932 L560 944 L642 938 Z"/>
+<path id="knuckle" d="M495 813 L511 821 L533 811 L521 828 L500 829 Z"/>
+<clipPath id="lensN"><ellipse cx="433" cy="391" rx="51" ry="48"/></clipPath>
+</defs>
+
+<rect width="800" height="1000" fill="#F1ECE1"/>
+<g clip-path="url(#frame)">
+<!-- plain painted backdrop -->
+<rect x="24" y="24" width="752" height="952" fill="#A6452A"/>
+<rect x="24" y="24" width="752" height="952" fill="url(#dBack)"/>
+<ellipse cx="330" cy="400" rx="290" ry="350" fill="url(#dBackL)"/>
+<!-- shadow cast on backdrop -->
+<path d="M560 214 C624 262 644 356 630 448 C622 500 618 550 630 612 L590 650 L540 560 Z" fill="url(#dTeal)"/>
+
+<!-- suit -->
+<use href="#suit" x="-7" y="6" fill="#CFC6B4"/>
+<use href="#suit" fill="#E9DDC6"/>
+<g clip-path="url(#suitC)">
+<path d="M578 600 C606 648 664 676 790 730 L790 980 L560 980 C600 880 610 780 560 660 Z" fill="#CFC6B4"/>
+<path d="M660 676 C700 740 706 850 690 980 L790 980 L790 700 Z" fill="url(#dTaupe)"/>
+<path d="M24 806 C62 748 150 724 214 694 C170 744 120 760 92 800 C66 838 50 900 48 980 L10 980 Z" fill="#F1ECE1"/>
+<path d="M118 980 C122 916 112 872 96 830 C140 872 154 920 152 980 Z" fill="#8C8474"/>
+<path d="M152 980 C154 930 144 890 124 858 C176 896 196 940 200 980 Z" fill="url(#dTaupe)"/>
+</g>
+
+<!-- shirt -->
+<path d="M292 640 L352 980 L440 980 L574 620 Z" fill="#F1ECE1"/>
+<path d="M404 720 L470 720 L560 660 L446 980 L426 980 Z" fill="url(#dBone)"/>
+<!-- neck -->
+<path d="M300 560 L298 640 C312 672 340 692 370 698 C440 694 530 670 584 616 C594 560 592 500 588 420 L500 440 Z" fill="#8C8474"/>
+<path d="M312 600 C330 668 420 684 500 610 L540 480 L592 420 C594 500 596 560 586 616 C530 672 440 696 370 698 C336 688 312 664 306 636 Z" fill="#2F4A52"/>
+<path d="M572 500 C584 530 586 566 580 604 L566 616 C574 574 574 540 562 516 Z" fill="#8C8474"/>
+<path d="M330 654 C364 676 420 678 462 656 C430 688 366 690 330 654 Z" fill="#8C8474"/>
+
+<!-- tie -->
+<use href="#tie" x="-7" y="5" fill="#1F4FA3"/>
+<path d="M402 690 L396 744 L424 976 L392 976 L378 748 L386 692 Z" fill="#2F4A52"/>
+<path d="M352 800 L386 776 L387 788 L351 813 Z M356 762 L380 750 L381 758 L355 773 Z" fill="#A9C4D4"/>
+<path d="M340 694 L402 690 L396 744 L354 746 Z M354 746 L332 976 M396 744 L424 976" fill="none" stroke="#1B1D1F" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M362 704 C366 716 366 728 363 740" fill="none" stroke="#1B1D1F" stroke-width="3" stroke-linecap="round"/>
+
+<!-- collar -->
+<path d="M297 618 C304 654 330 682 364 698 L334 758 C306 726 288 688 284 648 Z" fill="#F1ECE1" stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M378 700 C450 694 532 664 586 600 L596 642 C560 694 506 738 446 770 Z" fill="#F1ECE1" stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M470 678 C520 660 558 634 586 600 L596 642 C566 686 520 726 470 756 Z" fill="url(#dTaupe)"/>
+
+<!-- lapels -->
+<path d="M284 646 C254 672 226 690 206 704 L188 774 L232 782 L212 816 C244 880 286 936 330 980 L354 980 C344 880 322 760 284 646 Z" fill="#F1ECE1"/>
+<path d="M212 816 C244 880 286 936 330 980 L300 980 C256 936 222 880 204 822 Z" fill="#8C8474"/>
+<path d="M284 646 C322 760 344 880 354 980 L342 980 C332 880 312 770 278 652 Z" fill="#8C8474"/>
+<path d="M284 646 C254 672 226 690 206 704 L188 774 L232 782 L212 816 C244 880 286 936 330 980" fill="none" stroke="#4A4640" stroke-width="3" stroke-linejoin="round"/>
+<path d="M596 640 C622 664 648 678 668 690 L684 760 L634 772 L656 808 C610 880 540 940 470 980 L424 980 C480 880 552 770 596 640 Z" fill="#E9DDC6"/>
+<path d="M596 640 C622 664 648 678 668 690 L684 760 L634 772 L656 808 C610 880 540 940 470 980 L424 980 C480 880 552 770 596 640 Z" fill="url(#dTaupeS)"/>
+<path d="M596 640 C622 664 648 678 668 690 L684 760 L634 772 L656 808 C640 834 622 858 600 880" fill="none" stroke="#4A4640" stroke-width="3" stroke-linejoin="round"/>
+<path d="M684 760 L634 772 L656 808 L666 806 L650 778 L690 770 Z" fill="#2F4A52"/>
+
+<!-- head -->
+<use href="#head" x="-7" y="4" fill="#E8A77C"/>
+<use href="#head" fill="#E9DDC6"/>
+<g clip-path="url(#headC)">
+<path d="M250 420 L310 440 L330 500 L300 540 L330 600 L420 650 L540 600 L610 420 L610 140 L440 140 C500 190 500 270 470 330 L380 340 L250 330 Z" fill="url(#dSkin)"/>
+<!-- crown light -->
+<path d="M300 226 C318 184 362 162 408 164 C442 168 456 196 446 232 C436 268 400 284 356 286 C326 288 300 296 284 312 C282 280 288 250 300 226 Z" fill="#F1ECE1"/>
+<!-- cheekbone tint, slipped off register -->
+<path d="M390 456 C418 454 452 446 482 428 C486 446 474 466 454 476 C432 480 408 472 390 456 Z" fill="url(#dCheek)"/>
+<path d="M256 450 C274 448 290 452 301 462 C297 475 284 484 268 487 L254 478 Z" fill="url(#dCheek)"/>
+<!-- mid plane -->
+<path d="M474 140 C514 190 516 250 494 306 L478 332 L500 372 L494 436 L472 486 L464 542 L432 586 L392 612 L398 650 L560 620 L620 400 L610 140 Z" fill="#8C8474"/>
+<path d="M452 140 C494 194 494 256 474 308 L460 330 L484 372 L494 436 L520 300 L520 140 Z" fill="url(#dTaupe)"/>
+<path d="M494 436 L472 486 L464 542 L432 586 L392 612 L372 606 L420 574 L446 534 L456 484 Z" fill="url(#dTaupe)"/>
+<!-- shadow plane -->
+<path d="M516 150 C552 214 550 270 524 324 L512 352 L526 392 L522 446 L500 500 L494 554 L458 596 L412 622 L402 650 L570 630 L620 420 L620 150 Z" fill="#2F4A52"/>
+<path d="M576 226 C592 258 599 298 597 340 L620 340 L620 220 Z" fill="#8C8474"/>
+<!-- sockets -->
+<path d="M262 350 C286 342 322 344 346 354 L356 380 L344 400 C328 382 300 376 268 388 Z" fill="#8C8474"/>
+<path d="M386 356 C412 342 458 340 496 354 L504 378 C470 368 424 368 398 396 L386 388 Z" fill="#8C8474"/>
+<!-- under-eye bags -->
+<path d="M274 410 C294 422 320 422 338 410 C332 430 290 436 274 410 Z" fill="#CFC6B4"/>
+<path d="M398 412 C420 426 454 424 476 408 C468 438 416 444 398 412 Z" fill="#CFC6B4"/>
+<path d="M280 422 C298 433 318 432 332 422 M406 428 C426 439 454 437 470 422" fill="none" stroke="#8C8474" stroke-width="3" stroke-linecap="round"/>
+<!-- calm forehead creases -->
+<path d="M296 294 C336 286 396 286 446 295 C394 291 336 291 296 294 Z M312 264 C346 257 396 257 432 265 C394 262 346 262 312 264 Z" fill="#8C8474"/>
+</g>
+
+<!-- nose: front plane, side plane, underplane -->
+<path d="M354 358 L342 418 L319 462 L321 481 L346 487 L361 474 L371 430 L375 358 Z" fill="#F1ECE1"/>
+<path d="M375 358 L371 430 L361 474 L371 489 L398 488 L408 474 L401 453 L390 438 L386 400 L392 368 Z" fill="#8C8474"/>
+<path d="M390 440 L401 453 L408 474 L398 488 L386 484 L394 468 Z" fill="#2F4A52"/>
+<path d="M321 481 L346 487 L361 475 L371 489 L398 488 C390 499 378 500 368 496 C352 502 334 497 321 481 Z" fill="#2F4A52"/>
+<path d="M364 491 C371 484 383 484 389 488 C383 495 371 496 364 491 Z" fill="#1B1D1F"/>
+<path d="M330 487 C336 486 342 488 346 491 C340 494 334 492 330 487 Z" fill="#1B1D1F"/>
+<path d="M342 418 L319 462 L321 481" fill="none" stroke="#8C8474" stroke-width="2.5" stroke-linejoin="round"/>
+
+<!-- folds and level mouth -->
+<path d="M412 478 C428 494 438 514 438 538 C431 518 422 502 408 488 Z" fill="#8C8474"/>
+<path d="M312 488 C301 500 294 514 294 530 C300 516 308 505 317 495 Z" fill="#8C8474"/>
+<path d="M342 502 L352 522 L364 504 Z" fill="#CFC6B4"/>
+<path d="M306 543 C322 535 338 530 351 533 C364 529 392 534 418 543 Z" fill="#8C8474"/>
+<path d="M308 545 L416 545 C398 561 376 566 352 565 C332 563 318 556 308 545 Z" fill="#CFC6B4"/>
+<path d="M304 547 L412 547 C394 562 372 567 348 566 C328 564 314 557 304 547 Z" fill="url(#dCheek)"/>
+<path d="M299 541 C314 543 332 542 351 544 C374 542 402 543 426 541 C428 544 427 547 424 548 C400 548 374 549 351 549 C332 549 314 548 301 547 C298 546 297 543 299 541 Z" fill="#1B1D1F"/>
+<path d="M324 574 C346 581 376 580 400 569 C388 587 340 590 324 574 Z" fill="#8C8474"/>
+<path d="M328 599 C344 590 370 591 382 602 C372 614 340 614 328 599 Z" fill="#F1ECE1"/>
+<path d="M448 572 C442 590 430 604 412 615" fill="none" stroke="#2F4A52" stroke-width="4" stroke-linecap="round"/>
+
+<!-- eyes -->
+<path d="M282 396 C292 387 316 385 332 397 C318 408 296 408 282 396 Z" fill="#F1ECE1"/>
+<path d="M293 389 C298 386 311 386 315 390 C317 398 311 406 304 406 C296 405 291 397 293 389 Z" fill="#2F4A52"/>
+<circle cx="304" cy="396" r="5" fill="#1B1D1F"/>
+<path d="M276 393 C290 376 320 375 336 396 C320 389 296 388 278 398 Z" fill="#E9DDC6"/>
+<path d="M277 398 C292 386 320 385 337 398 C320 393 296 392 277 398 Z" fill="#1B1D1F"/>
+<path d="M399 398 C414 386 444 384 468 397 C448 410 418 412 399 398 Z" fill="#F1ECE1"/>
+<path d="M415 389 C422 385 437 385 441 389 C443 400 436 409 427 409 C418 408 412 398 415 389 Z" fill="#2F4A52"/>
+<circle cx="427" cy="397" r="5.8" fill="#1B1D1F"/>
+<path d="M394 395 C412 374 450 372 475 396 C450 387 416 387 396 400 Z" fill="#E9DDC6"/>
+<path d="M394 400 C414 385 450 384 477 399 C450 392 416 393 394 400 Z" fill="#1B1D1F"/>
+<circle cx="300" cy="395" r="1.7" fill="#F1ECE1"/><circle cx="422.5" cy="396" r="2" fill="#F1ECE1"/>
+<!-- relaxed eyebrows -->
+<path d="M263 343 C284 328 316 325 344 331 L342 340 C316 335 288 337 266 350 Z" fill="#4A4640"/>
+<path d="M388 333 C420 322 468 324 504 347 L499 352 C464 335 422 332 390 342 Z" fill="#4A4640"/>
+<path d="M284 336 L296 330 M306 333 L318 328 M410 334 L422 327 M434 332 L447 326 M460 334 L472 331" stroke="#CFC6B4" stroke-width="2.2" stroke-linecap="round"/>
+
+<!-- ear, held inside the shadow side -->
+<use href="#ear" fill="#8C8474"/>
+<path d="M543 396 C540 372 550 357 564 358 C577 361 579 378 574 396 C570 412 561 420 558 436 C556 450 552 458 546 454 C541 446 546 432 545 420 Z" fill="#2F4A52"/>
+<path d="M552 390 C552 376 558 368 564 370 C569 376 566 390 561 400 C557 408 555 414 552 420 C549 410 552 402 552 390 Z" fill="#8C8474"/>
+<path d="M536 418 C543 416 548 422 546 432 L537 440 Z" fill="#8C8474"/>
+<use href="#ear" fill="none" stroke="#1B1D1F" stroke-width="2"/>
+
+<!-- spectacles -->
+<g clip-path="url(#lensN)"><path d="M448 336 L468 336 L424 446 L404 446 Z M476 336 L483 336 L439 446 L432 446 Z" fill="url(#dBone)"/></g>
+<g fill="none" stroke="#2F4A52" stroke-width="3">
+<path d="M273 420 C286 442 320 446 338 418"/><path d="M388 420 C404 448 458 452 480 416"/>
+</g>
+<g fill="none" stroke="#1B1D1F" stroke-width="5" stroke-linecap="round">
+<ellipse cx="306" cy="391" rx="39" ry="47"/><ellipse cx="433" cy="391" rx="51" ry="48"/>
+<path d="M345 386 C354 370 372 370 382 386"/><path d="M483 382 L540 372"/>
+</g>
+<g fill="none" stroke="#E6B81C" stroke-width="2" stroke-linecap="round">
+<path d="M270 374 C278 352 294 343 310 345"/><path d="M386 372 C396 350 416 342 438 344"/><path d="M488 381 L534 373"/>
+</g>
+
+<!-- key contour of head -->
+<path d="M418 146 C352 144 300 178 280 236 C268 272 264 306 264 340 C264 356 274 366 274 382 C274 398 262 410 262 432 C262 462 266 486 270 508 C274 546 290 580 316 606 C338 628 366 638 398 637" fill="none" stroke="#4A4640" stroke-width="3" stroke-linecap="round"/>
+<path d="M480 244 l5 3 l-2 5 l-6 -2 Z M466 268 l4 1 l-1 4 l-4 -1 Z" fill="#8C8474"/>
+
+<!-- sleeve and cuff -->
+<path d="M620 930 L700 970 L700 980 L440 980 L470 950 Z" fill="#2F4A52"/>
+<path d="M680 800 L732 798 L780 818 L780 980 L680 980 L693 886 Z" fill="#E9DDC6"/>
+<path d="M693 900 L736 910 L780 900 L780 980 L680 980 Z" fill="#8C8474"/>
+<path d="M716 799 L730 884 L722 980" fill="none" stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M680 800 L693 886 L680 980 M680 800 L732 798 L780 818" fill="none" stroke="#4A4640" stroke-width="3" stroke-linejoin="round"/>
+
+<!-- hand: cast shadow and slipped dye plate -->
+<use href="#handAll" x="-9" y="15" fill="#2F4A52"/>
+<use href="#handAll" x="-4" y="4" fill="#E8A77C"/>
+
+<!-- fingers, little finger to index -->
+<g stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round" fill="#E9DDC6">
+<path d="M510 900 L486 902 L434 896 L414 898 L402 907 L384 928 L374 942 L376 950 L386 953 L404 945 L430 929 L448 927 L510 932 Z"/>
+</g>
+<path d="M386 952 L404 944 L430 928 L448 926 L508 931 L506 919 L446 915 L424 917 L400 935 L380 947 Z" fill="#8C8474"/>
+<g stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round" fill="#E9DDC6">
+<path d="M506 866 L482 868 L430 860 L408 862 L390 872 L356 904 L342 922 L343 931 L353 935 L374 927 L414 899 L434 897 L506 904 Z"/>
+</g>
+<path d="M353 934 L374 926 L414 898 L434 896 L504 903 L504 891 L432 884 L408 887 L370 915 L347 929 Z" fill="#8C8474"/>
+<g stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round" fill="#E9DDC6">
+<path d="M508 830 L490 830 L440 822 L420 823 L396 832 L350 868 L334 888 L334 898 L344 903 L366 893 L408 864 L430 861 L506 870 Z"/>
+</g>
+<path d="M344 902 L366 892 L408 863 L430 860 L504 869 L504 857 L430 848 L402 851 L362 881 L339 896 Z" fill="#8C8474"/>
+<g stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round" fill="#E9DDC6">
+<path d="M520 797 L470 786 L424 787 L406 794 L372 820 L353 842 L351 852 L361 858 L384 850 L420 826 L440 823 L510 834 Z"/>
+</g>
+<path d="M361 857 L384 849 L420 825 L440 822 L508 833 L508 820 L438 811 L414 813 L380 838 L357 850 Z" fill="#8C8474"/>
+
+<!-- light on the bent middle joints -->
+<path d="M424 789 L446 789 L432 806 L412 808 L392 822 L384 814 L407 796 Z M420 825 L438 825 L426 843 L402 846 L382 860 L374 852 L397 834 Z M409 864 L428 863 L418 880 L400 884 L384 896 L377 888 L391 874 Z M415 900 L430 899 L422 912 L404 922 L397 916 L404 908 Z" fill="#F1ECE1"/>
+<!-- nails -->
+<path d="M357 843 L370 828 L378 833 L365 847 Z M339 888 L351 874 L359 879 L346 892 Z M347 921 L358 908 L365 913 L353 925 Z M379 941 L387 931 L393 934 L385 944 Z" fill="#CFC6B4" stroke="#8C8474" stroke-width="1.5" stroke-linejoin="round"/>
+
+<!-- thumb and back of hand as one mass -->
+<path d="M642 832 L600 814 L560 784 L522 754 L480 736 L446 733 L430 741 L428 752 L440 762 L474 767 L502 782 L514 798 L500 808 L492 832 L485 868 L490 902 L504 932 L560 944 L642 938 Z" fill="#E9DDC6"/>
+<path d="M514 826 L560 836 L642 856 L642 938 L560 944 L504 932 L490 902 L486 868 Z" fill="url(#dSkin)"/>
+<path d="M504 932 L497 916 L560 918 L642 900 L642 938 L560 944 Z" fill="#8C8474"/>
+<path d="M560 934 L642 922 L642 938 L560 944 L508 933 Z" fill="#2F4A52"/>
+<path d="M440 762 L474 767 L502 782 L514 798 L548 812 L526 784 L508 770 L478 756 L432 753 Z" fill="#8C8474"/>
+<path d="M514 798 L502 782 L516 784 L534 802 L572 822 L536 812 Z" fill="#2F4A52"/>
+<path d="M522 757 L558 786 L596 815 L574 808 L540 782 L512 762 L482 748 L484 740 Z" fill="#F1ECE1"/>
+<path d="M436 742 L448 737 L460 739 L458 746 L438 748 Z" fill="#CFC6B4" stroke="#8C8474" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M482 742 L478 752 M489 745 L485 755" fill="none" stroke="#8C8474" stroke-width="2" stroke-linecap="round"/>
+<!-- tendons and planar knuckles -->
+<path d="M533 812 L616 846 L540 824 Z M521 848 L612 866 L524 858 Z M517 884 L606 884 L520 893 Z" fill="#CFC6B4"/>
+<g fill="#8C8474">
+<use href="#knuckle"/><use href="#knuckle" x="-10" y="35"/><use href="#knuckle" x="-14" y="70"/><use href="#knuckle" x="-3" y="98"/>
+</g>
+<path d="M642 832 L600 814 L560 784 L522 754 L480 736 L446 733 L430 741 L428 752 L440 762 L474 767 L502 782 L514 798 M504 932 L560 944 L642 938" fill="none" stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+<!-- heavy rings -->
+<g stroke="#1B1D1F" stroke-width="2.5" stroke-linejoin="round">
+<path d="M452 822 L473 826 L469 868 L448 864 Z" fill="#E6B81C"/>
+<path d="M447 831 L463 827 L477 836 L475 851 L460 858 L445 849 Z" fill="#E6B81C"/>
+<path d="M453 836 L463 833 L470 839 L469 848 L460 851 L451 846 Z" fill="#1F4FA3"/>
+<path d="M453 862 L467 864 L465 902 L449 899 Z" fill="#E6B81C"/>
+<path d="M463 898 L480 900 L482 931 L463 929 Z" fill="#E6B81C"/>
+<path d="M463 906 L479 907 L480 920 L464 919 Z" fill="#A6452A"/>
+</g>
+<path d="M450 889 L465 891 L464 900 L451 897 Z M450 856 L460 860 L468 857 L467 866 L450 862 Z" fill="#8C8474"/>
+<path d="M455 837 L462 835 L457 842 L453 843 Z M456 868 L462 869 L461 877 L455 876 Z" fill="#F1ECE1"/>
+
+<!-- shirt cuff over the wrist -->
+<path d="M638 820 L682 806 L695 886 L684 970 L636 954 L647 886 Z" fill="#F1ECE1" stroke="#4A4640" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M646 898 L693 902 L684 968 L637 953 Z" fill="url(#dTaupe)"/>
+<path d="M662 866 L678 864 L681 886 L664 888 Z" fill="#E6B81C" stroke="#1B1D1F" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+
+<!-- cabinet card edge: slipped plate line and handling wear -->
+<rect x="26" y="26" width="748" height="948" fill="none" stroke="#4A4640" stroke-width="2"/>
+<rect x="13" y="13" width="774" height="974" fill="none" stroke="#CFC6B4" stroke-width="2"/>
+<path d="M0 0 L22 0 L9 7 L0 20 Z M800 1000 L774 1000 L790 991 L800 972 Z M800 0 L800 13 L789 0 Z" fill="#CFC6B4"/>
+<path d="M774 92 L762 98 L768 108 L774 112 Z M26 872 L35 878 L30 890 L26 892 Z M640 26 L648 33 L660 26 Z" fill="#F1ECE1"/>
+<path d="M92 58 l8 3 l-4 4 Z M722 560 l4 7 l-5 -2 Z" fill="#E9DDC6"/>
+</svg>

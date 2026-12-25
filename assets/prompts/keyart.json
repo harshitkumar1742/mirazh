@@ -1,0 +1,55 @@
+{
+  "category": "keyart",
+  "$comment": "Main-menu travel poster pair. Identical composition: the menu dissolves 'then' into 'now' and then into the live scene. The 'now' prompt is an edit pass that references 'then'. Bottom 16% is a plain abyss #16272B band for the menu rows; top-left third stays dark and quiet for the salt-white wordmark. Dark key since 22 Dec (user: \"slightly darker and grotesque, too yellow and bright\"; more anti-hero): mood dark adds teal-black, slate, oxblood and bruised ochre inks. v2 (22 Dec, user: \"dark but not more appealing; more exaggerated, a different world\"): surreal 1970s Soviet sci-fi / travel-poster exaggeration.",
+  "defaults": {
+    "aspect": "16:9",
+    "size": [
+      2560,
+      1440
+    ],
+    "format": "jpg",
+    "suffix": "dark",
+    "refs": [
+      "palette-card",
+      "sanatorium-terrace"
+    ],
+    "finish": {
+      "palettePull": 0.06,
+      "grain": 0.02
+    },
+    "claude": {
+      "texture": "litho",
+      "brief": "16:9 menu poster. The bottom 16% of the canvas (y > 1216 of 1440) must be a single plain flat rect of abyss teal-black #16272B with nothing on it (light menu rows are typeset there in code). The top-left third (x < 850, y < 480) must stay dark and quiet: low detail, mostly abyss/shadowTeal sky, no bright shapes, because a large salt-white MIRAZH wordmark is set over it in code. Everything else is the illustration, with one clear focal point.",
+      "mood": "dark",
+      "rubric": "(7) APPEAL / EXAGGERATION: does it show a striking, different world with a clear focal point, bold exaggerated scale and strong graphic silhouettes, beautiful rather than murky? A literal street scene or a flat, evenly busy composition caps the score at 6. Also check the layout: a dark quiet top-left third and a plain #16272B bottom band."
+    }
+  },
+  "assets": [
+    {
+      "name": "poster-then",
+      "procedural": {
+        "kind": "keyart",
+        "params": {
+          "era": "then"
+        }
+      },
+      "prompt": "A 1970s lithographic poster in the spirit of Soviet science-fiction film posters and exaggerated travel posters: bold, surreal, monumental, printed in a dark storm-dusk key (abyss teal-black, shadowTeal, oxblood, bruised ochre, salt-white accents), limited inks, coarse halftone, misregistration. A striking different world with one clear focal point. Forced perspective from a low viewpoint on the promenade of a resort-port at the moment the sea is just starting to leave: a colossal ocean liner, absurdly huge, its bow looming over the promenade and filling the right half of the frame, rust bleeding down its towering hull in long oxblood streaks, a few dark portholes, its keel already touching the exposed wet seabed; the sea a thin, dark, oily strip drawing back to the horizon. A giant swollen sun filling about a third of the sky, centre-right behind the liner, drawn as bold concentric oxide, ochre and bone rings, cut by thin black smoke bars. On the left edge, an absurdly tall, thin resort tower leaning steeply, dark windows, parasols on its roof torn to ribs. A lighthouse on a rock far out, already standing above dry sand. A long straight road running from the foreground out across the seabed to the horizon, vanishing under the sun. Tiny human figures on the promenade for scale, a single small figure in the foreground casting an impossibly long shadow toward the liner. Carrion gulls as sharp black chevrons. Heavy graphic shapes, strong silhouettes, deliberate geometry, beautiful and menacing, not murky. No gore, no text."
+    },
+    {
+      "name": "poster-now",
+      "refs": [
+        "poster-then"
+      ],
+      "procedural": {
+        "kind": "keyart",
+        "params": {
+          "era": "now"
+        }
+      },
+      "prompt": "The same poster, identical composition, viewpoint, inks and dark key, decades later: the sea is gone entirely; the seabed is a vast pale bone-and-taupe salt plain with oxblood brine pools like stains; the colossal liner now sits stranded and tilted on a salt dune, gutted, hull plates peeling, rust streaks longer; whale and fish skeletons the size of buses lie on the salt, bone-white ribs; the lighthouse stands alone on its rock in the middle of the dry plain; the long road runs out across the salt to the horizon; the leaning tower leans further, the parasol ribs bare; vultures instead of gulls; a heat mirage shimmers at the horizon under the giant sun; the tiny figure and its long shadow remain. Keep the dark quiet top-left third and the plain #16272B bottom band.",
+      "claude": {
+        "editOf": "poster-then"
+      }
+    }
+  ]
+}

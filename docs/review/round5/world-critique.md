@@ -1,0 +1,4 @@
+# World critique, round 5 — Fable critic, screenshot-only — 6/10 (plateau: 5.5 → 5.5 → 5.5 → 6 → 6)
+chase 6.5 · dusk 4.5 · mikro 6 · mirage 6.5 · seawall 5.5 · tideline 5.5
+Set gaps: seabed still reads procedural (cell size/line weight); value compression (no true black point, no paper-white salt); no layered aerial perspective; jagged shadow edges; floating car/ships, tan box behind the car; no life/scale cues (figures, birds, laundry, weeds, litter); clones (cranes, terraces, distant ships, lamp posts); dusk lacks lighting design (muddy grey sky, banded glow streaks, too-bright cyan window cards).
+Lead response (final world round per the Lenny "cap iterations" rule): fine crack network to 160 m + softer large plates + salt blooms; black point lowered; aerial perspective in the atmosphere pass; peach-to-slate dusk sky; tighter shadow box; crisp brine pools. World agent: final pass on clones, sea wall tide band, tideline framing, dusk windows, life cues.

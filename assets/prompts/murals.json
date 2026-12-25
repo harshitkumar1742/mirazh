@@ -1,0 +1,97 @@
+{
+  "category": "murals",
+  "$comment": "Mosaic murals for tower end walls (landmarks; the HUD bearing strip uses their names). Vertical 9:16, flat frontal, edge to edge.",
+  "defaults": {
+    "aspect": "9:16",
+    "size": [
+      1152,
+      2048
+    ],
+    "format": "webp",
+    "suffix": "flat",
+    "refs": [
+      "palette-card",
+      "tower-mural"
+    ],
+    "finish": {
+      "palettePull": 0.08,
+      "grain": 0.02
+    },
+    "claude": {
+      "texture": "mosaic",
+      "viewBox": [
+        900,
+        1600
+      ],
+      "brief": "Vertical 9:16 mural that fills the whole frame edge to edge (no sky margin, no frame of empty paper); a tiled border of alternating squares is welcome. One monumental central figure readable from 300 m away, 5-6 colours. The design must look like a Soviet-era / Yugoslav housing-block mosaic, not a cartoon."
+    }
+  },
+  "assets": [
+    {
+      "name": "the-diver",
+      "title": "The Diver",
+      "procedural": {
+        "kind": "mosaic",
+        "params": {
+          "motif": "diver"
+        }
+      },
+      "prompt": "Monumental mosaic mural for the blank end wall of a 16-storey concrete housing block, vertical 9:16. A stylised diver in mid-plunge, head down, arms forward, surrounded by geometric fish and concentric wave rings, a radiating sun above. Small square glazed ceramic tiles, visible grout, some tiles missing, faint rain streaks. Colours limited to cobalt blue, sulfur yellow, mint green, off-white and rust. Flat frontal orthographic view, even light, fills the frame edge to edge."
+    },
+    {
+      "name": "the-ferry-sun",
+      "title": "The Ferry Sun",
+      "procedural": {
+        "kind": "mosaic",
+        "params": {
+          "motif": "ferrySun"
+        }
+      },
+      "prompt": "Monumental mosaic mural, vertical 9:16. A white passenger ferry in profile sailing under an enormous radiating sun of concentric rings, a sea drawn as rows of scale-shaped waves, gulls. Small square glazed ceramic tiles, visible grout, some tiles missing. Cobalt, sulfur, mint, off-white and rust only. Flat frontal orthographic view, fills the frame edge to edge."
+    },
+    {
+      "name": "the-shoal",
+      "title": "The Shoal",
+      "procedural": {
+        "kind": "mosaic",
+        "params": {
+          "motif": "shoal"
+        }
+      },
+      "prompt": "Monumental mosaic mural, vertical 9:16. A great spiral shoal of stylised fish circling a small sun-like centre on concentric rings of blue water. Small square glazed ceramic tiles, visible grout, some tiles missing. Cobalt, sulfur, mint, apricot, off-white and rust only. Flat frontal orthographic view, fills the frame edge to edge."
+    },
+    {
+      "name": "the-lighthouse",
+      "title": "The Lighthouse",
+      "procedural": {
+        "kind": "mosaic",
+        "params": {
+          "motif": "lighthouse"
+        }
+      },
+      "prompt": "Monumental mosaic mural, vertical 9:16. A striped lighthouse on angular rocks throwing a fan of alternating yellow and white beams across a pale sky, stylised waves below, gulls. Small square glazed ceramic tiles, visible grout, some tiles missing. Cobalt, sulfur, mint, off-white and rust only. Flat frontal orthographic view, fills the frame edge to edge."
+    },
+    {
+      "name": "the-anchor",
+      "title": "The Anchor",
+      "procedural": {
+        "kind": "mosaic",
+        "params": {
+          "motif": "anchor"
+        }
+      },
+      "prompt": "Monumental mosaic mural, vertical 9:16. A huge sulfur-yellow anchor wrapped in a white rope inside a cobalt medallion, starfish along the bottom, striped mint and pale blue ground. Small square glazed ceramic tiles, visible grout, some tiles missing. Flat frontal orthographic view, fills the frame edge to edge."
+    },
+    {
+      "name": "the-tide-clock",
+      "title": "The Tide Clock",
+      "procedural": {
+        "kind": "mosaic",
+        "params": {
+          "motif": "tideClock"
+        }
+      },
+      "prompt": "Monumental mosaic mural, vertical 9:16. An astronomical tide clock: concentric rings with a ring of twelve moon phases, a sun at the centre, two clock hands, and below it stepped bands of water falling from deep blue to dry pale sand. Small square glazed ceramic tiles, visible grout, some tiles missing. Cobalt, sulfur, mint, off-white and rust only. Flat frontal orthographic view, fills the frame edge to edge."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+assets/raw/
+docs/shots/tmp/
+.DS_Store
+radio/*
+!radio/README.txt
+
+# private notes, not published
+docs/DEMO_SCRIPT.md
+planning/03-architecture.md

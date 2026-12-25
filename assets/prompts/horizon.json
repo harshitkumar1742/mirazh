@@ -1,0 +1,39 @@
+{
+  "category": "horizon",
+  "$comment": "Ultra-wide horizon band (16:1) with alpha: transparent sky above the ranges. Seamless left-right (it wraps 360°).",
+  "defaults": {
+    "format": "webp",
+    "suffix": "default",
+    "refs": [
+      "palette-card",
+      "seabed-ship"
+    ],
+    "claude": {
+      "texture": "haze",
+      "viewBox": [
+        8192,
+        512
+      ],
+      "brief": "16:1 band. Everything above the mountains must be TRANSPARENT (draw no sky rect). The horizon line is at y = 410; below it, a salt-flat band in salt/haze tones to the bottom. Three layers of low mountains/hills fading into dust haze, peaks at most ~250 px above the horizon, plus tiny distant cranes and two or three stranded ships on the flat, sparse. The far left and far right edges must line up (same heights and colours at x=0 and x=8192) so it wraps 360 degrees."
+    }
+  },
+  "assets": [
+    {
+      "name": "horizon-band",
+      "aspect": "16:1",
+      "size": [
+        8192,
+        512
+      ],
+      "procedural": {
+        "kind": "horizon"
+      },
+      "finish": {
+        "palettePull": 0.05,
+        "grain": 0.012,
+        "pullShadowsToTeal": 0
+      },
+      "prompt": "Extremely wide panorama, 16:1. A white salt flat to a dead-level horizon under pale haze; far away, stranded cargo ships sitting upright on dry land and rows of idle port gantry cranes, tiny against the sky; distant low mountains dissolved in dust. Empty lower band. Telephoto compression."
+    }
+  ]
+}

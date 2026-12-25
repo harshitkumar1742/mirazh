@@ -1,0 +1,54 @@
+{
+  "category": "cinema",
+  "$comment": "Film hoardings for the Naaz Talkies cinema and street walls (2:3 portrait). Homage to hand-painted Bollywood hoardings: ORIGINAL art, generic silhouetted figures, no real actor's likeness and no copy of any real film poster. The hand-lettered title is part of the design (claude.lettering), the one written exception to the no-text rule.",
+  "defaults": {
+    "aspect": "2:3",
+    "size": [
+      1024,
+      1536
+    ],
+    "format": "webp",
+    "suffix": "none",
+    "refs": [
+      "palette-card"
+    ],
+    "finish": {
+      "palettePull": 0.06,
+      "grain": 0.02
+    },
+    "claude": {
+      "texture": "litho",
+      "mood": "hoarding",
+      "lettering": true,
+      "brief": "Portrait 2:3 hand-painted film hoarding in the tradition of 1970s Indian cinema banners, printed in the game's dark lithographic key. Composition in three bands: the picture fills the top ~70 %, the hand-lettered TITLE sits in a band across the lower third (one or two lines, filling about 85 % of the width, letters at least 1/9 of the canvas height, spelled exactly as given), and a thin plain border in bone or ochre frames the whole sheet. Figures are SILHOUETTES or flat stylised generic figures with NO facial features (no eyes, nose, mouth): nobody may resemble a real person, and the image must not imitate any existing film poster. Bold simple shapes and strong value contrast so it reads from a moving car and under a sodium street lamp at night: keep the title in a light ink (bone / salt / ochre) on a dark band or dark on a light band. Melodramatic, theatrical, a little kitsch. No credits, taglines, small print, numbers or logos. DRAMA — FULL BLOCKBUSTER MELODRAMA, over the top on purpose: the hero silhouette TOWERS and fills the frame in a heroic or anguished pose; strong DIAGONAL composition (dutch tilt, a pose or a beam cutting corner to corner); light rays radiating from the blast or the sun behind the figures; a blood-red or burning-orange sky (use oxide, oxblood, ochre, apricot, sulfur and signal red generously here: this set is bolder and more saturated than the rest of the game, darks still abyss/ink); explosions, flying sparks and embers, slanting rain streaks, a fork of lightning where the mood allows; where the story fits, a tearful heroine's silhouette (a single bone teardrop shape on a blank face is allowed, nothing else) and a huge looming villain shadow in the sky or across a wall. The TITLE is giant: block capitals with a 3D extrusion (each letter offset-repeated down-right in a darker ink), a hard drop shadow, and flames or sparks licking off the tops of the letters.",
+      "rubric": "(7) HOARDING: does it read instantly as a hand-painted film poster (dramatic pose, big title, one mood)? Is the title spelled exactly right and legible at thumbnail size? Faces must be blank silhouettes: any detailed or recognisable face is a fail. DRAMA: does it scream blockbuster melodrama from across a street? Tame or flat caps at 6."
+    }
+  },
+  "assets": [
+    {
+      "name": "dhurandhar",
+      "title": "DHURANDHAR (action)",
+      "prompt": "Title to letter, exactly: DHURANDHAR (ten letters: D-H-U-R-A-N-D-H-A-R, on one line). ACTION. A lone hero in full black silhouette TOWERS over the frame from a very low camera angle, on a dutch-tilted diagonal: long coat whipping sideways in the blast wind, one fist clenched, head slightly bowed, walking toward us and away from an enormous explosion that fills the sky behind him: a blood-red and burning-orange fireball (signal red, oxide, oxblood, ochre and bone at the core) with rays radiating from it to every edge, rolling halftone smoke, flying debris, sparks and embers. Below, a jagged burning city skyline of tower blocks, water tanks and port cranes in teal-black, windows lit ochre, one crane toppling. Across the smoke, the huge looming shadow-shape of a villain in a wide-brimmed hat. Slanting rain streaks and one fork of lightning. His long shadow rakes toward the viewer over rubble. Title in giant bone-white capitals with a deep oxblood 3D extrusion and flames licking off the letter tops."
+    },
+    {
+      "name": "dil-ka-sahil",
+      "title": "DIL KA SAHIL (romance)",
+      "prompt": "Title to letter, exactly: DIL KA SAHIL (three words on one or two lines: D-I-L, K-A, S-A-H-I-L). ROMANCE, at full melodrama. On the end of a pier thrusting diagonally into the frame, a towering faceless hero in silhouette flings his arms wide, leaning back, coat flying; a faceless heroine runs toward him, her enormous dupatta scarf streaming in a great diagonal ribbon of apricot and signal red right across the sky. Behind them a colossal burning-orange sun with thick rays radiating to the corners, the sky blood-red at the top; a storm breaking on one side: slanting rain streaks and a fork of lightning; gulls scattering. In the clouds above, the looming dark shadow of a disapproving father figure in a turban, arms folded. A single bone teardrop on the heroine's blank face. Rose petals or sparks whirl through the air. Title in giant ochre capitals with a dark 3D extrusion, a small painted heart and little flames."
+    },
+    {
+      "name": "saahil-se-door",
+      "title": "SAAHIL SE DOOR (tragedy)",
+      "prompt": "Title to letter, exactly: SAAHIL SE DOOR (three words on two lines: S-A-A-H-I-L then S-E D-O-O-R). TRAGEDY ('far from the shore'), at full melodrama. A towering faceless heroine in a sari, in silhouette, fallen to her knees on dry sand with one arm flung up to the sky and her head thrown back, a single bone teardrop on her blank face, her sari end tearing away on the wind in a long diagonal streak of signal red; a hurricane lantern smashed and burning beside her, sparks rising. Beyond her a wrecked rowing boat tilts in the sand and, far off on a diagonal, a ship burns on the dry seabed under a blood-red and burning-orange storm sky; a break in the cloud throws thick radiating light rays down onto her; lightning forks; rain slants across everything. In the cloud, the faint giant silhouette of the hero she lost, turning away. Carrion gulls. Title in giant tall bone capitals with an oxblood 3D extrusion, cracked like dry salt, small flames at the edges."
+    },
+    {
+      "name": "sholay",
+      "title": "SHOLAY (dusty western)",
+      "prompt": "Title to letter, exactly: SHOLAY (six letters: S-H-O-L-A-Y, on one line). DUSTY WESTERN, at full melodrama. Two faceless horsemen in black silhouette rear up side by side on a rocky ridge that cuts the frame on a steep diagonal, horses' manes and the riders' scarves streaming, one rider with an arm thrown up; behind them a colossal burning sun in sodium, sulfur and signal red with thick rays radiating to every corner, dust clouds in coarse halftone boiling up from the hooves, embers and sparks flying. Boulders and a dry gorge below, a tiny steam train crossing a bridge far away. Filling the sky above, the huge looming shadow of a bandit chief in a headband and bandolier-less plain coat, arms folded, blank face. Vultures. Title in giant bone capitals with an oxblood 3D extrusion, cracked like baked earth, flames licking off the tops."
+    },
+    {
+      "name": "3-idiots",
+      "title": "3 IDIOTS (campus comedy)",
+      "prompt": "Title to letter, exactly: 3 IDIOTS (the numeral 3, a space, then I-D-I-O-T-S; on one line, the 3 extra large). JOYFUL CAMPUS COMEDY, loud and happy. Three faceless student silhouettes caught mid-leap high in the air in three different silly poses (one star-jump, one heel-click with a satchel flying, one with arms windmilling), on a rising diagonal from lower left to upper right; a graduation cap spinning away at the top, loose pages, a compass and a paper aeroplane scattering around them. Behind them a huge sulfur and sodium sunburst with broad alternating rays filling the whole sky, a domed college building with an arcade and a water tower below in apricot and mint, a bicycle fallen on the lawn. No rain, no fire: confetti and stars instead. Bright: sulfur, sodium, apricot, mint and skyEnamel against abyss silhouettes. Title in giant sulfur capitals with a cobalt 3D extrusion, letters bouncing off the baseline, little stars and sparks popping off them."
+    }
+  ]
+}

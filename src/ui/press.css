@@ -1,0 +1,366 @@
+/* MIRAZH paper UI, second pressing. Loaded last.
+   Everything here is laid out on a 1600×900 sheet and zoomed with --k (prefs.ts), so type holds
+   its size from 1280×720 to 2560×1440. No vw/vh inside zoomed sheets. Terse by rule: if a player
+   would not miss a word, it is not printed. */
+
+/* ---------- scale ---------- */
+#hud, #ui > .doc, #ui > .dlg, #ui > .district, .pause, .logbook, .chart { zoom: var(--k, 1); }
+
+/* ---------- reduce motion: sheets are simply there ---------- */
+body.calm *, body.calm *::before, body.calm *::after { animation-duration: 0s !important; animation-delay: 0s !important; transition-duration: 0s !important; }
+body.calm .hud.jolt, body.calm .result.slammed { animation: none !important; }
+body.calm .menu.departing .menu-poster { animation: none; }
+
+.boxes { display: flex; flex-wrap: wrap; gap: 3px; }
+.boxes i { width: 10px; height: 10px; border: 1.3px solid var(--ink); }
+.boxes i.x { background: var(--ink); }
+
+/* ---------- compass strip: only while there is somewhere to go ---------- */
+.h-brg:not(.has-obj):not(.has-call) { display: none; }
+.h-brg.has-obj, .h-brg.has-call { width: 440px; }
+.brg-row .obj .t { font: 900 22px/1 var(--sign); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.h-brg .brg-flag.brg-way { display: none; }
+.h-brg .brg-flag.brg-way.on { display: block; }
+.brg-flag.brg-way .fl, .brg-flag.pencil .fl { background: var(--bond); box-shadow: inset 0 0 0 1.5px var(--ink); font: 900 14px/1 var(--sign); }
+.brg-flag.brg-way .fl::after, .brg-flag.pencil .fl::after { background: var(--ink); }
+
+/* ---------- the ticket: speed, and nothing else until it matters ---------- */
+.h-foot { flex-direction: column-reverse; align-items: flex-start; gap: 8px; }
+.h-ticket:not(.timed) { clip-path: inset(0 108px 0 0); margin-right: -108px; }
+/* no money showing: the ticket is cut down to the speed line */
+.h-ticket:not(.paid) { clip-path: inset(0 0 44px 0); margin-bottom: -44px; }
+.h-ticket:not(.paid):not(.timed) { clip-path: inset(0 108px 44px 0); }
+.h-ticket:not(.timed) .tk-stub { display: none; }
+.tk-fare { visibility: hidden; }
+.h-ticket.walking .tk-fare { border-top: 0; padding-top: 14px; }
+.h-ticket.paid .tk-fare { visibility: visible; }
+.tk-cash .v { font-size: 28px; }
+.tk-stub { justify-content: center; height: 60px; top: 6px; }
+.tk-stub .st { font: 400 22px/1 var(--mono); letter-spacing: -.04em; }
+
+/* on foot there is no speed to print: no ticket, unless money or a clock is showing */
+.h-ticket.walking:not(.paid):not(.timed) { display: none; }
+
+/* punched stubs above the ticket: things measured, and the two prompts */
+.h-stubs { flex-direction: column-reverse; }
+.stub.live, .h-take { display: none; }
+.stub.live.on, .h-take.on { display: flex; }
+.h-take { align-items: center; font: 900 20px/1 var(--sign); letter-spacing: .16em; }
+.h-take .k { font: 400 13px/1 var(--mono); border: 1.5px solid var(--ink); padding: 4px 7px 3px; letter-spacing: 0; }
+.stub.score b.v, .stub.mark b.v { font: 900 54px/.8 var(--sign); text-shadow: 1.5px 1px 0 rgba(166, 69, 42, .32); }
+.stub.score, .stub.mark, .stub.act { padding: 11px 16px 9px 22px; align-items: flex-end; }
+.stub .air { gap: 5px; }
+.stub.act b.v { font: 400 26px/1 var(--mono); letter-spacing: -.04em; }
+.stub.act.punched { animation: punch 120ms steps(2, jump-end); }
+.stub.warn { background-color: var(--sulfur); align-items: center; }
+.stub.warn .k { font: 900 16px/1 var(--sign); letter-spacing: .2em; }
+/* the car radio: which station, for a few seconds after V */
+.stub.radio { align-items: center; padding: 8px 14px 7px 20px; gap: 12px; }
+.stub.radio .k { font: 900 11px/1 var(--sign); letter-spacing: .24em; opacity: .7; }
+.stub.radio .st { font: 900 20px/1 var(--sign); letter-spacing: .12em; }
+/* Retro 90s: the set's faceplate around YouTube's own player. It is on screen whenever the station plays */
+.radio-set { position: fixed; right: 22px; top: 50%; transform: translateY(-50%); z-index: 40; padding: 7px 8px 8px; background: var(--ink); color: var(--buff); border-radius: 3px; visibility: hidden; pointer-events: none; }
+.radio-set.on { visibility: visible; pointer-events: auto; }
+.radio-set .rs-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.radio-set .rs-name { font: 900 15px/1 var(--sign); letter-spacing: .2em; }
+.radio-set .rs-keys { display: flex; gap: 4px; }
+.radio-set button { all: unset; cursor: pointer; font-size: 9px; line-height: 1; padding: 5px 8px; border: 1px solid currentColor; border-radius: 2px; }
+.radio-set button:hover { background: var(--buff); color: var(--ink); }
+.radio-set .rs-screen { background: var(--ink); overflow: hidden; }
+.radio-set .rs-screen iframe { display: block; border: 0; }
+.radio-set .rs-title { margin-top: 6px; width: 200px; font: 400 10px/1.2 var(--mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .8; }
+.stub.lifted { animation: lift-out 120ms var(--step) both; }
+
+/* ---------- signal hoist: one flag up the halyard per level of pursuit, and one word ---------- */
+.h-sig { position: absolute; top: 20px; right: var(--inset); width: 204px; display: none; --fx: 0px; --fy: -24px; }
+.h-sig.on { display: block; }
+.sig-svg { display: block; width: 204px; height: 235px; overflow: visible; }
+.sig-svg .spar { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: square; }
+.sig-svg .spar.halo { stroke: var(--salt); stroke-width: 6.5; }
+.sig-svg .halyard { stroke: var(--ink); stroke-width: 1.1; }
+.sig-svg .toggle { fill: var(--salt); stroke: var(--ink); stroke-width: 1.1; }
+.f-y { fill: var(--sulfur); } .f-r { fill: var(--signal); } .f-w { fill: var(--salt); } .f-k { fill: var(--ink); }
+.f-halo { fill: var(--salt); }
+.f-edge { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.sig-svg .fl.hoist { animation: sig-hoist 170ms steps(3, jump-end) both; }
+@keyframes sig-hoist { 0% { translate: 0 70px; } 100% { translate: 0 0; } }
+.h-sig.search .fl { animation: blink 1s steps(1, end) infinite; }
+.sig-tag { display: flex; justify-content: flex-end; margin: 6px 10px 0 0; }
+.sig-tag .f { font: 900 32px/1 var(--sign); letter-spacing: .08em; padding: 4px 11px 1px; background: var(--signal); color: var(--salt); }
+.h-sig.search .sig-tag .f { background: var(--bond); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.h-sig:not(.search):not(.pursuit) .sig-tag .f { background: var(--ink); }
+.sig-bar { display: none; grid-template-columns: repeat(10, 1fr); gap: 2px; width: 132px; margin: 5px 8px 0 auto; padding: 3px; background: var(--bond); box-shadow: inset 0 0 0 1px var(--ink); }
+.h-sig.search .sig-bar { display: grid; }
+.sig-bar i { height: 9px; background: var(--bone); }
+.sig-bar i.x { background: var(--ink); }
+body.night .h-sig .sig-svg .spar:not(.halo), body.night .h-sig .halyard { stroke: var(--ink); }
+
+/* ---------- minimap ---------- */
+.mm-n { font-size: 13px; }
+
+/* ---------- brief: the job's name, one line, a face ---------- */
+.doc.brief { width: 430px; display: flex; gap: 18px; align-items: flex-start; padding: 26px 24px 16px; }
+.brief .doc-portrait { margin: 0; flex: none; width: 96px; height: 119px; padding: 5px; background: var(--bone); }
+.brief .doc-portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.br-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.brief .doc-title { margin: 0 0 10px; font-size: 42px; }
+.br-line { margin: 0; font: 400 18px/1.35 var(--text); }
+.br-line b { display: block; margin-bottom: 4px; font: 900 13px/1 var(--sign); letter-spacing: .24em; color: var(--asphalt); }
+.br-foot { margin-top: 12px; display: flex; justify-content: flex-end; }
+.br-foot kbd { margin: 0; }
+.brief.slim { width: 280px; padding: 20px 18px 12px; }
+.brief.slim .doc-portrait, .brief.slim .br-line { display: none; }
+.brief.slim .doc-title { font-size: 28px; margin-bottom: 4px; }
+.brief.slim .br-foot { margin-top: 2px; }
+
+/* ---------- subtitles: bottom centre, under the car ---------- */
+.dlg { position: absolute; left: 50%; bottom: var(--inset); width: 580px; translate: -50% 0; --tx: -50%; --fx: 0px; --fy: 18px;
+  display: none; gap: 16px; align-items: stretch; padding: 14px 20px 14px 16px; box-shadow: inset 0 0 0 1px var(--ink); }
+.dlg.on { display: flex; }
+.dlg.spoken { background: var(--bond) var(--card) 0 0 / 100% 100% no-repeat; }
+body.form-open .dlg { bottom: var(--inset); }
+.sb-ph { display: none; margin: 0; flex: none; width: 66px; height: 82px; padding: 3px; background: var(--bone); }
+.dlg.has-face .sb-ph { display: block; }
+.sb-ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.sb-main { flex: 1; min-width: 0; }
+.sb-who b { display: inline-block; font: 900 15px/1 var(--sign); letter-spacing: .22em; background: var(--ink); color: var(--salt); padding: 4px 8px 2px 10px; }
+.sb-text { margin: 8px 0 0; font: 400 22px/1.28 var(--text); }
+.sb-text span { visibility: hidden; }
+.sb-text span.said { visibility: visible; }
+.sb-next { align-self: flex-end; }
+.sb-next kbd { margin: 0; }
+
+/* ---------- the payoff: one typed line, the money counted, the stamp ---------- */
+.doc.result { width: 560px; min-height: 180px; padding: 30px 28px 22px; }
+.res-line { min-height: 15px; font: 400 13px/1.35 var(--mono); letter-spacing: .04em; padding-right: 8px; }
+.res-line.typed::after { content: ''; display: inline-block; width: 8px; height: 13px; margin-left: 2px; vertical-align: -2px; background: var(--ink); }
+.remit { margin-top: 16px; }
+.remit .rv { font: 900 104px/.8 var(--sign); letter-spacing: .005em; text-shadow: 2px 1.5px 0 rgba(166, 69, 42, .3); -webkit-text-stroke: .4px currentColor; }
+.res-stamp { position: absolute; right: 24px; top: 46px; --sr: -9deg; rotate: var(--sr); visibility: hidden; mix-blend-mode: multiply; opacity: .92;
+  border: 5px solid currentColor; padding: 9px 16px 5px; color: var(--cobalt); -webkit-mask: var(--stamp) 0 0 / 240px; mask: var(--stamp) 0 0 / 240px; }
+.res-stamp::before { content: ''; position: absolute; inset: 4px; border: 2px solid currentColor; }
+.res-stamp span { font: 900 50px/.86 var(--sign); letter-spacing: .06em; }
+.res-stamp.stamped { visibility: visible; animation: slam-big 130ms steps(3, jump-end) both; }
+.result.void .res-stamp, .result.impound .res-stamp { color: var(--oxide); --sr: 6deg; }
+.result.void .res-stamp span { font-size: 70px; }
+.result.impound .res-stamp span { font-size: 42px; }
+.result.slammed { animation: slammed 70ms steps(1, end); }
+.result .retry { display: flex; align-items: center; gap: 12px; margin-top: 96px; padding-top: 12px; border-top: 3px double var(--ink); --fx: 0px; --fy: 10px; }
+.result .retry .k { font: 400 15px/1 var(--mono); border: 2px solid var(--ink); padding: 5px 9px 4px; }
+.result .retry span { font: 900 26px/1 var(--sign); letter-spacing: .12em; }
+
+/* ---------- district: an enamel street plate, the name and nothing else ---------- */
+.district { left: 50%; top: 130px; translate: -50% 0; --tx: -50%; --fx: 0px; --fy: -30px; display: none; padding: 20px 56px 14px; }
+.district.on { display: block; }
+.district .screw.s1 { left: 18px; top: 50%; margin-top: -4px; } .district .screw.s2 { right: 18px; top: 50%; margin-top: -4px; }
+.ds-name { font: 900 64px/.9 var(--sign); letter-spacing: .06em; white-space: nowrap; }
+
+/* ---------- pause / controls / settings: one notice, three faces ---------- */
+.pause, .logbook { position: fixed; inset: 0; z-index: 25; display: none; pointer-events: auto; background: rgba(27, 29, 31, .5); }
+.pause.on { display: block; }
+.pz-card.card { left: 120px; top: 104px; width: 400px; padding: 30px 30px 26px; box-shadow: inset 0 0 0 1px var(--ink); --fx: 0px; --fy: 30px;
+  -webkit-mask: radial-gradient(circle at 50% 0, #0000 2.6px, #000 3.1px) 0 0 / 11px 100% repeat-x; mask: radial-gradient(circle at 50% 0, #0000 2.6px, #000 3.1px) 0 0 / 11px 100% repeat-x; }
+.pz-card.controls { width: 640px; }
+.pz-card h2 { margin: 0 0 18px; font: 900 84px/.84 var(--sign); text-transform: uppercase; text-shadow: 2px 1.5px 0 rgba(166, 69, 42, .3); -webkit-text-stroke: .4px currentColor; }
+.pz-actions { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
+.pz-actions li { display: flex; justify-content: space-between; align-items: center; padding: 10px 10px 7px; border-bottom: 1px solid var(--bone); cursor: pointer; }
+.pz-actions li .l { font: 900 28px/1 var(--sign); text-transform: uppercase; letter-spacing: .04em; }
+.pz-actions li kbd { margin: 0; }
+.pz-actions li.sel { background: var(--ink); color: var(--salt); }
+.pz-actions li.sel .l::before { content: '▸ '; color: var(--sulfur); }
+.pz-actions .box { min-width: 46px; text-align: center; font: 400 12px/1 var(--mono); padding: 5px 6px 4px; border: 1.5px solid currentColor; }
+.pz-actions .box.x { background: var(--sulfur); color: var(--ink); border-color: var(--ink); }
+.pz-keys { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; margin-bottom: 18px; border-top: 1.5px solid var(--ink); }
+.pz-keys .pk { display: flex; align-items: center; gap: 12px; padding: 8px 0 6px; border-bottom: 1px solid var(--bone); }
+.pz-keys .k { flex: none; width: 92px; display: flex; gap: 4px; }
+.pz-keys .k b { display: inline-grid; place-items: center; min-width: 28px; height: 26px; padding: 1px 6px 0; font: 400 12px/1 var(--mono); border: 1.5px solid var(--ink); }
+.pz-keys .w { font: 900 20px/1 var(--sign); letter-spacing: .08em; text-transform: uppercase; }
+
+/* ---------- chart side panel: a legend, the tally, the keys ---------- */
+.ch-side { gap: 16px; }
+.cs-title { padding: 8px 0 6px; }
+.cs-title b { margin: 0 0 0 .1em; }
+.cs-stamp { margin: 0 0 0 26px; }
+.cs-legend { grid-template-columns: 1fr 1fr; gap: 10px 12px; font: 400 16px/1.1 var(--text); }
+.sw-way, .sw-mark, .sw-post, .sw-unit, .sw-you { width: 16px; height: 16px; border: 0; }
+.sw-you svg { width: 16px; }
+.sw-way svg { stroke: #3d3a35; stroke-width: 2; }
+.sw-mark svg circle { fill: var(--ink); }
+.sw-unit svg { stroke: var(--signal); stroke-width: 2.2; }
+.cs-tally .tl { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 4px; }
+.cs-tally .tl b { font-size: 15px; white-space: nowrap; }
+.cs-tally .boxes i { width: 15px; height: 15px; }
+.cs-obj b { font-size: 28px; }
+.cs-obj .mono { font-size: 13px; color: var(--ink); }
+.cs-obj:empty { display: none; }
+.cs-keys { gap: 10px; flex-wrap: wrap; justify-content: flex-start; }
+.cs-keys span { display: flex; align-items: center; margin-right: 8px; }
+.chart { cursor: crosshair; }
+
+/* ---------- log book: an open book, two pages ---------- */
+.logbook { z-index: 26; }
+.logbook.on { display: grid; place-items: center; }
+.lb-book { display: grid; grid-template-columns: 1fr 1.12fr; width: 1100px; min-height: 620px; color: var(--ink); --fx: 0px; --fy: 30px;
+  background: var(--bond) var(--card) 0 0 / 100% 100% no-repeat; box-shadow: inset 0 0 0 1px var(--ink); }
+.lb-page { padding: 40px 44px 30px; display: flex; flex-direction: column; }
+.lb-left { border-right: 3px double var(--ink); }
+.lb-left h1 { margin: 0 0 30px; font: 900 110px/.82 var(--sign); text-transform: uppercase; text-shadow: 2px 1.5px 0 rgba(166, 69, 42, .3); -webkit-text-stroke: .4px currentColor; }
+.lb-big { margin: 0; display: grid; grid-template-columns: auto auto 1fr; gap: 0 34px; border-top: 1.5px solid var(--ink); padding-top: 14px; }
+.lb-big dt { font: 900 13px/1 var(--sign); letter-spacing: .24em; text-transform: uppercase; color: var(--asphalt); white-space: nowrap; }
+.lb-big dd { margin: 10px 0 0; font: 900 88px/.8 var(--sign); white-space: nowrap; }
+.lb-big dd small { font-size: 38px; color: var(--taupe); margin-left: 2px; }
+.lb-marks { margin-top: 30px; }
+.lb-marks .boxes { gap: 7px; }
+.lb-marks .boxes i { width: 27px; height: 27px; border-width: 1.5px; }
+.lb-marks .boxes i.x { background: var(--cobalt); border-color: var(--cobalt); -webkit-mask: var(--stamp) 0 0 / 120px; mask: var(--stamp) 0 0 / 120px; }
+.lb-foot { margin-top: auto; padding-top: 14px; font: 900 13px/1 var(--sign); letter-spacing: .2em; }
+.lb-foot span { display: flex; align-items: center; }
+.lb-h { font: 900 13px/1 var(--sign); letter-spacing: .34em; padding-bottom: 7px; border-bottom: 3px double var(--ink); }
+.lb-jobs, .lb-runs { width: 100%; border-collapse: collapse; margin-bottom: 28px; }
+.lb-jobs td { height: 46px; padding: 4px 0 2px; border-bottom: 1px solid var(--taupe); vertical-align: middle; }
+.lb-jobs td.t { font: 900 24px/1 var(--sign); letter-spacing: .03em; text-transform: uppercase; }
+.lb-jobs td.mono { font-size: 14px; text-align: right; padding-right: 22px; white-space: nowrap; }
+.lb-jobs td.st { width: 112px; text-align: center; }
+.lb-jobs td.st b { display: inline-block; font: 900 17px/1 var(--sign); letter-spacing: .14em; color: var(--cobalt); border: 2.5px solid var(--cobalt); padding: 4px 8px 2px; mix-blend-mode: multiply;
+  -webkit-mask: var(--stamp) 0 0 / 160px; mask: var(--stamp) 0 0 / 160px; }
+.lb-runs th { text-align: left; font: 400 19px/1 var(--text); padding: 9px 0 7px; border-bottom: 1px solid var(--bone); }
+.lb-runs td { border-bottom: 1px solid var(--bone); }
+.lb-runs td.v { text-align: right; font: 900 30px/1 var(--sign); letter-spacing: .02em; }
+.lb-runs td.v .nil { color: var(--taupe); }
+.lb-runs td.u { width: 64px; padding-left: 8px; font: 900 13px/1 var(--sign); letter-spacing: .18em; text-transform: uppercase; color: var(--asphalt); }
+
+/* ---------- prologue: four plates, four lines ---------- */
+.prologue { position: fixed; inset: 0; z-index: 40; pointer-events: auto; background: var(--ink); overflow: hidden; cursor: pointer; }
+/* plates cross-dissolve slowly: a projector, not paper */
+.pg-plate { position: absolute; inset: 0; opacity: 0; transition: opacity 1100ms linear; background: var(--teal); }
+.pg-plate.on { opacity: 1; z-index: 1; }
+/* the epigraph: a paper sheet, the saying in italics, its source in small capitals */
+.pg-epi { position: absolute; inset: 0; z-index: 3; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 26px;
+  background: var(--bond) var(--paper) 0 0 / 384px 384px; color: var(--ink); zoom: var(--k, 1); }
+.prologue.epi .pg-epi { display: flex; }
+.prologue.epi .pg-cap { display: none; }
+.pg-epi blockquote { margin: 0; max-width: 900px; text-align: center; font: italic 400 52px/1.2 var(--text); }
+.pg-epi cite { font: 400 19px/1 var(--text); font-style: normal; font-variant-caps: all-small-caps; letter-spacing: .16em; color: var(--asphalt); }
+.pg-plate img { width: 100%; height: 100%; object-fit: cover; display: block; scale: var(--s, 1); transform-origin: 50% 50%; }
+/* the slow push-in: the only soft motion in the game, because it is a camera, not paper */
+.pg-plate.on img, .pg-plate.was img { animation: pg-push 5400ms linear both; }
+@keyframes pg-push { 0% { transform: scale(1); } 100% { transform: scale(1.07); } }
+/* stand-in plates (poster and murals re-cropped) are printed a step down so they read as one set */
+.pg-plate.fb img { filter: saturate(.8) contrast(1.05); }
+.pg-plate.fb3::after { content: ''; position: absolute; inset: 0; background: var(--oxide); mix-blend-mode: multiply; opacity: .55; }
+.pg-plate.fb2 img { filter: saturate(.45) brightness(1.05); }
+.pg-cap { position: absolute; z-index: 2; left: 80px; bottom: 72px; zoom: var(--k, 1); max-width: 940px; padding: 22px 30px 18px;
+  background: var(--bond) var(--card) 0 0 / 100% 100% no-repeat; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); --fx: -30px; --fy: 0px; }
+.pg-cap p { margin: 0 0 12px; font: 400 34px/1.2 var(--text); }
+.pg-cap .boxes i { width: 12px; height: 12px; }
+.pg-skip { position: absolute; z-index: 4; right: 40px; bottom: 40px; zoom: var(--k, 1); }
+.pg-skip kbd { margin: 0; background: var(--bond); color: var(--ink); }
+body.calm .pg-plate.on img { animation: none; }
+
+/* ---------- first-minute coach: key caps, when a key is first needed ---------- */
+.h-coach { position: absolute; left: 50%; bottom: 176px; translate: -50% 0; --tx: -50%; --fx: 0px; --fy: 14px; display: none; align-items: flex-end; gap: 10px; }
+.h-coach.on { display: flex; }
+.h-coach b { display: grid; place-items: center; width: 46px; height: 46px; font: 400 17px/1 var(--mono); color: var(--ink);
+  background: var(--bond) var(--card) 0 0 / 100% 100% no-repeat; box-shadow: inset 0 0 0 2px var(--ink), inset 0 -5px 0 var(--bone); padding-bottom: 4px; }
+.h-coach b.w { width: auto; padding: 0 16px 4px; font-size: 14px; letter-spacing: .06em; }
+.h-coach i { font: 900 22px/46px var(--sign); font-style: normal; color: var(--salt); -webkit-text-stroke: 3px var(--ink); paint-order: stroke fill; }
+.h-coach .wasd { display: grid; grid-template-columns: repeat(3, 46px); gap: 4px; margin-right: 6px; }
+.h-coach .wasd b:first-child { grid-column: 2; }
+.h-coach .wasd b:nth-child(2) { grid-column: 1; }
+.h-coach p { margin: 0 0 0 8px; align-self: center; padding: 9px 14px 6px; font: 900 22px/1 var(--sign); letter-spacing: .08em; text-transform: uppercase; color: var(--ink);
+  background: var(--bond) var(--card) 0 0 / 100% 100% no-repeat; box-shadow: inset 0 0 0 1px var(--ink); white-space: nowrap; }
+
+/* --- prologue as a moving story (user, 22 Dec: "it should float like a story") --- */
+.pg-plate { transition: opacity 1800ms ease-in-out; }
+.pg-plate img { scale: 1.18; }
+.pg-plate:nth-child(1).on img, .pg-plate:nth-child(1).was img { animation: pg-drift1 7000ms ease-out both; }
+.pg-plate:nth-child(2).on img, .pg-plate:nth-child(2).was img { animation: pg-drift2 7000ms ease-out both; }
+.pg-plate:nth-child(3).on img, .pg-plate:nth-child(3).was img { animation: pg-drift3 7000ms ease-out both; }
+.pg-plate:nth-child(4).on img, .pg-plate:nth-child(4).was img { animation: pg-drift4 7000ms ease-out both; }
+@keyframes pg-drift1 { from { transform: translate(-4%, 2%) scale(1); } to { transform: translate(3%, -1%) scale(1.06); } }
+@keyframes pg-drift2 { from { transform: translate(3%, -1%) scale(1.06); } to { transform: translate(-3%, 1%) scale(1); } }
+@keyframes pg-drift3 { from { transform: translate(0, 4%) scale(1.12); } to { transform: translate(0, -2%) scale(1); } }
+@keyframes pg-drift4 { from { transform: translate(4%, 0) scale(1); } to { transform: translate(-2%, -2%) scale(1.1); } }
+/* captions drift up and fade in, line by line, light on a dark scrim */
+.pg-cap { background: none; box-shadow: none; border: 0; color: #efe8da; left: 50%; translate: -50% 0; text-align: center; bottom: 64px; }
+.pg-cap::before { content: ''; position: fixed; left: 0; right: 0; bottom: 0; height: 34vh; background: linear-gradient(to top, rgba(10, 16, 18, .85), rgba(10, 16, 18, 0)); z-index: -1; pointer-events: none; }
+.pg-cap p { font: italic 400 38px/1.3 var(--text); text-shadow: 0 2px 12px rgba(0, 0, 0, .6); }
+.pg-cap.placed p { animation: pg-rise 1600ms ease-out both; }
+@keyframes pg-rise { from { opacity: 0; transform: translateY(18px); filter: blur(3px); } to { opacity: 1; transform: none; filter: none; } }
+.pg-cap .boxes { justify-content: center; opacity: .6; }
+.prologue.epi .pg-epi { background: #0f1a1c; color: #efe8da; }
+.prologue.epi .pg-epi blockquote { animation: pg-rise 2200ms ease-out both; }
+.prologue.epi .pg-epi cite { color: #9aa7a6; animation: pg-rise 2200ms 900ms ease-out both; }
+body.calm .pg-plate img, body.calm .pg-cap.placed p { animation: none !important; }
+.pg-cap { left: 0; right: 0; margin: 0 auto; translate: none; width: fit-content; max-width: 1000px; }
+/* the story reads line by line: the new line rises in, earlier lines of the same plate stay, dimmed */
+.pg-lines { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+.pg-lines p { margin: 0; font: italic 400 34px/1.32 var(--text); color: #efe8da; text-shadow: 0 2px 12px rgba(0, 0, 0, .7); opacity: 0; transform: translateY(16px); filter: blur(3px); transition: opacity 1400ms ease-out, transform 1400ms ease-out, filter 1400ms ease-out, color 900ms; }
+.pg-lines p.in { opacity: 1; transform: none; filter: none; }
+.pg-lines p.read { color: rgba(239, 232, 218, .5); }
+.pg-plate:nth-child(n).on img { animation-duration: 12000ms !important; }
+body.calm .pg-lines p { transition: none; }
+.pg-skip { color: #9aa7a6; font: 400 14px/1 var(--mono, monospace); } .pg-skip kbd { background: transparent; color: #efe8da; border: 1px solid #46575a; }
+.pg-cap::before { height: 52vh; background: linear-gradient(to top, rgba(8, 12, 14, .94) 0%, rgba(8, 12, 14, .8) 45%, rgba(8, 12, 14, 0) 100%); }
+.pg-lines p.read { color: rgba(239, 232, 218, .62); }
+.pg-plate img { scale: 1.08; }
+
+/* --- prologue v3: eight plates, one steady rhythm (user, 22 Dec: "captions consistent, appear and fade properly") --- */
+.prologue { transition: opacity 600ms ease; }
+.prologue.out { opacity: 0; }
+.pg-plate { transition: opacity 1600ms ease-in-out; }
+.pg-plate img { scale: 1.08; animation: none !important; }
+.pg-plate[data-k="0"].on img, .pg-plate[data-k="0"].was img { animation: pg-drift1 8400ms ease-out both !important; }
+.pg-plate[data-k="1"].on img, .pg-plate[data-k="1"].was img { animation: pg-drift2 8400ms ease-out both !important; }
+.pg-plate[data-k="2"].on img, .pg-plate[data-k="2"].was img { animation: pg-drift3 8400ms ease-out both !important; }
+.pg-plate[data-k="3"].on img, .pg-plate[data-k="3"].was img { animation: pg-drift4 8400ms ease-out both !important; }
+.pg-line { margin: 0 0 16px; font: italic 400 36px/1.32 var(--text); color: #efe8da; text-shadow: 0 2px 14px rgba(0, 0, 0, .75);
+  opacity: 0; transform: translateY(14px); filter: blur(4px); transition: opacity 1100ms ease-out, transform 1100ms ease-out, filter 1100ms ease-out; }
+.pg-line.in { opacity: 1; transform: none; filter: none; }
+.pg-line.gone { opacity: 0; transform: translateY(-8px); filter: blur(3px); transition-duration: 900ms; }
+.pg-cap { min-height: 140px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+body.calm .pg-line, body.calm .pg-plate img { transition: none !important; animation: none !important; }
+.pg-cap { bottom: 46px; padding: 18px 40px 14px; background: rgba(8, 12, 14, .78); box-shadow: 0 0 0 1px rgba(239, 232, 218, .08); min-height: 0; }
+.pg-cap::before { height: 40vh; }
+.pg-line { margin-bottom: 12px; font-size: 34px; }
+/* the last plate's single word lands big */
+.prologue .pg-plate:last-child.on ~ * .pg-line, .pg-line.big { font: italic 400 96px/1 var(--text); letter-spacing: .02em; }
+/* the epigraph is a long passage now: set it like scripture, smaller, wider */
+.pg-epi blockquote { max-width: 1100px; font-size: 40px; line-height: 1.32; }
+/* the title drop (Dune-style): black, then the name lands wide-tracked with the first drum */
+.pg-title { position: absolute; inset: 0; z-index: 5; display: none; place-items: center; background: #050708; }
+.prologue.titling .pg-title { display: grid; }
+.prologue.titling .pg-cap, .prologue.titling .pg-skip { display: none; }
+.pg-title h1 { margin: 0; display: flex; gap: .55em; font: 900 150px/1 var(--sign); color: #e6dccb; letter-spacing: 0; opacity: 0; }
+.prologue.titled .pg-title h1 { animation: pg-title-in 4600ms cubic-bezier(.2, .7, .1, 1) both; }
+.prologue.titled .pg-title h1 span { animation: pg-letter 900ms cubic-bezier(.2, .8, .2, 1) both; }
+.prologue.titled .pg-title h1 span:nth-child(1) { animation-delay: 0ms; } .prologue.titled .pg-title h1 span:nth-child(2) { animation-delay: 60ms; }
+.prologue.titled .pg-title h1 span:nth-child(3) { animation-delay: 120ms; } .prologue.titled .pg-title h1 span:nth-child(4) { animation-delay: 180ms; }
+.prologue.titled .pg-title h1 span:nth-child(5) { animation-delay: 240ms; } .prologue.titled .pg-title h1 span:nth-child(6) { animation-delay: 300ms; }
+@keyframes pg-title-in { 0% { opacity: 0; letter-spacing: .6em; filter: blur(10px); } 12% { opacity: 1; filter: blur(0); } 85% { opacity: 1; } 100% { opacity: 0; letter-spacing: .05em; } }
+@keyframes pg-letter { from { transform: translateY(18px) scale(1.25); text-shadow: 0 0 60px rgba(166, 69, 42, .9); } to { transform: none; text-shadow: 0 0 30px rgba(166, 69, 42, .35); } }
+body.calm .prologue.titled .pg-title h1, body.calm .prologue.titled .pg-title h1 span { animation: none; opacity: 1; }
+/* Mirazh: two words, so the title drop is set tighter */
+.pg-title h1 { font-size: 120px; gap: .22em; white-space: nowrap; }
+.pg-title h1 .sp { width: .35em; }
+.prologue.titled .pg-title h1 span:nth-child(7) { animation-delay: 330ms; }
+.prologue.titled .pg-title h1 span:nth-child(8) { animation-delay: 385ms; }
+.prologue.titled .pg-title h1 span:nth-child(9) { animation-delay: 440ms; }
+.prologue.titled .pg-title h1 span:nth-child(10) { animation-delay: 495ms; }
+.prologue.titled .pg-title h1 span:nth-child(11) { animation-delay: 550ms; }
+.prologue.titled .pg-title h1 span:nth-child(12) { animation-delay: 605ms; }
+.prologue.titled .pg-title h1 span:nth-child(13) { animation-delay: 660ms; }
+.pg-epi blockquote { font-size: 54px; max-width: 1000px; }
+.pz-card.pause { display: block; } /* the card carries class 'pause' too, which the overlay rule was hiding */
+/* the options card: solid paper over everything, nothing else on screen while paused */
+.pause { z-index: 70; background: rgba(8, 12, 14, .72); }
+.pause .pz-card.card { background-color: #efe8da; color: #1b1d1f; z-index: 71; box-shadow: 0 30px 80px rgba(0, 0, 0, .6), inset 0 0 0 1px #1b1d1f; }
+/* ---------- UI QA (24 Dec): the pause card is one centred notice; nothing else on the desk while any overlay is up ---------- */
+.pause .pz-card.card { position: absolute; inset: auto; left: 50%; top: 50%; --tx: -50%; --ty: -50%; translate: -50% -50%; max-height: calc(100% - 40px); overflow: auto; filter: none !important; }
+.pz-card.pz-controls { width: 680px; }
+.pz-card h2 { font-size: 72px; margin-bottom: 14px; }
+.pz-keys .w { white-space: nowrap; }
+body.in-overlay #ui > :not(.pause):not(.chart):not(.logbook):not(.prologue):not(.menu) { visibility: hidden !important; }
+body.in-overlay .radio-set { visibility: hidden !important; }
+.br-kicker { font: 700 13px/1 'Martian Mono', monospace; letter-spacing: .14em; color: #a6452a; margin: 0 0 6px; }
+.br-kicker { font: 900 22px/1 'Sofia Sans Extra Condensed', sans-serif; letter-spacing: .08em; color: #a6452a; margin: 0 0 4px; }

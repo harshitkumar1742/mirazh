@@ -1,0 +1,69 @@
+{
+  "$comment": "Single source of the Mirazh image style (planning/01-art-direction.md §2.1, §3.3, §3.4). scripts/assets/generate.mjs appends a suffix to every prompt; nobody types it by hand.",
+  "suffixes": {
+    "default": "STYLE: faded 1970s colour print photograph, ORWO film stock, sun-bleached, soft cream highlights, teal-green shadows, low saturation, fine grain, hard midday sunlight, no neon, no night, no text, no lettering, no logos, no watermark.",
+    "portrait": "STYLE: faded 1970s colour print photograph, ORWO film stock, sun-bleached, soft cream highlights, teal-green shadows, low saturation, fine grain, no neon, no night, no text, no lettering, no logos, no watermark.",
+    "flat": "STYLE: sun-faded 1970s print, limited palette of cobalt blue #1F4FA3, sulfur yellow #E6B81C, sanatorium mint #9CC5B3, apricot #E8A77C, oxide rust #A6452A and salt white #F1ECE1, low saturation, fine grain, no neon, no night, no text, no lettering, no numbers, no logos, no watermark.",
+    "none": "",
+    "dark": "STYLE: 1970s lithograph printed in a storm-dark key, limited palette of teal-black #16272B, shadow teal #2F4A52, slate #46575A, oxblood #5A1E1B, oxide rust #A6452A, bruised ochre #9C7A2E and salt white #F1ECE1 highlights, low smoke-veiled sun, heavy, menacing, decayed, grotesque but bloodless, low saturation, coarse grain, no neon, no gore, no text, no lettering, no numbers, no logos, no watermark."
+  },
+  "palette": {
+    "salt": "#F1ECE1",
+    "bone": "#CFC6B4",
+    "taupe": "#8C8474",
+    "asphalt": "#4A4640",
+    "shadowTeal": "#2F4A52",
+    "ink": "#1B1D1F",
+    "mint": "#9CC5B3",
+    "apricot": "#E8A77C",
+    "skyEnamel": "#A9C4D4",
+    "cobalt": "#1F4FA3",
+    "sulfur": "#E6B81C",
+    "oxide": "#A6452A",
+    "brine": "#D98A94",
+    "signal": "#C8321E",
+    "sodium": "#FFA24A",
+    "zenith": "#6FA3C7",
+    "haze": "#E9DDC6"
+  },
+  "reject": [
+    "any letters, numbers, glyphs or pseudo-text",
+    "neon, night city, magenta/cyan",
+    "purple or blue gradients",
+    "modern objects: smartphones, flat screens, LED lights, modern cars, solar panels, wind turbines",
+    "generic fantasy or sci-fi look, glossy 3D render look",
+    "watermarks, signatures, borders with captions"
+  ],
+  "finish": {
+    "$comment": "Identical finishing pass for every image (art doc §3.2 / §3.4 step 6).",
+    "palettePull": 0.16,
+    "pullShadowsToTeal": 0.1,
+    "liftBlacksTo": "#1B1D1F",
+    "grain": 0.035,
+    "grainSize": 1
+  },
+  "moods": {
+    "$comment": "Per-category mood keys (prompts set claude.mood). A mood adds inks to the palette for that asset (author, litho plates, finishing pull) and adds a direction to the author and a criterion to the critic.",
+    "dark": {
+      "inks": {
+        "abyss": "#16272B",
+        "slate": "#46575A",
+        "oxblood": "#5A1E1B",
+        "ochre": "#9C7A2E"
+      },
+      "direction": "MOOD — DARK KEY (overrides the usual 70% bleached-neutrals proportion): this image belongs to the darker, anti-hero set (menu key art and the prologue). Late dusk or storm light. Proportion: about 55% deep darks (abyss teal-black, shadowTeal, slate, asphalt, ink), 25% heavy mid-tones (taupe, oxblood, oxide, bruised ochre, muted cobalt), at most 20% light (salt-white highlights, bone, a little haze) used as hard rim light, glints and the sun. Almost no yellow: sulfur only as a tiny accent, never for a sun or a large area; mint and apricot only as dirty faded traces. The sun is low and swollen or veiled by smoke (oxide/ochre/bone rings inside dark halftone), never a cheerful yellow disc. Grotesque, decayed and menacing but bloodless: rust bleeding down hulls, peeling paint, stains and tide marks, dark empty windows, carrion gulls or vultures, parasols torn to ribs, long hard shadows. The feeling is an anti-hero film poster, not a tourist poster. No gore, no corpses, no weapons, no text.",
+      "rubric": "(6) MOOD: this is the dark anti-hero set. It must read dark, heavy, grotesque and menacing (storm/dusk light, deep teal-black and oxblood dominant, decay and rot in the details), not cheerful, sunny or tourist-bright. A bright or cheerful image caps the score at 5; mostly yellow or pastel caps it at 6. Gore or text caps it at 4."
+    },
+    "hoarding": {
+      "inks": {
+        "abyss": "#16272B",
+        "slate": "#46575A",
+        "oxblood": "#5A1E1B",
+        "ochre": "#9C7A2E"
+      },
+      "paletteNote": "This is a hand-painted film hoarding: signal red, oxide, sodium orange, sulfur and apricot are WELCOME in big areas (burning skies, fire, titles). Darks are abyss, ink and oxblood.",
+      "direction": "MOOD — FILM HOARDING (overrides the bleached 70/20/10 proportion and the usual restraint): a hand-painted Bollywood-style cinema banner as it would hang in this town, the loudest thing on the street. About 45% deep darks (abyss, ink, oxblood, shadowTeal) for silhouettes, 40% hot colour (signal red, oxide, sodium, ochre, sulfur, apricot) for skies, fire and rays, 15% light (bone, salt) for the title, highlights, lightning and rain. Flat inks and coarse halftone still: it is a print of a painted banner, not a gradient. Melodramatic, theatrical, over the top. Bloodless: no gore, no corpses, no weapons pointed at people. All figures faceless silhouettes.",
+      "rubric": "(6) MOOD: this is the film-hoarding set. It must be bold, hot and saturated against deep darks, and read as a painted cinema banner, not as a quiet tourist print."
+    }
+  }
+}

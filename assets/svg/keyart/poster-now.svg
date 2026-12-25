@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1440" width="2560" height="1440">
+<defs>
+<pattern id="fInk" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4" cy="4" r="2.3" fill="#1B1D1F"/></pattern>
+<pattern id="fAb" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="4" cy="4" r="2.6" fill="#16272B"/></pattern>
+<pattern id="fOxb" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="4.5" cy="4.5" r="2.7" fill="#5A1E1B"/></pattern>
+<pattern id="fOxi" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="4" cy="4" r="2" fill="#A6452A"/></pattern>
+<pattern id="fTau" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4" cy="4" r="2.4" fill="#8C8474"/></pattern>
+<pattern id="fAsp" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4" cy="4" r="2.2" fill="#4A4640"/></pattern>
+<pattern id="win" width="34" height="38" patternUnits="userSpaceOnUse"><rect x="5" y="8" width="24" height="22" fill="#1B1D1F"/></pattern>
+<pattern id="balI" width="30" height="40" patternUnits="userSpaceOnUse" y="1060"><rect x="9" y="0" width="11" height="40" fill="#1B1D1F"/></pattern>
+<pattern id="balT" width="30" height="40" patternUnits="userSpaceOnUse" y="1060"><rect x="9" y="0" width="11" height="40" fill="#8C8474"/></pattern>
+<clipPath id="cSky"><rect x="0" y="0" width="2560" height="856"/></clipPath>
+<clipPath id="cSide"><path d="M1470,150 Q1960,330 2560,434 L2560,992 L1610,1080 Q1535,640 1470,150Z"/></clipPath>
+<clipPath id="cPort"><path d="M1470,150 Q1370,262 1250,330 C1290,560 1400,830 1470,1005 L1610,1080 Q1535,640 1470,150Z"/></clipPath>
+<clipPath id="cProm"><rect x="0" y="1096" width="2560" height="120"/></clipPath>
+<clipPath id="cTow"><polygon points="-95,60 40,60 26,-900 -62,-900"/></clipPath>
+<clipPath id="cH1"><path d="M1886,690 L1930,650 L1990,664 L2040,640 L2120,668 L2146,730 L2128,790 L2150,850 L2080,872 L2020,850 L1960,880 L1904,846 L1916,780Z"/></clipPath>
+<clipPath id="cH2"><path d="M2250,706 L2300,672 L2360,690 L2420,668 L2466,716 L2450,770 L2470,816 L2400,836 L2340,812 L2280,830 L2262,770Z"/></clipPath>
+<path id="vul" d="M-72,-16 L-60,-23 L-30,-20 L-9,-8 L-2,-13 L5,-13 L10,-7 L30,-22 L62,-25 L74,-17 L62,-16 L72,-8 L58,-9 L64,0 L50,-5 L27,2 L10,8 L13,23 L1,18 L-10,23 L-8,8 L-28,2 L-50,-4 L-63,1 L-58,-8 L-72,-6 L-60,-14Z"/>
+<g id="perch">
+<path fill="#1B1D1F" d="M-10,0 C-23,-20 -21,-46 -5,-54 C3,-59 10,-57 14,-53 L23,-56 C31,-56 33,-49 37,-41 L28,-46 L20,-44 C18,-40 14,-38 14,-32 C16,-18 10,-8 7,0 L-2,0 L-15,13Z"/>
+<path fill="#CFC6B4" d="M10,-55 L15,-53 L19,-44 L14,-38 L12,-46Z"/>
+</g>
+<path id="st" d="M-9,0 L9,0 C8,120 6,300 1,420 L-2,350 C-4,250 -8,120 -9,0Z"/>
+<g id="ribs" fill="none" stroke-linecap="round"><path d="M0,0 L0,-100" stroke-width="5"/><path d="M0,-100 Q-34,-94 -58,-62 M0,-100 Q-18,-90 -28,-56 M0,-100 Q20,-90 30,-58 M0,-100 Q36,-96 62,-68 M0,-70 L-30,-84 M0,-70 L32,-86" stroke-width="3"/></g>
+<path id="rb" d="M-3,-3 C-32,10 -42,60 -16,102 C-22,60 -16,22 6,4Z"/>
+<g id="whale">
+<path fill="#1B1D1F" d="M-8,2 L60,-6 L200,-8 L345,-6 L300,8 L240,14 L120,16 L20,14Z"/>
+<path fill="#4A4640" d="M100,2 Q104,-56 172,-76 Q236,-72 272,-34 L262,2Z"/>
+<g fill="#8C8474"><use href="#rb" transform="translate(138 -64) scale(-.8 .62)"/><use href="#rb" transform="translate(162 -72) scale(-.8 .7)"/><use href="#rb" transform="translate(186 -74) scale(-.8 .72)"/><use href="#rb" transform="translate(210 -70) scale(-.8 .68)"/><use href="#rb" transform="translate(234 -62) scale(-.8 .58)"/></g>
+<g fill="#F1ECE1">
+<use href="#rb" transform="translate(124 -60) scale(.75 .6)"/><use href="#rb" transform="translate(144 -69) scale(.85 .69)"/><use href="#rb" transform="translate(164 -74) scale(.9 .74)"/><use href="#rb" transform="translate(184 -76) scale(.9 .76)"/><use href="#rb" transform="translate(204 -74) scale(.9 .74)"/><use href="#rb" transform="translate(224 -68) scale(.85 .5)"/><use href="#rb" transform="translate(246 -59) scale(.8 .58)"/>
+<path d="M-6,0 L-10,-10 Q22,-36 68,-46 L94,-46 Q108,-30 98,-4 L82,-2 L74,-14 Q38,-14 -6,0Z"/>
+<path d="M-2,8 Q44,-2 86,2 L96,-4 L98,6 Q50,12 4,13Z"/>
+</g>
+<path fill="#1B1D1F" d="M70,-30 L84,-33 L90,-24 L80,-18 L70,-21Z M10,-14 L52,-29 L48,-24 L14,-11Z"/>
+<path d="M92,-38 Q150,-94 220,-71 Q280,-48 342,-5" fill="none" stroke="#1B1D1F" stroke-width="14"/>
+<path d="M92,-38 Q150,-94 220,-71 Q280,-48 342,-5" fill="none" stroke="#F1ECE1" stroke-width="11" stroke-dasharray="9 3"/>
+</g>
+<g id="fish" stroke-linejoin="round">
+<path stroke-width="2" d="M0,0 L16,-16 L42,-22 L50,-4 L44,14 L22,12 L6,8 L18,2Z M182,-2 L214,-24 L204,-2 L216,18Z"/>
+<path fill="none" stroke-width="5" d="M44,-3 Q110,-12 186,-2"/>
+<path fill="none" stroke-width="3.5" d="M62,-6 L72,-30 M78,-7 L89,-34 M94,-8 L105,-34 M110,-8 L121,-31 M126,-8 L136,-27 M142,-7 L151,-22 M158,-5 L165,-16 M62,-6 L74,17 M78,-7 L91,18 M94,-8 L107,17 M110,-8 L122,14 M126,-8 L137,11 M142,-7 L151,7 M158,-5 L165,4"/>
+</g>
+</defs>
+
+<!-- sky -->
+<rect x="0" y="0" width="2560" height="1440" fill="#16272B"/>
+<g clip-path="url(#cSky)">
+<g fill="#2F4A52">
+<polygon points="1290,690 -200,650 -200,545"/>
+<polygon points="1290,690 990,-100 1130,-100"/>
+<polygon points="1290,690 1420,-100 1580,-100"/>
+<polygon points="1290,690 2060,-100 2300,-100"/>
+</g>
+<path d="M0,800 L300,790 L620,798 L1000,784 L1000,860 L0,860Z" fill="url(#fOxb)"/>
+<path d="M0,826 L420,818 L700,824 L1000,812 L1000,860 L0,860Z" fill="#5A1E1B"/>
+<path d="M330,843 L700,836 L1000,838 L1000,845 L700,846Z" fill="#A6452A"/>
+<!-- sun -->
+<circle cx="1290" cy="690" r="502" fill="url(#fOxb)"/>
+<circle cx="1290" cy="690" r="460" fill="#5A1E1B"/>
+<circle cx="1290" cy="690" r="418" fill="#A6452A"/>
+<circle cx="1290" cy="690" r="346" fill="#9C7A2E"/>
+<circle cx="1290" cy="690" r="282" fill="#5A1E1B"/>
+<circle cx="1290" cy="690" r="258" fill="#A6452A"/>
+<circle cx="1290" cy="690" r="200" fill="#CFC6B4"/>
+<circle cx="1290" cy="690" r="128" fill="#A6452A"/>
+<circle cx="1290" cy="690" r="78" fill="#F1ECE1"/>
+<circle cx="1295" cy="686" r="346" fill="none" stroke="#5A1E1B" stroke-width="4"/>
+<!-- dust bars -->
+<g fill="#1B1D1F">
+<path d="M930,430 L1120,418 L1330,424 L1480,420 L1480,436 L1330,438 L1150,444 L1010,438Z"/>
+<path d="M800,560 L1010,540 L1180,546 L1400,532 L1520,536 L1520,560 L1400,560 L1210,572 L1040,564 L930,572Z"/>
+<path d="M880,622 L1100,612 L1520,616 L1520,626 L1120,628Z"/>
+<path d="M720,748 L900,728 L1130,738 L1420,722 L1540,726 L1540,756 L1420,756 L1190,768 L960,758 L800,764Z"/>
+<path d="M780,806 L1060,794 L1540,800 L1540,816 L1120,822 L920,814Z"/>
+</g>
+<!-- storm pall, top right -->
+<path d="M1000,22 L1180,34 L1290,62 L1480,58 L1600,92 L1760,76 L1880,104 L2010,72 L2180,98 L2330,66 L2450,92 L2560,80 L2560,-10 L1120,-10Z" fill="#1B1D1F"/>
+<path d="M1000,22 L1180,34 L1290,62 L1480,58 L1600,92 L1760,76 L1880,104 L2010,72 L2180,98 L2330,66 L2450,92 L2560,80 L2560,72 L2450,83 L2330,57 L2180,89 L2010,64 L1880,95 L1760,67 L1600,83 L1480,50 L1290,54 L1180,28Z" fill="#2F4A52"/>
+</g>
+
+<!-- salt plain -->
+<rect x="0" y="852" width="2560" height="260" fill="#8C8474"/>
+<path d="M0,852 L2560,852 L2560,912 L1700,918 L1420,906 L1180,920 L900,908 L640,926 L300,914 L0,928Z" fill="#CFC6B4"/>
+<path d="M0,928 L300,914 L640,926 L900,908 L1180,920 L1420,906 L1700,918 L1700,936 L1400,926 L1160,940 L900,928 L620,946 L300,934 L0,950Z" fill="url(#fTau)"/>
+<path d="M0,962 L200,952 L470,966 L700,956 L890,968 L800,984 L520,990 L260,980 L0,990Z" fill="#CFC6B4"/>
+<path d="M0,1040 L160,1026 L420,1040 L600,1012 L780,1020 L740,1066 L560,1078 L300,1070 L0,1084Z" fill="#CFC6B4"/>
+<path d="M0,1062 L300,1052 L560,1060 L750,1048 L735,1070 L560,1078 L300,1070 L0,1084Z" fill="url(#fTau)"/>
+<path d="M1040,950 L1220,942 L1460,954 L1480,976 L1240,970 L1040,980Z" fill="#CFC6B4"/>
+<path d="M1010,1040 L1130,1026 L1330,1052 L1420,1040 L1420,1096 L1000,1096Z" fill="#CFC6B4"/>
+<path d="M1006,1070 L1160,1062 L1420,1074 L1420,1096 L1000,1096Z" fill="url(#fTau)"/>
+<path d="M0,990 L260,980 L520,990 L470,1010 L200,1020 L0,1010Z" fill="url(#fAsp)"/>
+
+<!-- salt crust cracks -->
+<g stroke="#4A4640" stroke-width="2.5" fill="none" stroke-linejoin="round">
+<path d="M0,972 L90,966 L140,978 L240,968 L300,976 M90,966 L70,950 L130,940 L210,946 L240,968 M140,978 L120,1000 L30,1006"/>
+<path d="M560,1086 L600,1066 L690,1070 L730,1056 M600,1066 L560,1052 L480,1058 L450,1078 M560,1052 L580,1030"/>
+<path d="M1020,1066 L1090,1058 L1130,1076 L1230,1066 L1310,1080 L1370,1068 M1090,1058 L1110,1040 L1050,1032 M1130,1076 L1110,1096 M1310,1080 L1330,1096"/>
+<path d="M880,934 L820,928 L760,936 L700,930 M820,928 L830,916 M1090,934 L1150,928 L1220,936 L1300,926 L1380,934 M1150,928 L1140,916 M1300,926 L1310,914"/>
+</g>
+
+<!-- heat mirage: horizon broken into floating slivers -->
+<g fill="#CFC6B4">
+<path d="M40,845 L240,842 L330,845 L230,848Z M420,846 L560,843 L610,846 L540,849Z M760,843 L930,839 L1010,843 L900,847Z"/>
+<path d="M1070,842 L1300,837 L1480,841 L1290,846Z M1130,829 L1290,826 L1430,829 L1290,833Z"/>
+</g>
+<g fill="#5A1E1B">
+<path d="M0,858 L280,855 L420,859 L260,863Z M470,864 L640,861 L800,864 L640,868Z M80,872 L240,869 L340,872 L220,875Z"/>
+<path d="M820,857 L980,855 L1040,858 L960,861Z"/>
+</g>
+<g fill="#A6452A">
+<path d="M1080,857 L1290,853 L1520,857 L1290,862Z M1120,869 L1290,866 L1480,869 L1290,874Z M1170,881 L1290,878 L1430,881 L1290,885Z M1215,892 L1290,890 L1380,892 L1290,895Z"/>
+</g>
+<g fill="#F1ECE1">
+<path d="M1210,857 L1290,855 L1380,857 L1290,860Z M1235,869 L1290,868 L1350,869 L1290,872Z M860,876 L980,873 L1030,876 L970,879Z M300,884 L480,880 L540,884 L460,888Z"/>
+</g>
+
+<!-- oxblood brine pools -->
+<g fill="#F1ECE1">
+<ellipse cx="1240" cy="1036" rx="108" ry="17"/><ellipse cx="646" cy="1044" rx="92" ry="14"/><ellipse cx="806" cy="962" rx="60" ry="9"/><ellipse cx="180" cy="1052" rx="104" ry="13"/><ellipse cx="1130" cy="905" rx="46" ry="5"/><ellipse cx="180" cy="904" rx="80" ry="7"/>
+</g>
+<g fill="#5A1E1B">
+<path d="M1142,1036 L1172,1025 L1250,1022 L1316,1027 L1340,1037 L1300,1046 L1220,1049 L1164,1045Z"/>
+<path d="M562,1045 L596,1035 L660,1033 L716,1038 L730,1046 L690,1053 L630,1055 L584,1052Z"/>
+<path d="M752,962 L784,956 L830,956 L858,962 L826,968 L780,968Z"/>
+<path d="M84,1053 L130,1043 L210,1042 L270,1048 L276,1055 L210,1062 L130,1061Z"/>
+<path d="M1090,905 L1120,902 L1168,905 L1130,908Z M108,904 L160,899 L248,903 L200,909 L140,908Z"/>
+</g>
+<g fill="#A6452A"><path d="M1180,1032 L1270,1027 L1304,1031 L1210,1035Z M604,1042 L670,1037 L700,1041 L640,1044Z M120,1050 L200,1046 L236,1050 L170,1053Z"/></g>
+
+<!-- lighthouse on its dry rock -->
+<path d="M560,914 L300,940 L312,946 L600,922Z" fill="#1B1D1F"/>
+<path d="M520,918 L560,900 L740,900 L786,916 L700,928 L590,928Z" fill="#F1ECE1"/>
+<path d="M548,910 L572,874 L598,866 L612,842 L668,838 L690,862 L716,876 L744,912 L650,920Z" fill="#1B1D1F"/>
+<path d="M668,838 L690,862 L716,876 L744,912 L712,910 L694,880 L672,868Z" fill="#A6452A"/>
+<path d="M572,890 L724,888 L728,893 L570,895Z M582,878 L700,876 L706,879 L580,881Z" fill="#8C8474"/>
+<polygon points="620,842 664,842 655,706 629,706" fill="#CFC6B4"/>
+<polygon points="620,842 640,842 639,706 629,706" fill="#4A4640"/>
+<polygon points="621.6,820 662.6,820 660.6,790 623.8,790" fill="#5A1E1B"/>
+<polygon points="625.8,760 658.6,760 656.6,732 627.4,732" fill="#5A1E1B"/>
+<path d="M645,706 L650,706 L648,786Z M654,760 L658,760 L657,812Z" fill="#A6452A"/>
+<rect x="620" y="698" width="44" height="8" fill="#8C8474"/>
+<rect x="631" y="676" width="22" height="22" fill="#1B1D1F"/><rect x="646" y="684" width="4" height="12" fill="#E6B81C"/>
+<polygon points="626,676 658,676 650,665 642,668 640,658" fill="#8C8474"/>
+
+<!-- road across the salt -->
+<polygon points="1055,852 1065,852 980,1218 480,1218" fill="#8C8474"/>
+<polygon points="1055,852 1065,852 1021.2,1040 737,1040" fill="url(#fAsp)"/>
+<polygon points="1053,852 1056,852 512,1218 474,1218" fill="#1B1D1F"/>
+<polygon points="1064,852 1067,852 990,1218 962,1218" fill="#1B1D1F"/>
+<path d="M930,938 L990,934 L1010,942 L960,948Z M790,1010 L880,1000 L910,1010 L850,1022 L770,1026Z M1000,1000 L1036,994 L1030,1016 L980,1012Z" fill="#CFC6B4"/>
+<g fill="#1B1D1F"><polygon points="1054.8,875 1056.2,875 1046,892 1043.8,892"/><polygon points="1037,905 1040,905 1022,938 1017,938"/><polygon points="1005,960 1010,960 977,1014 970,1014"/></g>
+
+<!-- dune behind the hull -->
+<path d="M1290,1100 L1350,1050 L1430,1000 L1500,972 L1620,960 L1700,1100Z" fill="#CFC6B4"/>
+<path d="M1290,1100 L1350,1050 L1430,1000 L1470,984 L1440,1040 L1400,1100Z" fill="url(#fAsp)"/>
+
+<!-- skeletons -->
+<use href="#whale" transform="translate(752 1000) scale(-.88 .88)"/>
+<use href="#whale" transform="translate(1072 1012) scale(1.1)"/>
+<use href="#fish" transform="translate(38 1004) scale(1.05)" fill="#1B1D1F" stroke="#1B1D1F"/>
+<use href="#fish" transform="translate(34 998) scale(1.05)" fill="#F1ECE1" stroke="#F1ECE1"/>
+<use href="#fish" transform="translate(1293 1078) rotate(4) scale(-.72 .62)" fill="#1B1D1F" stroke="#1B1D1F"/>
+<use href="#fish" transform="translate(1290 1073) rotate(4) scale(-.72 .62)" fill="#F1ECE1" stroke="#F1ECE1"/>
+
+<!-- leaning tower, further over -->
+<g transform="translate(430 1120) rotate(-25)">
+<polygon points="-95,60 40,60 26,-900 -62,-900" fill="#4A4640"/>
+<g clip-path="url(#cTow)">
+<rect x="-102" y="-874" width="150" height="940" fill="url(#win)"/>
+<path d="M-40,-420 L-28,-420 L-31,-120 L-36,-200Z M6,-300 L20,-300 L15,0 L10,-90Z M-74,-640 L-64,-640 L-68,-400Z" fill="#5A1E1B"/>
+<path d="M-6,-560 L6,-560 L3,-310Z" fill="#A6452A"/>
+<path d="M50,-540 L4,-520 L-8,-480 L10,-452 L-4,-420 L22,-396 L50,-404Z M-100,-250 L-60,-240 L-44,-206 L-62,-176 L-50,-150 L-100,-130Z" fill="#1B1D1F"/>
+<path d="M-6,-478 L40,-484 M-2,-434 L40,-440 M-92,-206 L-48,-208" stroke="#8C8474" stroke-width="4" fill="none"/>
+</g>
+<polygon points="40,60 95,60 62,-900 26,-900" fill="#5A1E1B"/>
+<polygon points="86,60 95,60 69,-690 64,-690" fill="#CFC6B4"/>
+<polygon points="64,-690 69,-690 62,-900 58,-900" fill="#8C8474"/>
+<g fill="#1B1D1F"><rect x="54" y="-60" width="16" height="30"/><rect x="52" y="-130" width="16" height="28"/><rect x="50" y="-200" width="15" height="28"/><rect x="48" y="-270" width="15" height="27"/><rect x="46" y="-340" width="14" height="26"/><rect x="44" y="-410" width="14" height="25"/><rect x="42" y="-480" width="13" height="24"/><rect x="40" y="-550" width="13" height="23"/><rect x="38" y="-620" width="12" height="22"/><rect x="36" y="-690" width="12" height="21"/><rect x="34" y="-760" width="11" height="20"/><rect x="33" y="-830" width="11" height="19"/></g>
+<polygon points="-74,-900 74,-900 70,-916 30,-912 12,-918 -20,-910 -70,-916" fill="#1B1D1F"/>
+<g stroke="#46575A"><use href="#ribs" transform="translate(-44 -910) rotate(-14) scale(.72)"/><use href="#ribs" transform="translate(8 -912) rotate(4) scale(.86)"/><use href="#ribs" transform="translate(56 -912) rotate(30) scale(.66)"/></g>
+</g>
+
+<!-- STRANDED LINER, tilted -->
+<g transform="rotate(6 1610 1080)">
+<!-- funnels, broken -->
+<polygon points="2076,190 2236,230 2256,86 2238,72 2226,98 2194,56 2174,76 2150,38 2130,62 2106,48" fill="#5A1E1B"/>
+<polygon points="2076,190 2116,200 2138,54 2130,62 2106,48" fill="#A6452A"/>
+<polygon points="2094,106 2250,130 2253,108 2098.6,84" fill="#8C8474"/>
+<polygon points="2076,190 2083,192 2112,52 2106,48" fill="#F1ECE1"/>
+<path d="M2150,122 L2184,118 L2196,150 L2180,184 L2156,170Z" fill="#1B1D1F"/>
+<polygon points="2342,270 2464,300 2476,220 2446,232 2424,190 2398,212 2360,184" fill="#5A1E1B"/>
+<polygon points="2342,270 2372,277 2386,202 2360,184" fill="#A6452A"/>
+
+<!-- superstructure -->
+<polygon points="1980,115 2560,310 2560,420 1980,300" fill="#4A4640"/>
+<polygon points="1980,115 1916,146 1916,300 1980,300" fill="#CFC6B4"/>
+<path d="M1996,140 L2560,325" stroke="#1B1D1F" stroke-width="16" stroke-dasharray="20 10" fill="none"/>
+<path d="M1924,163 L1976,139" stroke="#1B1D1F" stroke-width="15" stroke-dasharray="13 6" fill="none"/>
+<polygon points="1880,170 2560,372.6 2560,450 1880,310" fill="#8C8474"/>
+<polygon points="1880,170 1784,214 1784,290 1880,320" fill="#CFC6B4"/>
+<path d="M1868,164 L1880,160 L2030,205 L2024,216 L1880,172 L1776,222 L1776,210Z M2110,229 L2300,285 L2310,298 L2120,241Z M2400,315 L2560,362 L2560,372 L2392,322Z" fill="#F1ECE1"/>
+<path d="M1896,200 L2560,394" stroke="#1B1D1F" stroke-width="17" stroke-dasharray="24 11" fill="none"/>
+<path d="M1896,240 L2560,420" stroke="#4A4640" stroke-width="14" stroke-dasharray="16 16" fill="none"/>
+<path d="M1792,236 L1874,202" stroke="#1B1D1F" stroke-width="17" stroke-dasharray="15 7" fill="none"/>
+<path d="M2030,214 L2110,238 L2124,276 L2098,300 L2060,282 L2044,296 L2022,262Z M2304,296 L2394,322 L2386,360 L2350,378 L2316,350Z M2170,184 L2230,202 L2222,236 L2180,226Z" fill="#1B1D1F"/>
+<path d="M2052,221 L2060,282 M2084,230 L2092,297 M2336,306 L2342,370" stroke="#46575A" stroke-width="4" fill="none"/>
+<path d="M1806,246 L1816,242 L1812,296Z M1828,236 L1834,234 L1832,310Z M1850,232 L1858,228 L1856,312Z M1950,164 L1958,160 L1955,215Z M1930,190 L1936,186 L1934,226Z" fill="#A6452A"/>
+<path d="M1930,216 L1944,220 L1938,320Z M2140,276 L2152,280 L2146,360Z M2240,310 L2250,313 L2246,392Z M2440,360 L2450,363 L2446,420Z" fill="#5A1E1B"/>
+<!-- snapped foremast -->
+<path d="M1690,240 L1700,240 L1699,108 L1692,122Z" fill="#8C8474"/>
+<path d="M1694,122 L1700,112 L1786,206 L1781,210Z" fill="#46575A"/>
+<path d="M1696,130 L1580,196 M1786,206 L1778,236" stroke="#8C8474" stroke-width="3" fill="none"/>
+
+<!-- hull, broad side -->
+<path d="M1470,150 Q1960,330 2560,434 L2560,992 L1610,1080 Q1535,640 1470,150Z" fill="#16272B"/>
+<g clip-path="url(#cSide)">
+<polygon points="1470,150 2060,320 2130,1080 1610,1080 1537,627" fill="#2F4A52"/>
+<polygon points="1880,280 2060,320 2130,1080 1960,1080" fill="url(#fAb)"/>
+<path d="M1470,150 Q1960,330 2560,434 L2560,462 Q1960,366 1476,196Z" fill="#CFC6B4"/>
+<path d="M1476,186 Q1960,356 2560,454 L2560,472 Q1960,378 1477,206Z" fill="#1B1D1F"/>
+<path d="M1810,262 L1874,284 L1868,322 L1840,304 L1822,312Z M2170,362 L2240,376 L2228,410 L2196,396Z" fill="#1B1D1F"/>
+<path d="M1496,344 Q1980,470 2560,551 M1510,439 Q1980,548 2560,608 M1537,627 L2560,720 M1566,811 L2560,831 M1640,215 L1735,1070 M1800,270 L1880,1056 M1950,312 L2015,1044 M2090,342 L2142,1032 M2220,368 L2260,1022 M2340,390 L2370,1012 M2455,412 L2475,1002" fill="none" stroke="#1B1D1F" stroke-width="3"/>
+<!-- boot topping -->
+<polygon points="1580,902 2560,885 2560,1000 1610,1090" fill="#5A1E1B"/>
+<path d="M1578,890 L1760,887.500 L1752,900 L1580,903Z M1830,886.500 L2050,883.500 L2060,895 L1822,899Z M2190,882 L2560,877 L2560,886 L2200,892Z" fill="#CFC6B4"/>
+<path d="M1586,936 L1720,926 L1800,942 L1960,922 L2120,934 L2300,914 L2560,920 L2560,930 L2300,926 L2120,946 L1960,934 L1800,956 L1720,938 L1588,950Z" fill="#A6452A"/>
+<polygon points="1597,1000 2560,944 2560,1000 1610,1090" fill="url(#fInk)"/>
+<!-- rust, longer -->
+<g fill="#5A1E1B">
+<use href="#st" transform="translate(1536 214) scale(1.9 1.75)"/>
+<use href="#st" transform="translate(1586 236) scale(1.4 1.3)"/>
+<use href="#st" transform="translate(1650 560) scale(4.6 1.3)"/>
+<use href="#st" transform="translate(1722 276) scale(2.6 2)"/>
+<use href="#st" transform="translate(1760 440) scale(2 1.5)"/>
+<use href="#st" transform="translate(1850 322) scale(4 1.8)"/>
+<use href="#st" transform="translate(1970 480) scale(2.2 1.3)"/>
+<use href="#st" transform="translate(2020 370) scale(2.6 1.7)"/>
+<use href="#st" transform="translate(2110 390) scale(4 1.6)"/>
+<use href="#st" transform="translate(2225 520) scale(2.2 1.2)"/>
+<use href="#st" transform="translate(2290 428) scale(3.6 1.5)"/>
+<use href="#st" transform="translate(2370 545) scale(2 1.1)"/>
+<use href="#st" transform="translate(2430 452) scale(3.6 1.4)"/>
+<use href="#st" transform="translate(2520 466) scale(3 1.3)"/>
+</g>
+<g fill="#A6452A">
+<use href="#st" transform="translate(1532 214) scale(.7 1.2)"/>
+<use href="#st" transform="translate(1636 570) scale(1.8 1.15)"/>
+<use href="#st" transform="translate(1666 580) scale(1 .9)"/>
+<use href="#st" transform="translate(1716 276) scale(1.1 1.5)"/>
+<use href="#st" transform="translate(1758 450) scale(.7 .9)"/>
+<use href="#st" transform="translate(1840 322) scale(1.4 1.5)"/>
+<use href="#st" transform="translate(1866 326) scale(.8 1)"/>
+<use href="#st" transform="translate(2016 380) scale(.8 1)"/>
+<use href="#st" transform="translate(2102 390) scale(1.4 1.2)"/>
+<use href="#st" transform="translate(2222 530) scale(.7 .7)"/>
+<use href="#st" transform="translate(2284 428) scale(1.3 1.2)"/>
+<use href="#st" transform="translate(2424 452) scale(1.3 1)"/>
+<use href="#st" transform="translate(2516 466) scale(1 .9)"/>
+</g>
+<!-- gutted openings with bare frames -->
+<path d="M1886,690 L1930,650 L1990,664 L2040,640 L2120,668 L2146,730 L2128,790 L2150,850 L2080,872 L2020,850 L1960,880 L1904,846 L1916,780Z" fill="#1B1D1F" stroke="#8C8474" stroke-width="6"/>
+<g clip-path="url(#cH1)">
+<path d="M1880,640 L2160,640 L2160,664 L2080,690 L1980,684 L1880,720Z" fill="url(#fOxb)"/>
+<path d="M1934,630 Q1950,760 1946,890 M1984,630 Q2000,760 1996,890 M2034,630 Q2050,760 2046,890 M2084,630 Q2100,760 2096,890 M2132,630 Q2146,760 2142,890" stroke="#46575A" stroke-width="9" fill="none"/>
+<path d="M1880,744 L2160,762 M1880,822 L2030,830 L2060,850" stroke="#A6452A" stroke-width="8" fill="none"/>
+<path d="M1930,630 Q1946,760 1942,890 M2030,630 Q2046,760 2042,890" stroke="#CFC6B4" stroke-width="2.5" fill="none"/>
+</g>
+<path d="M2250,706 L2300,672 L2360,690 L2420,668 L2466,716 L2450,770 L2470,816 L2400,836 L2340,812 L2280,830 L2262,770Z" fill="#1B1D1F" stroke="#8C8474" stroke-width="5"/>
+<g clip-path="url(#cH2)">
+<path d="M2292,660 Q2306,750 2302,840 M2336,660 Q2350,750 2346,840 M2380,660 Q2394,750 2390,840 M2424,660 Q2438,750 2434,840" stroke="#46575A" stroke-width="8" fill="none"/>
+<path d="M2240,742 L2480,758" stroke="#A6452A" stroke-width="7" fill="none"/>
+</g>
+<path d="M1704,716 L1752,700 L1796,722 L1784,770 L1800,812 L1748,824 L1712,800 L1722,760Z" fill="#1B1D1F" stroke="#8C8474" stroke-width="5"/>
+<path d="M1736,708 L1746,820 M1770,712 L1778,814" stroke="#46575A" stroke-width="7" fill="none"/>
+<!-- peeling plates -->
+<g fill="#1B1D1F">
+<path d="M1882,700 L1838,684 L1822,740 L1850,792 L1906,790Z"/>
+<path d="M2144,740 L2196,716 L2208,776 L2178,820 L2134,796Z"/>
+<path d="M2040,860 L2090,880 L2084,936 L2036,926Z"/>
+<path d="M1790,540 L1846,528 L1862,600 L1812,622Z"/>
+<path d="M2256,776 L2222,784 L2218,840 L2272,832Z"/>
+</g>
+<g fill="#A6452A">
+<path d="M1886,690 L1846,664 L1826,716 L1852,768 L1916,780Z"/>
+<path d="M2146,730 L2190,696 L2204,752 L2172,800 L2128,790Z"/>
+<path d="M2020,850 L2080,872 L2072,920 L2030,904Z"/>
+<path d="M1784,528 L1840,516 L1852,580 L1806,606Z"/>
+<path d="M2262,770 L2226,766 L2220,820 L2280,830Z"/>
+</g>
+<g fill="#CFC6B4">
+<path d="M1846,664 L1826,716 L1852,768 L1862,766 L1838,716 L1856,670Z"/>
+<path d="M2190,696 L2204,752 L2172,800 L2164,796 L2193,750 L2181,703Z"/>
+<path d="M2072,920 L2030,904 L2029,896 L2073,911Z"/>
+<path d="M1852,580 L1806,606 L1804,598 L1850,571Z"/>
+<path d="M2226,766 L2220,820 L2230,822 L2234,767Z"/>
+</g>
+</g>
+<!-- portholes -->
+<g fill="#1B1D1F" stroke="#CFC6B4" stroke-width="4">
+<ellipse cx="1760" cy="437" rx="13" ry="16"/><ellipse cx="1870" cy="457" rx="12" ry="15"/><ellipse cx="1970" cy="475" rx="11" ry="14"/><ellipse cx="2060" cy="490" rx="10.5" ry="13"/><ellipse cx="2225" cy="520" rx="9" ry="12"/><ellipse cx="2300" cy="533" rx="8.5" ry="11"/><ellipse cx="2370" cy="545" rx="8" ry="10.5"/><ellipse cx="2495" cy="567" rx="7" ry="9.5"/>
+</g>
+<g fill="#1B1D1F" stroke="#8C8474" stroke-width="3">
+<ellipse cx="1870" cy="578" rx="11" ry="14"/><ellipse cx="2060" cy="601" rx="9.5" ry="12"/><ellipse cx="2145" cy="612" rx="9" ry="11.5"/><ellipse cx="2370" cy="640" rx="7.5" ry="10"/>
+</g>
+<!-- anchor -->
+<ellipse cx="1646" cy="520" rx="34" ry="27" fill="#1B1D1F" stroke="#8C8474" stroke-width="6"/>
+<path d="M1638,520 L1656,520 L1664,640 L1696,612 L1704,570 L1724,622 L1706,664 L1662,690 L1612,672 L1586,634 L1596,584 L1614,622 L1646,642Z" fill="#1B1D1F"/>
+<path d="M1638,520 L1643,520 L1651,644 L1646,642Z M1596,584 L1600,592 L1596,634 L1618,668 L1612,672 L1586,634Z" fill="#CFC6B4"/>
+
+<!-- hull, shadowed bow face -->
+<path d="M1470,150 Q1370,262 1250,330 C1290,560 1400,830 1470,1005 L1610,1080 Q1535,640 1470,150Z" fill="#1B1D1F"/>
+<g clip-path="url(#cPort)">
+<path d="M1250,330 C1290,560 1400,830 1470,1005 L1514,1030 C1452,830 1350,560 1314,290Z" fill="url(#fOxi)"/>
+<path d="M1470,150 Q1370,262 1250,330 L1254,352 Q1380,284 1474,184Z" fill="#8C8474"/>
+<path d="M1250,330 C1290,560 1400,830 1470,1005 L1479,1010 C1411,830 1304,565 1263,340Z" fill="#CFC6B4"/>
+<path d="M1420,888 L1580,902 L1612,1082 L1460,1010Z" fill="#5A1E1B"/>
+<path d="M1300,452 Q1430,440 1513,456 M1350,636 L1538,632 M1400,790 L1566,812" stroke="#2F4A52" stroke-width="3" fill="none"/>
+<use href="#st" transform="translate(1424 500) scale(2.8 1.3)" fill="#5A1E1B"/>
+<use href="#st" transform="translate(1420 500) scale(1 1)" fill="#A6452A"/>
+<use href="#st" transform="translate(1366 270) scale(1.6 .9)" fill="#5A1E1B"/>
+<use href="#st" transform="translate(1456 200) scale(1.2 .8)" fill="#5A1E1B"/>
+<ellipse cx="1424" cy="488" rx="21" ry="25" fill="#16272B" stroke="#8C8474" stroke-width="5"/>
+<path d="M1440,690 L1490,676 L1516,720 L1500,772 L1462,764 L1450,730Z" fill="#16272B" stroke="#A6452A" stroke-width="5"/>
+</g>
+<!-- stem edge -->
+<path d="M1470,150 Q1535,640 1610,1080 L1600,1076 Q1522,640 1462,160Z" fill="#F1ECE1"/>
+<path d="M1476,196 Q1541,640 1616,1080 L1610,1080 Q1535,640 1470,150Z" fill="#A6452A"/>
+<!-- bow rail, broken -->
+<path d="M1254,306 Q1312,274 1364,232 M1254,306 L1254,328 M1310,272 L1310,296 M1364,232 L1368,254 M1418,190 L1418,206 M1440,156 L1470,122 Q1530,150 1592,172 M1470,122 L1470,150 M1530,148 L1530,172 M1592,172 L1604,198 M1656,200 L1656,218 M1720,215 L1720,238 M1720,215 L1780,232" stroke="#CFC6B4" stroke-width="3" fill="none"/>
+<use href="#perch" transform="translate(1338 284) rotate(-6) scale(-.85 .85)"/>
+</g>
+
+<!-- salt dune in front of the hull -->
+<path d="M1310,1100 L1400,1058 L1500,1022 L1570,1016 L1650,1036 L1760,1010 L1890,984 L2010,1004 L2130,990 L2270,950 L2400,972 L2560,930 L2560,1100Z" fill="#8C8474"/>
+<path d="M1310,1100 L1400,1058 L1500,1022 L1570,1016 L1650,1036 L1760,1010 L1890,984 L2010,1004 L2130,990 L2270,950 L2400,972 L2560,930 L2560,944 L2400,990 L2270,966 L2130,1010 L2010,1020 L1890,1000 L1770,1030 L1650,1056 L1560,1036 L1470,1056Z" fill="#CFC6B4"/>
+<path d="M1500,1022 L1570,1016 L1650,1036 L1760,1010 L1890,984 L1890,989 L1762,1016 L1650,1043 L1570,1022Z M2130,990 L2270,950 L2400,972 L2560,930 L2560,935 L2400,978 L2270,956Z" fill="#F1ECE1"/>
+<path d="M1560,1100 L1700,1066 L1900,1030 L2060,1046 L2280,1000 L2420,1020 L2560,980 L2560,1100Z" fill="url(#fAsp)"/>
+<path d="M1760,1100 L1960,1064 L2180,1066 L2360,1036 L2560,1040 L2560,1100Z" fill="#4A4640"/>
+<!-- fallen plates in the dune -->
+<path d="M1826,1056 L1850,1000 L1902,1016 L1910,1052Z M2080,1046 L2140,1010 L2164,1042Z" fill="#1B1D1F"/>
+<path d="M1826,1056 L1850,1000 L1862,1004 L1846,1055Z M2080,1046 L2140,1010 L2144,1018 L2098,1045Z" fill="#A6452A"/>
+
+<!-- promenade -->
+<rect x="0" y="1096" width="2560" height="122" fill="#8C8474"/>
+<g clip-path="url(#cProm)">
+<polygon points="0,1096 400,1096 230,1218 0,1218" fill="#4A4640"/>
+<polygon points="1760,1096 2560,1096 2560,1218 1930,1218" fill="#4A4640"/>
+<path d="M1060,852 L-1040,1216 M1060,852 L-640,1216 M1060,852 L-240,1216 M1060,852 L160,1216 M1060,852 L1300,1216 M1060,852 L1700,1216 M1060,852 L2100,1216 M1060,852 L2500,1216 M1060,852 L2900,1216 M1060,852 L3300,1216" stroke="#1B1D1F" stroke-width="2.5" fill="none"/>
+<polygon points="1055,852 1065,852 980,1218 480,1218" fill="#8C8474"/>
+<polygon points="1054,852 1056,852 512,1218 474,1218" fill="#CFC6B4"/>
+<polygon points="1064,852 1066,852 990,1218 962,1218" fill="#F1ECE1"/>
+<!-- blown salt and cracks -->
+<path d="M280,1096 L600,1096 L560,1112 L440,1120 L340,1108Z M1040,1096 L1420,1096 L1330,1108 L1180,1114 L1080,1106Z M2060,1096 L2230,1096 L2200,1116 L2110,1122Z" fill="#CFC6B4"/>
+<path d="M300,1218 L380,1180 L430,1186 L480,1150 M1240,1218 L1300,1190 L1390,1196 L1450,1164 L1540,1170 M1660,1216 L1700,1180 L1780,1186" stroke="#1B1D1F" stroke-width="3" fill="none"/>
+</g>
+<path d="M0,1094 L672,1094 L660,1101 L0,1101Z M1012,1094 L2560,1094 L2560,1101 L1010,1101Z" fill="#CFC6B4"/>
+<!-- balustrade, more broken -->
+<rect x="0" y="1062" width="210" height="33" fill="url(#balI)"/>
+<rect x="240" y="1076" width="60" height="19" fill="url(#balI)"/>
+<rect x="390" y="1062" width="180" height="33" fill="url(#balI)"/>
+<rect x="1770" y="1062" width="180" height="33" fill="url(#balT)"/>
+<rect x="1980" y="1078" width="90" height="17" fill="url(#balT)"/>
+<rect x="2190" y="1062" width="370" height="33" fill="url(#balT)"/>
+<g fill="#CFC6B4"><polygon points="0,1058 218,1058 206,1066 0,1066"/><polygon points="386,1060 574,1058 574,1066 390,1068"/><polygon points="1766,1058 1964,1058 1950,1066 1766,1066"/><polygon points="1962,1066 2034,1090 2030,1096 1956,1072"/><polygon points="2186,1064 2230,1058 2560,1058 2560,1066 2232,1066 2190,1072"/></g>
+
+<!-- lone figure and long shadow -->
+<g fill="#1B1D1F">
+<path d="M842,1205 L1160,1161 L1196,1150 L1500,1119 L1560,1116 L1562,1124 L1504,1134 L1214,1172 L1176,1174 L876,1209 L866,1206 L1150,1170 L1146,1168 L856,1207Z"/>
+<ellipse cx="1590" cy="1118" rx="34" ry="7" transform="rotate(-5 1590 1118)"/>
+<path d="M1606,1108 L1614,1107 L1622,1127 L1613,1128Z M1612,1111 L1648,1108 L1652,1118 L1616,1122Z"/>
+</g>
+<g transform="translate(860 1207) scale(1.6) translate(-804 -1181)">
+<circle cx="804" cy="1087" r="9.5" fill="#1B1D1F"/>
+<path d="M788,1084 L821,1082 L820,1078 L811,1078 L809,1071 L798,1072 L797,1080 L788,1080Z" fill="#1B1D1F"/>
+<path d="M791,1099 L799,1095 L810,1095 L818,1099 L823,1152 L815,1154 L815,1181 L807,1181 L804,1156 L801,1181 L793,1181 L793,1154 L785,1152Z" fill="#1B1D1F"/>
+<path d="M815,1099 L818,1099 L823,1152 L819.5,1153Z M812,1083 L814,1088 L811,1094 L809.5,1094Z" fill="#F1ECE1"/>
+</g>
+
+<!-- bare parasol ribs -->
+<g stroke="#CFC6B4"><use href="#ribs" transform="translate(180 1208) rotate(-7) scale(1.7)"/></g>
+<g stroke="#CFC6B4"><use href="#ribs" transform="translate(2404 1206) rotate(9) scale(1.9)"/></g>
+
+<!-- vultures on the wing -->
+<g fill="#1B1D1F">
+<use href="#vul" transform="translate(1080 500) scale(1.25)"/>
+<use href="#vul" transform="translate(1196 380) rotate(-12) scale(.85)"/>
+<use href="#vul" transform="translate(980 666) rotate(10) scale(.9)"/>
+<use href="#vul" transform="translate(1150 672) rotate(-6) scale(.6)"/>
+<use href="#vul" transform="translate(1070 340) rotate(8) scale(.55)"/>
+<use href="#vul" transform="translate(1245 484) rotate(14) scale(.5)"/>
+</g>
+<!-- perched vultures -->
+<use href="#perch" transform="translate(462 1061)"/>
+<use href="#perch" transform="translate(528 1060) scale(.85)"/>
+<use href="#perch" transform="translate(1150 963) scale(.75)"/>
+
+<!-- plain menu band -->
+<rect x="0" y="1216" width="2560" height="224" fill="#16272B"/>
+</svg>

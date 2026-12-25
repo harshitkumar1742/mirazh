@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8192 512" width="8192" height="512">
+<!-- No sky is drawn: everything above the ridges is transparent. All dot screens tile at 16px (8192 / 16 = 512) so their phase matches at both edges. -->
+<defs>
+<pattern id="dBone" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r="3.4" fill="#CFC6B4"/><circle cx="12" cy="12" r="3.4" fill="#CFC6B4"/></pattern>
+<pattern id="dTaupeL" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r="2.5" fill="#8C8474"/><circle cx="12" cy="12" r="2.5" fill="#8C8474"/></pattern>
+<pattern id="dTaupeH" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r="4.3" fill="#8C8474"/><circle cx="12" cy="12" r="4.3" fill="#8C8474"/></pattern>
+<pattern id="dNear" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r="3.3" fill="#CFC6B4"/><circle cx="12" cy="12" r="3.3" fill="#CFC6B4"/></pattern>
+<pattern id="dSaltS" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r="1.8" fill="#CFC6B4"/><circle cx="12" cy="12" r="1.8" fill="#CFC6B4"/></pattern>
+<pattern id="dSaltM" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="4" cy="4" r="3" fill="#CFC6B4"/><circle cx="12" cy="12" r="3" fill="#CFC6B4"/></pattern>
+<pattern id="pans" patternUnits="userSpaceOnUse" x="0" y="410" width="4096" height="102">
+<g fill="#E9DDC6">
+<path d="M160,30 L520,27 L900,30.5 L500,34Z"/>
+<path d="M1420,24 L1760,21.5 L2060,24 L1740,27Z"/>
+<path d="M2500,34 L2960,30 L3420,34.5 L2940,39Z"/>
+<path d="M640,54 L1080,49 L1560,54.5 L1060,60Z"/>
+<path d="M3060,62 L3520,57 L3980,62.5 L3500,68Z"/>
+<path d="M1840,72 L2260,67 L2720,72.5 L2240,78Z"/>
+</g>
+<g fill="none" stroke="#CFC6B4" stroke-width="1.8">
+<path d="M900,30.5 L1080,49 M500,34 L640,54 L1060,60 M2060,24 L2500,34 M1560,54.5 L1840,72 M2940,39 L3060,62 L3500,68 M2720,72.5 L3060,62"/>
+</g>
+</pattern>
+
+<g id="ship">
+<path d="M-14,1 L232,1 L310,5 L40,8Z" fill="#8C8474"/>
+<path d="M0,-24 L4,-32 L56,-30 L60,-25 L196,-25 L202,-32 L238,-37 L227,-6 L220,1 L10,1 L4,-6Z" fill="#4A4640"/>
+<path d="M2.4,-11 H229 L227,-6 L220,1 L10,1 L4,-6Z" fill="#A6452A"/>
+<path d="M1.8,-14 H230 L229,-11 H2.4Z" fill="#F1ECE1"/>
+<path d="M12,-30 V-52 H16 V-60 H44 V-52 H50 V-30Z" fill="#F1ECE1"/>
+<path d="M12,-30 V-52 H16 V-60 H24 V-30Z" fill="#8C8474"/>
+<path d="M26,-57 H43 V-53.5 H26Z M26,-48 H48 V-45 H26Z M26,-40 H48 V-37 H26Z" fill="#2F4A52"/>
+<path d="M21,-60 L22,-78 H36 L37,-60Z" fill="#1F4FA3"/>
+<path d="M21.6,-70 L22,-78 H36 L36.4,-70Z" fill="#E6B81C"/>
+<path d="M68,-25 V-31 H98 V-25Z M114,-25 V-31 H142 V-25Z M158,-25 V-31 H188 V-25Z" fill="#8C8474"/>
+<path d="M106,-25 V-66 M150,-25 V-66 M97,-60 H115 M141,-60 H159 M106,-31 L82,-54 M150,-31 L174,-54 M214,-33 V-52" fill="none" stroke="#4A4640" stroke-width="3.6"/>
+</g>
+
+<g id="bulker">
+<path d="M-10,1 L262,1 L340,5 L40,8Z" fill="#8C8474"/>
+<path d="M0,-28 L40,-28 L44,-24 L240,-24 L268,-31 L256,-5 L250,1 L8,1 L3,-6Z" fill="#2F4A52"/>
+<path d="M2,-11 L259,-11 L256,-5 L250,1 L8,1 L3,-6Z" fill="#A6452A"/>
+<path d="M8,-28 V-62 H36 V-28Z" fill="#F1ECE1"/>
+<path d="M8,-28 V-62 H16 V-28Z" fill="#8C8474"/>
+<path d="M18,-58 H36 V-54.5 H18Z M18,-49 H36 V-46 H18Z M18,-40 H36 V-37 H18Z" fill="#4A4640"/>
+<path d="M4,-65 H42 V-61 H4Z" fill="#CFC6B4"/>
+<path d="M13,-65 V-80 H27 V-65Z" fill="#A6452A"/>
+<path d="M52,-24 V-30 H84 V-24Z M92,-24 V-30 H124 V-24Z M132,-24 V-30 H164 V-24Z M172,-24 V-30 H204 V-24Z" fill="#9CC5B3"/>
+<path d="M245,-26 V-50" stroke="#4A4640" stroke-width="4"/>
+</g>
+
+<!-- cranes inherit fill and stroke from their group -->
+<g id="craneUp">
+<path d="M0,0 V-58 M34,0 V-58 M0,-24 H34 M-8,-58 H72 M2,-58 L12,-90 L36,-58" fill="none" stroke-width="6"/>
+<path d="M-4,-58 L-28,-122" fill="none" stroke-width="6.5"/>
+<path d="M12,-90 L-15,-93" fill="none" stroke-width="3.5"/>
+<path d="M-8,-5 H8 V2 H-8Z M26,-5 H42 V2 H26Z" stroke="none"/>
+</g>
+<g id="craneOut">
+<path d="M0,0 V-58 M34,0 V-58 M0,-24 H34 M-78,-58 H72 M2,-58 L12,-90 L36,-58" fill="none" stroke-width="6"/>
+<path d="M12,-90 L-58,-60" fill="none" stroke-width="3.5"/>
+<path d="M-8,-5 H8 V2 H-8Z M26,-5 H42 V2 H26Z" stroke="none"/>
+</g>
+<path id="cab" d="M42,-61 V-74 H64 V-61Z"/>
+<g id="pier">
+<path d="M0,-8 H420 V-1 H0Z" fill="#8C8474"/>
+<path d="M0,-10 H420 V-7 H0Z" fill="#F1ECE1"/>
+<path d="M12,-1 V6 M56,-1 V6 M100,-1 V6 M144,-1 V6 M188,-1 V6 M232,-1 V6 M276,-1 V6 M320,-1 V6 M364,-1 V6 M408,-1 V6" stroke="#4A4640" stroke-width="5"/>
+</g>
+</defs>
+
+<!-- far range: flat haze -->
+<path fill="#E9DDC6" d="M0,411 V306 L220,300 L420,284 L560,290 L760,250 L900,262 L1080,206 L1190,168 L1270,186 L1400,232 L1490,222 L1640,268 L1900,292 L2350,308 L2750,304 L2960,292 L3060,284 L3130,236 L3150,206 L3180,200 L3760,198 L3800,206 L3822,240 L3910,282 L4080,296 L4500,308 L4900,300 L5060,276 L5170,284 L5330,238 L5420,228 L5560,250 L5680,282 L5900,298 L6150,286 L6300,244 L6380,252 L6560,190 L6640,162 L6730,194 L6800,186 L6960,242 L7120,256 L7300,288 L7600,304 L7900,310 L8192,306 V411Z"/>
+<g fill="#CFC6B4">
+<path d="M420,284 L560,290 L610,280 L570,308 L500,303 L460,312Z"/>
+<path d="M760,250 L900,262 L940,250 L900,320 L850,290 L800,332 L785,290Z"/>
+<path d="M1190,168 L1270,186 L1400,232 L1340,300 L1290,262 L1240,340 L1215,240Z"/>
+<path d="M1490,222 L1640,268 L1900,292 L1760,325 L1640,300 L1560,340 L1520,270Z"/>
+<path d="M3560,199 L3760,198 L3800,206 L3822,240 L3700,246 L3600,240 L3560,244Z"/>
+<path d="M3720,254 L3824,248 L3905,283 L4060,297 L3900,335 L3830,300 L3780,345Z"/>
+<path d="M3420,254 L3500,250 L3460,330Z M3250,252 L3310,248 L3290,310Z"/>
+<path d="M5060,276 L5170,284 L5230,268 L5190,335 L5130,310 L5090,335Z"/>
+<path d="M5420,228 L5560,250 L5680,282 L5900,298 L5760,320 L5640,305 L5590,345 L5500,290 L5460,320 L5440,262Z"/>
+<path d="M6300,244 L6380,252 L6430,235 L6400,330 L6360,290 L6320,335 L6315,285Z"/>
+<path d="M6640,162 L6730,194 L6765,190 L6740,260 L6710,235 L6690,335 L6665,250Z"/>
+<path d="M6800,186 L6960,242 L7120,256 L7300,288 L7180,325 L7080,290 L7000,340 L6900,262 L6850,320 L6820,240Z"/>
+</g>
+<g fill="url(#dBone)">
+<path d="M1080,206 L1190,168 L1215,240 L1240,340 L1150,345 L1120,270Z"/>
+<path d="M3150,206 L3180,200 L3560,199 L3560,244 L3480,238 L3400,246 L3300,238 L3220,244 L3132,236Z"/>
+<path d="M5330,238 L5420,228 L5440,262 L5460,320 L5390,340 L5370,280Z"/>
+<path d="M6560,190 L6640,162 L6665,250 L6690,335 L6590,345 L6600,260Z"/>
+</g>
+
+<!-- middle range: flat bone with taupe-screened facets -->
+<path fill="#CFC6B4" d="M0,411 V352 L260,344 L430,322 L540,316 L660,334 L900,350 L1300,360 L1620,352 L1840,330 L1990,300 L2080,292 L2200,314 L2330,308 L2520,336 L2800,352 L3200,362 L3700,358 L4040,344 L4200,318 L4330,288 L4400,294 L4560,326 L4740,342 L5000,352 L5400,362 L5780,350 L5930,326 L6050,332 L6200,350 L6600,362 L7050,356 L7260,336 L7420,300 L7500,306 L7590,296 L7740,330 L7920,356 L8192,352 V411Z"/>
+<g fill="url(#dTaupeL)">
+<path d="M430,322 L540,316 L570,345 L620,374 L500,370 L470,345Z"/>
+<path d="M1990,300 L2080,292 L2105,330 L2140,385 L2020,380 L2030,335Z"/>
+<path d="M4200,318 L4330,288 L4360,325 L4420,380 L4270,384 L4260,340Z"/>
+<path d="M5780,350 L5930,326 L5990,352 L6090,384 L5900,380 L5880,356Z"/>
+<path d="M7260,336 L7420,300 L7440,330 L7460,376 L7340,378 L7330,345Z"/>
+</g>
+<g fill="url(#dTaupeH)">
+<path d="M540,316 L660,334 L900,350 L780,366 L690,352 L620,374 L570,345Z"/>
+<path d="M2080,292 L2200,314 L2265,311 L2240,360 L2190,340 L2140,385 L2105,330Z"/>
+<path d="M2330,308 L2520,336 L2800,352 L2640,372 L2540,352 L2450,380 L2370,340Z"/>
+<path d="M4330,288 L4400,294 L4560,326 L4740,342 L5000,352 L4800,372 L4700,356 L4600,384 L4500,340 L4420,380 L4360,325Z"/>
+<path d="M5930,326 L6050,332 L6200,350 L6600,362 L6380,376 L6200,364 L6090,384 L5990,352Z"/>
+<path d="M7420,300 L7500,306 L7540,302 L7520,350 L7490,335 L7460,376 L7440,330Z"/>
+<path d="M7590,296 L7740,330 L7920,356 L7800,376 L7720,350 L7650,384 L7610,335Z"/>
+</g>
+
+<!-- near hills: taupe with bone dots, solid taupe shadow facets -->
+<path fill="#8C8474" d="M0,411 V392 L300,388 L620,376 L760,372 L900,380 L1250,394 L1700,398 L2300,396 L2700,382 L2900,366 L3010,362 L3150,376 L3400,390 L3900,398 L4500,397 L4900,386 L5120,370 L5230,372 L5420,388 L5900,398 L6500,396 L6760,384 L6980,372 L7060,374 L7240,388 L7700,396 L8192,392 V411Z"/>
+<path fill="url(#dNear)" d="M0,411 V392 L300,388 L620,376 L760,372 L900,380 L1250,394 L1700,398 L2300,396 L2700,382 L2900,366 L3010,362 L3150,376 L3400,390 L3900,398 L4500,397 L4900,386 L5120,370 L5230,372 L5420,388 L5900,398 L6500,396 L6760,384 L6980,372 L7060,374 L7240,388 L7700,396 L8192,392 V411Z"/>
+<g fill="#8C8474">
+<path d="M760,372 L900,380 L1250,394 L1040,402 L920,392 L840,406Z"/>
+<path d="M3010,362 L3150,376 L3400,390 L3280,402 L3170,388 L3090,408Z"/>
+<path d="M5230,372 L5420,388 L5900,398 L5560,404 L5400,396 L5310,408Z"/>
+<path d="M7060,374 L7240,388 L7700,396 L7400,404 L7220,396 L7140,408Z"/>
+</g>
+
+<!-- hard-edged dust sheets at the foot of the hills -->
+<g fill="#E9DDC6">
+<path d="M1160,411 L1420,403 L1760,400 L2140,402 L2520,411Z"/>
+<path d="M3360,411 L3620,403 L4020,401 L4460,403 L4800,411Z"/>
+<path d="M5520,411 L5840,403 L6200,401 L6480,404 L6700,411Z"/>
+<path d="M7340,411 L7560,404 L7780,402 L7960,411Z"/>
+</g>
+
+<!-- salt flat -->
+<rect x="0" y="410" width="8192" height="102" fill="#F1ECE1"/>
+<rect x="0" y="410" width="8192" height="9" fill="#E9DDC6"/>
+<rect x="0" y="410" width="8192" height="2" fill="#CFC6B4"/>
+<rect x="0" y="419" width="8192" height="93" fill="url(#pans)"/>
+<rect x="0" y="480" width="8192" height="16" fill="url(#dSaltS)"/>
+<rect x="0" y="496" width="8192" height="16" fill="url(#dSaltM)"/>
+
+<!-- brine slivers -->
+<g fill="#D98A94">
+<path d="M2400,435 L2510,432.4 L2640,433.4 L2730,435.4 L2610,438.4 L2480,438Z"/>
+<path d="M4940,448 L5050,444.6 L5200,445.8 L5330,448.6 L5170,452 L5020,451.4Z"/>
+<path d="M7190,433 L7280,430.6 L7400,431.4 L7480,433.2 L7370,435.8 L7260,435.4Z"/>
+</g>
+
+<!-- distant idle cranes, taupe -->
+<g fill="#8C8474" stroke="#8C8474">
+<use href="#craneUp" transform="translate(3530 409) scale(0.86)"/>
+<use href="#craneUp" transform="translate(3626 409) scale(0.86)"/>
+<use href="#craneOut" transform="translate(3850 409) scale(0.86)"/>
+<use href="#craneUp" transform="translate(7742 409) scale(0.86)"/>
+<use href="#craneUp" transform="translate(7846 409) scale(0.86)"/>
+</g>
+
+<!-- nearer idle cranes, shadowTeal, on piers that end in salt -->
+<use href="#pier" transform="translate(1020 416)"/>
+<use href="#pier" transform="translate(5560 416)"/>
+<use href="#pier" transform="translate(5980 416)"/>
+<g fill="#2F4A52" stroke="#2F4A52">
+<use href="#craneUp" transform="translate(1066 406)"/>
+<use href="#craneUp" transform="translate(1174 406)"/>
+<use href="#craneOut" transform="translate(1360 406)"/>
+<use href="#craneUp" transform="translate(5616 406)"/>
+<use href="#craneOut" transform="translate(5806 406)"/>
+<use href="#craneUp" transform="translate(5930 406)"/>
+<use href="#craneUp" transform="translate(6038 406)"/>
+<use href="#craneUp" transform="translate(6310 406)"/>
+</g>
+<g fill="#A6452A">
+<use href="#cab" transform="translate(1066 406)"/>
+<use href="#cab" transform="translate(1174 406)"/>
+<use href="#cab" transform="translate(5616 406)"/>
+<use href="#cab" transform="translate(5930 406)"/>
+<use href="#cab" transform="translate(6038 406)"/>
+</g>
+<g fill="#E6B81C">
+<use href="#cab" transform="translate(1360 406)"/>
+<use href="#cab" transform="translate(5806 406)"/>
+<use href="#cab" transform="translate(6310 406)"/>
+</g>
+
+<!-- stranded ships -->
+<use href="#ship" transform="translate(1960 420)"/>
+<use href="#bulker" transform="translate(4680 417) scale(-0.8 0.8)"/>
+<use href="#bulker" transform="translate(6800 421)"/>
+</svg>

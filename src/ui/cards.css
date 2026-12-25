@@ -1,0 +1,22 @@
+/* Port documents. White bond forms docked top left, under the telegram tape; onion-skin subtitles; enamel plates.
+   Flat ink: no shadows, no tilt. Cobalt only where a stamp has landed. */
+#ui { position: fixed; inset: 0; pointer-events: none; color: var(--ink); z-index: 5; }
+
+.lifted { animation: lift-out 120ms var(--step) both !important; }
+
+/* ---------- the form grid: every document docks here, inside the 40px margin ---------- */
+.doc { left: var(--inset); top: 150px; padding: 30px 30px 22px; --fx: -60px; --fy: 0px;
+  box-shadow: inset 0 0 0 1px var(--ink);
+  /* torn from a pad: a perforated top edge */
+  -webkit-mask: radial-gradient(circle at 50% 0, #0000 2.6px, #000 3.1px) 0 0 / 11px 100% repeat-x; mask: radial-gradient(circle at 50% 0, #0000 2.6px, #000 3.1px) 0 0 / 11px 100% repeat-x; }
+/* print: a second ink a hair off register, and a little ink gain, on display type */
+.doc-title { text-shadow: 1.5px 1px 0 rgba(166, 69, 42, .3); -webkit-text-stroke: .35px currentColor; }
+
+.doc-title { margin: 0 0 14px; font: 900 48px/.88 var(--sign); letter-spacing: .005em; text-transform: uppercase; }
+
+@keyframes slam { 0% { scale: 1.7; } 100% { scale: 1; } }
+
+@keyframes slam-big { 0% { scale: 2.4; } 100% { scale: 1; } }
+
+@keyframes slammed { 0% { translate: 3px 4px; } }
+

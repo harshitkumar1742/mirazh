@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 1024" width="2048" height="1024">
+<defs>
+<pattern id="dZen" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="7" cy="7" r="3.6" fill="#6FA3C7"/></pattern>
+<pattern id="dZenS" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="7" cy="7" r="2" fill="#6FA3C7"/></pattern>
+<pattern id="dTaupe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="6" cy="6" r="3.3" fill="#8C8474"/></pattern>
+<pattern id="dBone" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="6" cy="6" r="3.8" fill="#CFC6B4"/></pattern>
+<pattern id="dTeal" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="6" cy="6" r="3.7" fill="#2F4A52"/></pattern>
+<pattern id="dOx" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="5.5" cy="5.5" r="3.2" fill="#A6452A"/></pattern>
+<pattern id="wA" width="160" height="60" patternUnits="userSpaceOnUse" y="888"><path d="M0 34Q80 -6 160 34Q80 12 0 34Z" fill="#6FA3C7"/></pattern>
+<pattern id="wB" width="224" height="80" patternUnits="userSpaceOnUse" x="70" y="944"><path d="M0 46Q112 -10 224 46Q112 16 0 46Z" fill="#A9C4D4"/></pattern>
+<clipPath id="cDisc"><circle cx="1640" cy="500" r="590"/></clipPath>
+<clipPath id="cHull"><path d="M1100 404C1220 436 1370 450 1520 454L1536 474L2048 474L2048 900L1268 900C1230 740 1176 560 1100 404Z"/></clipPath>
+<clipPath id="cFun"><path d="M1806 72L1968 72L2000 250L1826 250Z"/></clipPath>
+<g id="port"><circle r="15" fill="#CFC6B4"/><circle r="10.5" fill="#2F4A52"/></g>
+<g id="gull">
+<path d="M-28 4C-48 -34 -88 -60 -142 -58C-108 -40 -80 -14 -54 12Z" fill="#CFC6B4"/>
+<path d="M-142 -58C-124 -59 -108 -56 -94 -51L-103 -34C-114 -43 -127 -51 -142 -58Z" fill="#2F4A52"/>
+<path d="M-74 8C-54 -9 -20 -9 12 0L66 12L58 24L18 19C-16 28 -54 24 -74 8Z" fill="#F1ECE1"/>
+<path d="M-54 18C-22 27 0 23 18 19L58 24L62 18L16 11C-10 17 -32 20 -54 18Z" fill="#8C8474"/>
+<path d="M-30 6C-24 -46 18 -86 96 -98C64 -66 44 -30 24 8Z" fill="#F1ECE1"/>
+<path d="M96 -98C74 -95 55 -89 39 -81L60 -52C70 -69 82 -84 96 -98Z" fill="#2F4A52"/>
+<path d="M-72 4L-94 14L-68 13Z" fill="#E6B81C"/>
+</g>
+<g id="boat">
+<path d="M4 -26V-4M116 -26V-4" stroke="#4A4640" stroke-width="6" fill="none"/>
+<path d="M-6 -4H126C122 20 108 30 92 30H28C12 30 -2 20 -6 -4Z" fill="#E8A77C"/>
+<path d="M2 14H118C112 26 104 30 92 30H28C16 30 8 26 2 14Z" fill="#A6452A"/>
+<path d="M-6 -4Q60 -24 126 -4Z" fill="#CFC6B4"/>
+</g>
+</defs>
+
+<!-- paper sky -->
+<rect width="2048" height="1024" fill="#E9DDC6"/>
+
+<!-- pale enamel disc behind ship -->
+<circle cx="1640" cy="500" r="590" fill="#A9C4D4"/>
+<g clip-path="url(#cDisc)">
+<path d="M1040 -100H2240V130L1040 -20Z" fill="url(#dZen)"/>
+<path d="M1040 -20L2240 130V290L1040 140Z" fill="url(#dZenS)"/>
+</g>
+
+<!-- far sea -->
+<rect y="806" width="2048" height="218" fill="#1F4FA3"/>
+<rect y="806" width="2048" height="9" fill="#2F4A52"/>
+<path d="M0 846H300L340 851L300 856H0ZM470 838H760L800 842.500L760 847H470L430 842.500ZM850 860H1090V869H850L812 864.500Z" fill="#6FA3C7"/>
+
+<!-- smoke -->
+<path d="M1830 60C1850 22 1896 30 1920 14C1960 -14 2000 6 2048 -20V48C2010 44 1990 66 1950 60Z" fill="#CFC6B4"/>
+<path d="M1880 60C1910 40 1950 46 1980 28C2004 16 2024 22 2048 12V48C2010 44 1990 66 1950 60Z" fill="#8C8474"/>
+
+<!-- funnel -->
+<path d="M1806 72L1968 72L2000 250L1826 250Z" fill="#E6B81C"/>
+<g clip-path="url(#cFun)">
+<path d="M1915 60H2010V260H1945Z" fill="url(#dOx)"/>
+<path d="M1790 132H2010V176H1790Z" fill="#F1ECE1"/>
+<path d="M1790 142H2010V166H1790Z" fill="#1F4FA3"/>
+<rect x="1790" y="60" width="220" height="36" fill="#2F4A52"/>
+</g>
+<path d="M1796 62H1974L1978 76H1798Z" fill="#1B1D1F"/>
+
+<!-- bridge mast -->
+<path d="M1716 250L1724 70H1734L1744 250Z" fill="#4A4640"/>
+<path d="M1684 122H1774V131H1684ZM1700 164H1760V172H1700Z" fill="#4A4640"/>
+<path d="M1729 74L1440 452M1729 74L1812 100" stroke="#4A4640" stroke-width="3" fill="none"/>
+
+<!-- bridge deck -->
+<path d="M1664 246H2048V350H1640Z" fill="#F1ECE1"/>
+<path d="M1664 246H1706L1690 350H1640Z" fill="#CFC6B4"/>
+<path d="M1656 268H2048V306H1648Z" fill="#2F4A52"/>
+<path d="M1696 266H1704V308H1694ZM1748 266H1756V308H1748ZM1802 266H1810V308H1802ZM1856 266H1864V308H1856ZM1910 266H1918V308H1910ZM1964 266H1972V308H1964ZM2018 266H2026V308H2018Z" fill="#F1ECE1"/>
+<path d="M1712 272H1740L1722 302H1712ZM1874 272H1902L1884 302H1874Z" fill="#A9C4D4"/>
+<path d="M1636 236H2048V252H1632Z" fill="#F1ECE1"/>
+<path d="M1632 252H2048V260H1654Z" fill="#8C8474"/>
+
+<!-- promenade deck -->
+<path d="M1590 350H2048V480H1560Z" fill="#F1ECE1"/>
+<path d="M1590 350H1648L1628 480H1560Z" fill="#CFC6B4"/>
+<path d="M1590 350H1648L1628 480H1560Z" fill="url(#dTaupe)"/>
+<path d="M1572 338H2048V354H1566Z" fill="#F1ECE1"/>
+<path d="M1566 354H2048V368H1586Z" fill="#2F4A52"/>
+<path d="M1660 420H2048V452H1656Z" fill="#2F4A52"/>
+<path d="M1710 418H1720V454H1710ZM1772 418H1782V454H1772ZM1834 418H1844V454H1834ZM1896 418H1906V454H1896ZM1958 418H1968V454H1958ZM2020 418H2030V454H2020Z" fill="#F1ECE1"/>
+<use href="#boat" x="1712" y="382"/>
+<use href="#boat" x="1886" y="382"/>
+
+<!-- foredeck gear -->
+<path d="M1426 456L1434 300H1446L1454 456Z" fill="#4A4640"/>
+<path d="M1406 330H1474V339H1406Z" fill="#4A4640"/>
+<path d="M1440 306L1124 404" stroke="#4A4640" stroke-width="3" fill="none"/>
+<path d="M1474 460V424H1532V460ZM1340 446V420H1386V450Z" fill="#8C8474"/>
+<path d="M1466 414H1540V426H1466ZM1332 412H1394V422H1332Z" fill="#F1ECE1"/>
+
+<!-- hull -->
+<path d="M1100 404C1220 436 1370 450 1520 454L1536 474L2048 474L2048 900L1268 900C1230 740 1176 560 1100 404Z" fill="#F1ECE1"/>
+<g clip-path="url(#cHull)">
+<path d="M1500 900C1620 760 1800 690 2048 664V900Z" fill="url(#dBone)"/>
+<path d="M1100 404C1240 520 1350 690 1424 900H1268C1230 740 1176 560 1100 404Z" fill="#CFC6B4"/>
+<path d="M1100 404C1196 520 1290 700 1340 900H1268C1230 740 1176 560 1100 404Z" fill="url(#dTeal)"/>
+<path d="M1100 442C1230 478 1370 494 1520 498H2048V524H1510C1360 520 1230 504 1100 470Z" fill="#1F4FA3"/>
+<path d="M1520 454L1536 474H2048V482H1530L1514 462C1370 458 1220 444 1100 412V404C1220 436 1370 450 1520 454Z" fill="#8C8474"/>
+<!-- rust waterline -->
+<path d="M1200 786H1352L1358 764L1364 786H1470L1475 742L1482 786H1604L1610 770L1616 786H1722L1728 734L1737 786H1850L1856 760L1862 786H1964L1970 748L1978 786H2048V910H1200Z" fill="#A6452A"/>
+<path d="M1200 786H1384L1420 910H1200Z" fill="url(#dTeal)"/>
+<path d="M1400 804H1640V811H1400ZM1700 804H2048V811H1700Z" fill="#E8A77C"/>
+<!-- plate seams -->
+<path d="M1330 610H2048M1376 700H2048" stroke="#CFC6B4" stroke-width="4" fill="none"/>
+</g>
+<!-- anchor -->
+<path d="M1322 622L1330 730L1338 622ZM1346 622L1351 690L1357 622Z" fill="#A6452A"/>
+<circle cx="1338" cy="562" r="23" fill="#8C8474"/>
+<circle cx="1338" cy="562" r="14" fill="#1B1D1F"/>
+<path d="M1332 562H1344V612C1356 610 1364 602 1368 590L1378 606C1370 624 1354 632 1338 634C1322 632 1306 624 1298 606L1308 590C1312 602 1320 610 1332 612Z" fill="#2F4A52"/>
+<!-- portholes -->
+<use href="#port" x="1480" y="566"/><use href="#port" x="1552" y="566"/><use href="#port" x="1624" y="566"/><use href="#port" x="1696" y="566"/><use href="#port" x="1768" y="566"/><use href="#port" x="1840" y="566"/><use href="#port" x="1912" y="566"/><use href="#port" x="1984" y="566"/>
+<use href="#port" x="1588" y="654"/><use href="#port" x="1660" y="654"/><use href="#port" x="1732" y="654"/><use href="#port" x="1804" y="654"/><use href="#port" x="1876" y="654"/><use href="#port" x="1948" y="654"/><use href="#port" x="2020" y="654"/>
+
+<!-- near sea -->
+<path d="M0 884H1180L2048 868V1024H0Z" fill="#1F4FA3"/>
+<rect y="888" width="2048" height="60" fill="url(#wA)"/>
+<path d="M1240 900H2048V1024H1400Z" fill="#2F4A52"/>
+<path d="M1420 938H1700L1740 945L1700 952H1420L1390 945ZM1800 930H2048V942H1800L1766 936ZM1560 976H1900L1944 984L1900 992H1560L1520 984Z" fill="#A6452A"/>
+<path d="M1760 962H2048V970H1760L1730 966ZM1450 1000H1720L1750 1005L1720 1010H1450L1424 1005Z" fill="#CFC6B4"/>
+<path d="M0 944H1296L1400 1024H0Z" fill="url(#wB)"/>
+<path d="M0 1000H1369L1400 1024H0Z" fill="url(#dTeal)"/>
+
+<!-- bow wave -->
+<path d="M1030 914C1110 900 1172 856 1196 772C1206 744 1236 738 1252 762C1290 826 1350 846 1420 838C1450 818 1494 822 1514 846C1550 826 1596 830 1616 854C1656 836 1700 840 1720 862C1764 846 1806 850 1826 868C1880 854 1980 862 2048 858V904C1900 912 1780 902 1690 924C1580 906 1500 930 1420 950C1330 936 1260 970 1180 944C1130 954 1080 930 1030 914Z" fill="#9CC5B3"/>
+<path d="M1072 912C1150 898 1196 856 1212 790C1218 768 1238 768 1246 788C1276 852 1344 872 1424 858C1452 840 1488 844 1506 866C1544 848 1588 850 1608 872C1650 856 1694 860 1714 878C1760 864 1800 868 1822 882C1890 872 1980 876 2048 872V888C1900 894 1780 888 1686 906C1580 890 1500 910 1416 930C1330 916 1262 946 1186 926C1140 934 1104 922 1072 912Z" fill="#F1ECE1"/>
+<path d="M1150 912C1200 892 1224 856 1230 816C1244 872 1300 896 1380 892C1310 902 1264 922 1206 912C1186 918 1168 916 1150 912Z" fill="#A9C4D4"/>
+<path d="M1430 896C1500 878 1570 878 1640 886C1570 890 1500 900 1430 910Z" fill="url(#dZen)"/>
+<g fill="#F1ECE1"><circle cx="1172" cy="776" r="9"/><circle cx="1148" cy="812" r="6"/><circle cx="1186" cy="738" r="6"/><circle cx="1118" cy="846" r="8"/><circle cx="1090" cy="872" r="5"/></g>
+
+<!-- three gulls -->
+<use href="#gull" transform="translate(1452 176) scale(1.1)"/>
+<use href="#gull" transform="translate(1248 282) rotate(-6) scale(.8)"/>
+<use href="#gull" transform="translate(1594 214) rotate(5) scale(.5)"/>
+</svg>

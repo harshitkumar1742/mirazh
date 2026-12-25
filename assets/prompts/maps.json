@@ -1,0 +1,42 @@
+{
+  "category": "maps",
+  "$comment": "Nautical chart base for the map screen. The procedural version is drawn in world coordinates (meta.worldBounds) with depth contours from the game's own seabed function, so it lines up with the world.",
+  "defaults": {
+    "format": "jpg",
+    "suffix": "flat",
+    "refs": [
+      "palette-card"
+    ],
+    "claude": {
+      "skip": "Kept procedural on purpose: the chart is drawn in world coordinates from a port of the game's own seabed function (src/world/terrain.ts), so its contours, brine pools and wreck symbols line up with the world and the map markers. A model-drawn chart cannot know the world bounds."
+    }
+  },
+  "assets": [
+    {
+      "name": "nautical-chart",
+      "aspect": "1:1",
+      "size": [
+        2048,
+        2048
+      ],
+      "procedural": {
+        "kind": "chart"
+      },
+      "meta": {
+        "worldBounds": {
+          "minX": -1800,
+          "maxX": 1800,
+          "minZ": -1000,
+          "maxZ": 2600
+        },
+        "axes": "u = x (east right), v = z (south down); coast/sea wall at z=0"
+      },
+      "finish": {
+        "palettePull": 0.04,
+        "grain": 0.015,
+        "pullShadowsToTeal": 0
+      },
+      "prompt": "An old printed nautical chart of a bay, seen flat from above: cream aged paper with a fold, land tinted pale buff with hachured hills and a hatched built-up area, a straight sea wall, depth contour lines in cobalt, shoals tinted with a blue halftone, wreck symbols, a large compass rose with rhumb lines, a graduated neat-line border. Absolutely no text, no numbers, no letters, no labels."
+    }
+  ]
+}

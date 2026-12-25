@@ -1,0 +1,70 @@
+{
+  "category": "billboards",
+  "$comment": "Billboard and poster images (2:1). Empty space is left for lettering that is typeset in code.",
+  "defaults": {
+    "aspect": "2:1",
+    "size": [
+      2048,
+      1024
+    ],
+    "format": "webp",
+    "suffix": "flat",
+    "refs": [
+      "palette-card"
+    ],
+    "finish": {
+      "palettePull": 0.06,
+      "grain": 0.02
+    },
+    "claude": {
+      "texture": "litho",
+      "brief": "Landscape 2:1 roadside billboard illustration. The half named in the brief must be EMPTY flat sky or paper in one or two palette colours (no objects there) because lettering is typeset over it in code. Big simple shapes readable from a moving car."
+    }
+  },
+  "assets": [
+    {
+      "name": "resort",
+      "title": "Resort advert",
+      "procedural": {
+        "kind": "billboard",
+        "params": {
+          "motif": "resort"
+        }
+      },
+      "prompt": "1970s lithographic resort advertisement illustration, limited colours, visible paper grain: a rust-and-white striped beach parasol, a mint deckchair and a beach ball on apricot sand in front of a cobalt sea, a sulfur sun. All objects on the left half; the right half is empty sky for lettering."
+    },
+    {
+      "name": "sardines",
+      "title": "Tinned fish advert",
+      "procedural": {
+        "kind": "billboard",
+        "params": {
+          "motif": "sardines"
+        }
+      },
+      "prompt": "1980s product photograph for a tinned fish advert: a single open oval tin of sardines with the lid curled back, on a mint-green checked tablecloth, a lemon wedge, hard flash, slightly faded. Everything on the left; generous empty space on the right side for lettering."
+    },
+    {
+      "name": "ferry-line",
+      "title": "Ferry line poster",
+      "procedural": {
+        "kind": "billboard",
+        "params": {
+          "motif": "ferry"
+        }
+      },
+      "prompt": "1970s lithographic poster illustration for a passenger ferry line: the white bow of a ferry with a rust waterline and a sulfur funnel cutting through a cobalt sea, three gulls. The ship fills the right side; the left side is empty pale sky for lettering."
+    },
+    {
+      "name": "sanatorium",
+      "title": "Sanatorium poster",
+      "procedural": {
+        "kind": "billboard",
+        "params": {
+          "motif": "sanatorium"
+        }
+      },
+      "prompt": "1970s lithographic health-resort poster illustration: a white stepped sanatorium with mint balconies on a green hill, cypress trees, a long staircase with a small figure in a white robe, a sulfur sun. Building on the right; the left half is empty sky for lettering."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600">
+<defs>
+<clipPath id="field"><rect x="50" y="50" width="800" height="1500"/></clipPath>
+<pattern id="check" width="100" height="100" patternUnits="userSpaceOnUse">
+<rect width="100" height="100" fill="#F1ECE1"/>
+<rect width="50" height="50" fill="#1F4FA3"/>
+<rect x="50" y="50" width="50" height="50" fill="#1F4FA3"/>
+</pattern>
+<polygon id="ray" points="0,0 -131.7,1000 131.7,1000"/>
+<path id="body" d="M0 285 L16 285 Q46 310 48 350 Q48 385 38 410 Q80 460 78 510 Q76 560 60 595 Q110 650 126 745 Q124 810 90 865 Q110 930 160 975 Q192 1010 186 1060 Q180 1130 146 1190 L64 1310 Q70 1350 14 1430 L-14 1430 Q-70 1350 -64 1310 L-146 1190 Q-180 1130 -186 1060 Q-192 1010 -160 975 Q-110 930 -90 865 Q-124 810 -126 745 Q-110 650 -60 595 Q-76 560 -78 510 Q-80 460 -38 410 Q-48 385 -48 350 Q-46 310 -16 285 Z"/>
+<clipPath id="bodyClip"><use href="#body"/></clipPath>
+<path id="head" d="M-26 1040 L26 1040 Q58 1066 60 1120 Q60 1180 26 1206 L-26 1206 Q-60 1180 -60 1120 Q-58 1066 -26 1040 Z"/>
+<clipPath id="headClip"><use href="#head"/></clipPath>
+<path id="fishBody" d="M-62 0 Q10 -92 104 0 Q10 92 -62 0 Z"/>
+<clipPath id="fishClip"><use href="#fishBody"/></clipPath>
+<polygon id="fishTail" points="-48,0 -108,-50 -90,0 -108,50"/>
+<g id="fishYellow">
+<use href="#fishTail" fill="#A6452A" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<use href="#fishBody" fill="#E6B81C"/>
+<g clip-path="url(#fishClip)">
+<rect x="-70" y="0" width="190" height="60" fill="#F1ECE1"/>
+<rect x="-26" y="-60" width="24" height="120" fill="#A6452A"/>
+<rect x="18" y="-60" width="16" height="120" fill="#2F4A52"/>
+</g>
+<use href="#fishBody" fill="none" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<circle cx="60" cy="-6" r="10" fill="#2F4A52"/>
+</g>
+<g id="fishRust">
+<use href="#fishTail" fill="#E6B81C" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<use href="#fishBody" fill="#A6452A"/>
+<g clip-path="url(#fishClip)">
+<rect x="-70" y="0" width="190" height="60" fill="#E6B81C"/>
+<polygon points="-34,-60 -6,-60 22,0 -6,60 -34,60 -6,0" fill="#F1ECE1"/>
+<rect x="32" y="-60" width="80" height="120" fill="#F1ECE1"/>
+<rect x="24" y="-60" width="16" height="120" fill="#2F4A52"/>
+</g>
+<use href="#fishBody" fill="none" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<circle cx="62" cy="-3" r="10" fill="#2F4A52"/>
+</g>
+<g id="fishMint">
+<use href="#fishTail" fill="#F1ECE1" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<use href="#fishBody" fill="#F1ECE1"/>
+<g clip-path="url(#fishClip)">
+<rect x="-70" y="-60" width="190" height="60" fill="#9CC5B3"/>
+<rect x="-24" y="-60" width="22" height="120" fill="#1F4FA3"/>
+<rect x="34" y="-60" width="80" height="120" fill="#E6B81C"/>
+<rect x="22" y="-60" width="16" height="120" fill="#2F4A52"/>
+</g>
+<use href="#fishBody" fill="none" stroke="#2F4A52" stroke-width="15" stroke-linejoin="round"/>
+<circle cx="62" cy="-3" r="10" fill="#2F4A52"/>
+</g>
+</defs>
+
+<rect width="900" height="1600" fill="#F1ECE1"/>
+
+<g clip-path="url(#field)">
+<g transform="translate(450 250)">
+<g fill="#E6B81C">
+<use href="#ray"/>
+<use href="#ray" transform="rotate(60)"/>
+<use href="#ray" transform="rotate(120)"/>
+<use href="#ray" transform="rotate(180)"/>
+<use href="#ray" transform="rotate(240)"/>
+<use href="#ray" transform="rotate(300)"/>
+</g>
+<g fill="#9CC5B3">
+<use href="#ray" transform="rotate(30)"/>
+<use href="#ray" transform="rotate(90)"/>
+<use href="#ray" transform="rotate(150)"/>
+<use href="#ray" transform="rotate(210)"/>
+<use href="#ray" transform="rotate(270)"/>
+<use href="#ray" transform="rotate(330)"/>
+</g>
+<circle r="185" fill="#2F4A52"/>
+<circle r="169" fill="#A6452A"/>
+<circle r="140" fill="#F1ECE1"/>
+<circle r="119" fill="#2F4A52"/>
+<circle r="103" fill="#E6B81C"/>
+</g>
+
+<g transform="translate(450 1400)">
+<circle r="660" fill="#2F4A52"/>
+<circle r="643" fill="#F1ECE1"/>
+<circle r="604" fill="#9CC5B3"/>
+<circle r="562" fill="#2F4A52"/>
+<circle r="546" fill="#1F4FA3"/>
+<circle r="455" fill="none" stroke="#9CC5B3" stroke-width="18"/>
+<circle r="368" fill="#F1ECE1"/>
+<circle r="332" fill="#9CC5B3"/>
+<circle r="296" fill="#2F4A52"/>
+<circle r="280" fill="#1F4FA3"/>
+<circle r="192" fill="#F1ECE1"/>
+<circle r="157" fill="#E6B81C"/>
+<circle r="122" fill="#2F4A52"/>
+<circle r="106" fill="#A6452A"/>
+<circle r="62" fill="#F1ECE1"/>
+</g>
+
+<use href="#fishRust" transform="translate(172 684) rotate(130) scale(1 -1)"/>
+<use href="#fishMint" transform="translate(726 640) rotate(-130) scale(1 -1)"/>
+<use href="#fishYellow" transform="translate(168 1060) rotate(140.3) scale(1.05 -1.05)"/>
+<use href="#fishRust" transform="translate(734 1052) rotate(-140.3) scale(1.05 -1.05)"/>
+<use href="#fishMint" transform="translate(152 1340) rotate(101) scale(1.05 -1.05)"/>
+<use href="#fishYellow" transform="translate(748 1340) rotate(-101) scale(1.05 -1.05)"/>
+
+<g transform="translate(450 0)">
+<use href="#body" fill="#A6452A" stroke="#2F4A52" stroke-width="34" stroke-linejoin="round"/>
+<g clip-path="url(#bodyClip)">
+<rect x="-200" y="280" width="200" height="1160" fill="#F1ECE1"/>
+<g fill="#9CC5B3">
+<polygon points="0,410 -30,500 -24,560 0,600"/>
+<polygon points="0,610 -46,680 -50,730 0,760"/>
+<polygon points="0,865 -40,865 -50,935 0,950"/>
+<polygon points="-84,1035 -128,1060 -122,1180 -30,1310 0,1310 0,1280"/>
+</g>
+<g fill="#E6B81C">
+<polygon points="84,440 54,480 50,540 66,590 90,560"/>
+<polygon points="60,595 74,660 90,710 140,740 120,640"/>
+<polygon points="200,1000 160,1010 156,1090 124,1180 70,1270 64,1310 160,1200 200,1100"/>
+</g>
+<polygon points="-140,672 0,742 140,672 140,850 -140,850" fill="#1F4FA3"/>
+<polyline points="-140,672 0,742 140,672" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<polygon points="70,716 100,700 100,840 70,840" fill="#F1ECE1"/>
+<rect x="-140" y="826" width="280" height="34" fill="#E6B81C"/>
+<rect x="-140" y="858" width="280" height="16" fill="#2F4A52"/>
+<path d="M-128 962 Q-66 912 0 956 Q66 912 128 962" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<path d="M0 866 L0 1020" fill="none" stroke="#2F4A52" stroke-width="15"/>
+<path d="M0 280 L0 736" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<path d="M-70 590 L-28 604 M70 590 L28 604" fill="none" stroke="#2F4A52" stroke-width="15"/>
+</g>
+<path d="M-84 1024 L84 1024 Q102 1110 86 1175 L0 1292 L-86 1175 Q-102 1110 -84 1024 Z" fill="#2F4A52"/>
+<path d="M0 1280 L0 1432" fill="none" stroke="#2F4A52" stroke-width="15"/>
+<rect x="-32" y="1010" width="32" height="44" fill="#9CC5B3"/>
+<rect x="0" y="1010" width="32" height="44" fill="#A6452A"/>
+<use href="#head" fill="#F1ECE1"/>
+<g clip-path="url(#headClip)">
+<rect x="0" y="1030" width="70" height="180" fill="#A6452A"/>
+<rect x="-70" y="1134" width="140" height="80" fill="#E6B81C"/>
+<rect x="-12" y="1134" width="24" height="80" fill="#1F4FA3"/>
+<rect x="-70" y="1122" width="140" height="16" fill="#2F4A52"/>
+<polygon points="-8,1124 8,1124 20,1080 -8,1080" fill="#2F4A52"/>
+<polygon points="-52,1106 -36,1096 -18,1106 -36,1113" fill="#2F4A52"/>
+<polygon points="52,1106 36,1096 20,1106 36,1113" fill="#2F4A52"/>
+<rect x="-20" y="1056" width="40" height="13" fill="#2F4A52"/>
+</g>
+</g>
+</g>
+
+<path d="M0 0 H900 V1600 H0 Z M50 50 V1550 H850 V50 Z" fill="url(#check)" fill-rule="evenodd"/>
+<g fill="#A6452A">
+<rect x="0" y="0" width="50" height="50"/>
+<rect x="850" y="0" width="50" height="50"/>
+<rect x="0" y="1550" width="50" height="50"/>
+<rect x="850" y="1550" width="50" height="50"/>
+</g>
+<rect x="58" y="58" width="784" height="1484" fill="none" stroke="#2F4A52" stroke-width="16"/>
+</svg>

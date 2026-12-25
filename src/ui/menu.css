@@ -1,0 +1,78 @@
+/* Main menu: a travel poster with a ferry timetable printed in its lettering band.
+   The poster canvas runs at full window resolution; the type layers are laid out on the
+   1600×900 sheet and zoomed with --k (prefs.ts), so they hold their size on any display. */
+.menu { position: fixed; inset: 0; z-index: 20; pointer-events: auto; color: var(--ink); overflow: hidden; background: var(--bond) var(--paper) 0 0 / 384px 384px; }
+.menu-poster { position: absolute; inset: 0; width: 100%; height: 100%; display: block; image-rendering: pixelated; }
+.menu.departing .menu-poster { animation: poster-sep 1400ms steps(4, jump-end) both; }
+@keyframes poster-sep { 0% { transform: none; } 100% { transform: scale(1.025); } }
+
+/* wordmark printed straight onto the poster sky, no box */
+.mn-word { position: absolute; left: 80px; top: 46px; zoom: var(--k, 1); }
+.mn-mark { margin: 0 0 0 -4px; font: 900 182px/.8 var(--sign); letter-spacing: .015em; color: var(--ink); display: flex; }
+/* second ink a hair off register, slight ink gain */
+.mn-mark span { display: block; text-shadow: 2.5px 1.5px 0 rgba(166, 69, 42, .28); -webkit-text-stroke: .5px currentColor; }
+.mn-tag { margin-top: 18px; font: italic 400 26px/1 var(--text); display: flex; gap: 18px; align-items: baseline; }
+.mn-tag .then { position: relative; }
+.mn-tag .then::after { content: ''; position: absolute; left: -4px; right: -4px; top: 55%; height: 3px; background: var(--cobalt); transform: scaleX(0); transform-origin: left; }
+.mn-tag .now { visibility: hidden; font: 900 22px/1 var(--sign); letter-spacing: .14em; text-transform: uppercase; }
+.menu.dry .mn-tag .then::after { animation: strike 140ms steps(3, jump-end) both; }
+.menu.dry .mn-tag .now { visibility: visible; animation: place-in 120ms var(--step) 160ms both; --fx: -14px; --fy: 0px; }
+@keyframes strike { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+
+/* ---------- the first five seconds ---------- */
+/* sorts go into the forme one at a time: a blind impression first, then the inked pull */
+.menu.intro .mn-mark span { color: rgba(27, 29, 31, .09); text-shadow: none; -webkit-text-stroke: 0; }
+.menu.intro .mn-mark span.ink { color: var(--ink); text-shadow: 2.5px 1.5px 0 rgba(166, 69, 42, .28); -webkit-text-stroke: .5px currentColor; animation: press 120ms steps(2, jump-end) both; }
+@keyframes press { 0% { scale: 1.07; translate: 0 -5px; } 100% { scale: 1; translate: 0 0; } }
+.menu.intro:not(.tag) .mn-tag { visibility: hidden; }
+.menu.intro.tag .mn-tag { animation: place-in 110ms var(--step) both; --fx: -14px; --fy: 0px; }
+/* the poster is pulled in three passes: key plate, second colour, full run */
+.menu.intro:not(.p1) .menu-poster { visibility: hidden; }
+.menu.intro.p1:not(.p2) .menu-poster { filter: grayscale(1) brightness(1.5) contrast(.42); }
+.menu.intro.p2:not(.p3) .menu-poster { filter: saturate(.4) brightness(1.16) contrast(.8); }
+
+/* ---------- the timetable, printed in the lettering band ---------- */
+.mn-table { position: absolute; left: 0; right: 0; bottom: 0; height: 168px; padding: 0 80px; display: flex; align-items: center; gap: 48px; zoom: var(--k, 1);
+  border-top: 3px solid var(--ink); background: var(--bond) var(--paper) 0 0 / 384px 384px; box-shadow: inset 0 5px 0 var(--bond), inset 0 6.5px 0 var(--cobalt); }
+.mt-rows { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: center; flex: none; width: 560px; align-self: stretch; }
+.mt-rows li { position: relative; flex: none; display: grid; grid-template-columns: 70px auto 1fr; align-items: baseline; gap: 18px; padding: 5px 12px 3px; }
+.mt-rows li.live { cursor: pointer; }
+.mt-rows li .t { font-size: 14px; }
+.mt-rows li .l { font: 900 36px/1 var(--sign); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+.mt-rows li .dots { position: relative; border-bottom: 2px dotted var(--taupe); height: 1px; align-self: center; }
+/* the summer sailings are thinner print, and are ruled through in the clerk's blue pencil */
+.mt-rows li:not(.live):not(.mt-hd) { color: var(--asphalt); }
+.mt-rows li .rule { position: absolute; left: 4px; right: 4px; top: 52%; height: 2px; background: var(--cobalt); transform: scaleX(0); transform-origin: left; rotate: -.25deg; }
+.mt-rows li:nth-child(odd) .rule { rotate: .3deg; top: 48%; }
+.mt-rows li.struck .rule { animation: strike 170ms steps(4, jump-end) both; }
+.mt-rows li.struck { color: var(--taupe); }
+/* the selected sailing is ringed in soft pencil */
+.mt-rows li .ring { position: absolute; left: -10px; top: -5px; width: calc(100% + 22px); height: calc(100% + 11px); fill: none; stroke: #3d3a35; stroke-width: 1.6; stroke-linecap: round; visibility: hidden; }
+.mt-rows li.sel .ring { visibility: visible; }
+.mt-rows li.sel .l { text-shadow: 1.5px 1px 0 rgba(166, 69, 42, .32); }
+.mt-wd { position: absolute; left: 360px; top: 50%; translate: -50% -50%; rotate: -5deg; padding: 9px 22px 6px; border: 4px solid var(--cobalt); color: var(--cobalt); text-align: center;
+  mix-blend-mode: multiply; visibility: hidden; -webkit-mask: var(--stamp) 40px 70px / 240px; mask: var(--stamp) 40px 70px / 240px; }
+.mt-wd span { display: block; font: 900 62px/.9 var(--sign); letter-spacing: .1em; }
+.menu.wd:not(.winter) .mt-wd { visibility: visible; animation: stamp-in 100ms steps(2, jump-end) both; }
+.mt-foot { display: flex; align-items: center; white-space: nowrap; margin-left: auto; }
+.menu:not(.set) .mt-foot { visibility: hidden; }
+
+/* departure: the type plates come off in hard steps before the screen clears */
+.menu.leaving .mn-word { animation: lift-out 140ms var(--step) both; --fx: 0px; --fy: -60px; }
+.menu.leaving .mn-table { animation: lift-out 140ms var(--step) both; --fx: 0px; --fy: 80px; }
+.menu.leaving .mn-tag .now { visibility: hidden; }
+.menu.leaving { pointer-events: none; }
+
+/* --- dark key (user, 22 Dec): salt-white wordmark over the dark poster; menu rows light on a teal-black band --- */
+.mn-mark, .menu.intro .mn-mark span.ink { color: #efe8da; }
+.mn-mark span, .menu.intro .mn-mark span.ink { text-shadow: 3px 3px 0 rgba(90, 30, 27, .85), 0 0 28px rgba(0, 0, 0, .35); -webkit-text-stroke: 0; }
+.menu.intro .mn-mark span { color: rgba(239, 232, 218, .08); }
+.mn-tag { color: #efe8da; }
+.mn-table { background: #404f52; color: #efe8da; }
+.mt-rows li .t { color: #9aa7a6; }
+.mt-rows li .dots { border-bottom-color: #46575a; }
+.mt-rows li .ring { stroke: #efe8da; }
+.mt-rows li.sel .l { text-shadow: 2px 1.5px 0 rgba(166, 69, 42, .7); }
+.mt-foot kbd { color: #efe8da; border-color: #46575a; background: transparent; }
+.mn-mark { font-size: 182px; }
+.mn-mark .sp { width: .3em; }

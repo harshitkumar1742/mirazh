@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536">
+<defs>
+<clipPath id="pic"><rect x="20" y="20" width="984" height="1060"/></clipPath>
+<clipPath id="vc"><path d="M470 255L554 255L560 292C660 300 790 320 840 370C870 400 880 460 884 520L890 700L134 700L140 520C144 460 154 400 184 370C234 320 364 300 464 292Z"/><ellipse cx="512" cy="175" rx="88" ry="105"/></clipPath>
+<pattern id="hA" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="4.5" fill="#5A1E1B"/></pattern>
+<pattern id="hB" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3" fill="#5A1E1B"/></pattern>
+<pattern id="hC" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.6" fill="#5A1E1B"/></pattern>
+<pattern id="dotInk" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.6" fill="#1B1D1F"/></pattern>
+<pattern id="dustA" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="2.6" fill="#E8A77C"/></pattern>
+<pattern id="dustB" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.2" fill="#CFC6B4"/></pattern>
+<pattern id="saltD" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2.8" fill="#F1ECE1"/></pattern>
+<pattern id="bandD" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="3" fill="#5A1E1B"/></pattern>
+<pattern id="crk" width="80" height="70" patternUnits="userSpaceOnUse"><g fill="none" stroke="#1B1D1F" stroke-width="3" stroke-linejoin="round"><polyline points="5,10 18,22 14,34 26,46 22,62 30,70"/><polyline points="40,0 46,14 60,18 66,32"/><polyline points="46,14 38,30 50,44 70,50 78,64"/><polyline points="14,34 2,40"/></g></pattern>
+<polygon id="wT" points="0,0 1500,-130 1500,130"/>
+<polygon id="wN" points="0,0 1500,-45 1500,45"/>
+<g id="raysT"><use href="#wT"/><use href="#wT" transform="rotate(20)"/><use href="#wT" transform="rotate(40)"/><use href="#wT" transform="rotate(60)"/><use href="#wT" transform="rotate(80)"/><use href="#wT" transform="rotate(100)"/><use href="#wT" transform="rotate(120)"/><use href="#wT" transform="rotate(140)"/><use href="#wT" transform="rotate(160)"/><use href="#wT" transform="rotate(180)"/><use href="#wT" transform="rotate(200)"/><use href="#wT" transform="rotate(220)"/><use href="#wT" transform="rotate(240)"/><use href="#wT" transform="rotate(260)"/><use href="#wT" transform="rotate(280)"/><use href="#wT" transform="rotate(300)"/><use href="#wT" transform="rotate(320)"/><use href="#wT" transform="rotate(340)"/></g>
+<g id="raysN"><use href="#wN"/><use href="#wN" transform="rotate(20)"/><use href="#wN" transform="rotate(40)"/><use href="#wN" transform="rotate(60)"/><use href="#wN" transform="rotate(80)"/><use href="#wN" transform="rotate(100)"/><use href="#wN" transform="rotate(120)"/><use href="#wN" transform="rotate(140)"/><use href="#wN" transform="rotate(160)"/><use href="#wN" transform="rotate(180)"/><use href="#wN" transform="rotate(200)"/><use href="#wN" transform="rotate(220)"/><use href="#wN" transform="rotate(240)"/><use href="#wN" transform="rotate(260)"/><use href="#wN" transform="rotate(280)"/><use href="#wN" transform="rotate(300)"/><use href="#wN" transform="rotate(320)"/><use href="#wN" transform="rotate(340)"/></g>
+<g id="horse">
+<path d="M10 0L42 0L46 -38L58 -78L72 -118L64 -150L22 -176L-28 -214L-48 -248L-56 -280L-68 -300L-70 -318L-78 -304L-96 -296L-126 -272L-134 -258L-118 -250L-92 -244L-86 -226L-96 -206L-130 -212L-150 -192L-142 -166L-152 -158L-134 -150L-124 -176L-110 -186L-100 -178L-120 -160L-116 -140L-98 -144L-92 -166L-62 -160L-22 -132L8 -100L-4 -60L-18 -18L-24 0L-6 0L8 -50L20 -78L28 -40Z"/>
+<polygon points="-56,-282 -16,-300 -32,-286 14,-288 -26,-270 8,-262 -36,-256 -4,-244 -44,-246"/>
+<path d="M66 -136C110 -150 140 -118 196 -132C162 -108 128 -104 182 -82C126 -84 96 -106 60 -112Z"/>
+</g>
+<g id="rider">
+<polygon points="-22,-200 12,-196 2,-236 -20,-282 -48,-286 -52,-270 -36,-240"/>
+<circle cx="-38" cy="-302" r="15"/>
+<ellipse cx="-38" cy="-314" rx="26" ry="6" transform="rotate(-15 -38 -314)"/>
+<rect x="-50" y="-334" width="24" height="20" rx="4" transform="rotate(-15 -38 -324)"/>
+<polygon points="-20,-202 6,-198 -16,-158 -34,-136 -46,-144 -30,-166"/>
+</g>
+<path id="scarf" d="M-38 -292C-10 -300 20 -290 60 -305C45 -290 70 -280 95 -285C60 -265 20 -282 -35 -280Z"/>
+<g id="dc"><circle cx="0" cy="0" r="60"/><circle cx="55" cy="-20" r="50"/><circle cx="-60" cy="-10" r="45"/><circle cx="100" cy="10" r="40"/><circle cx="-110" cy="15" r="35"/><circle cx="30" cy="25" r="55"/><circle cx="-30" cy="30" r="50"/><circle cx="-10" cy="-50" r="34"/></g>
+<path id="vu" d="M-30 0Q-15 -12 0 -2Q15 -12 30 0Q15 -6 0 4Q-15 -6 -30 0Z"/>
+<polygon id="em" points="0,-7 2.2,0 0,7 -2.2,0"/>
+<g id="fl"><path fill="#C8321E" d="M-18 0C-22 -30 -4 -40 -8 -78C10 -52 24 -38 18 0Z"/><path fill="#FFA24A" d="M-11 0C-14 -20 -2 -28 -4 -52C8 -34 15 -24 11 0Z"/><path fill="#E6B81C" d="M-5 0C-7 -10 0 -16 -1 -28C5 -18 8 -12 5 0Z"/></g>
+<g id="L">
+<polygon transform="rotate(-2 132 1310)" points="70,1202 194,1198 196,1246 114,1246 114,1288 196,1288 196,1420 68,1420 68,1374 150,1374 150,1332 68,1332"/>
+<polygon transform="rotate(1.5 280 1310)" points="216,1200 262,1202 262,1288 298,1288 298,1200 344,1198 344,1420 298,1420 298,1334 262,1334 262,1420 216,1422"/>
+<path transform="rotate(-1 428 1310)" fill-rule="evenodd" d="M372 1200L484 1198L492 1210V1412L482 1422H372L364 1410V1210ZM410 1246H446V1374H410Z"/>
+<polygon transform="rotate(2 576 1310)" points="512,1200 558,1198 558,1374 640,1372 640,1420 512,1420"/>
+<path transform="rotate(-1.5 724 1310)" fill-rule="evenodd" d="M660 1420V1230L690 1200H758L788 1230V1420H742V1340H706V1420ZM706 1246H742V1296H706Z"/>
+<polygon transform="rotate(1 872 1310)" points="808,1200 854,1200 854,1270 890,1270 890,1200 936,1198 936,1300 896,1320 896,1420 848,1422 848,1320 808,1300"/>
+</g>
+</defs>
+<rect x="0" y="0" width="1024" height="1536" fill="#CFC6B4"/>
+<g clip-path="url(#pic)">
+<rect x="20" y="20" width="984" height="1060" fill="#C8321E"/>
+<use href="#raysT" transform="translate(590,640)" fill="#FFA24A"/>
+<use href="#raysN" transform="translate(590,640)" fill="#E6B81C"/>
+<use href="#raysN" transform="translate(590,640) rotate(10)" fill="#A6452A"/>
+<rect x="20" y="20" width="984" height="160" fill="url(#hA)"/>
+<rect x="20" y="180" width="984" height="120" fill="url(#hB)"/>
+<rect x="20" y="300" width="984" height="120" fill="url(#hC)"/>
+<path fill="#5A1E1B" d="M470 255L554 255L560 292C660 300 790 320 840 370C870 400 880 460 884 520L890 700L134 700L140 520C144 460 154 400 184 370C234 320 364 300 464 292Z"/>
+<ellipse cx="512" cy="175" rx="88" ry="105" fill="#5A1E1B"/>
+<rect x="512" y="60" width="400" height="660" fill="url(#dotInk)" clip-path="url(#vc)"/>
+<path fill="#16272B" d="M424 160C420 90 470 66 512 66C560 66 604 92 600 160L590 140C560 120 470 120 434 140Z"/>
+<polygon fill="#16272B" points="210,400 250,366 800,476 776,520"/>
+<polygon fill="#16272B" points="814,400 774,366 224,476 248,520"/>
+<circle cx="790" cy="500" r="30" fill="#16272B"/>
+<circle cx="234" cy="500" r="30" fill="#16272B"/>
+<polyline fill="none" stroke="#16272B" stroke-width="10" points="476,294 512,380 548,294"/>
+<polygon fill="#C8321E" points="424,150 600,140 602,170 426,180"/>
+<polygon fill="#C8321E" points="596,142 690,112 752,126 706,146 770,172 694,170 600,170"/>
+<rect x="134" y="700" width="756" height="70" fill="url(#hA)"/>
+<rect x="134" y="770" width="756" height="60" fill="url(#hB)"/>
+<circle cx="590" cy="640" r="235" fill="#FFA24A"/>
+<circle cx="590" cy="640" r="210" fill="#E6B81C"/>
+<circle cx="590" cy="640" r="165" fill="url(#saltD)"/>
+<circle cx="590" cy="640" r="95" fill="#F1ECE1"/>
+<use href="#vu" transform="translate(110,560)" fill="#1B1D1F"/>
+<use href="#vu" transform="translate(905,280) scale(0.8)" fill="#1B1D1F"/>
+<use href="#vu" transform="translate(940,600) scale(1.3)" fill="#1B1D1F"/>
+<use href="#vu" transform="translate(240,250) scale(0.7)" fill="#1B1D1F"/>
+<use href="#vu" transform="translate(80,420) scale(0.9) rotate(-10)" fill="#1B1D1F"/>
+<use href="#vu" transform="translate(300,770) scale(0.6)" fill="#1B1D1F"/>
+<polygon fill="#16272B" points="20,940 420,940 420,1080 20,1080"/>
+<polygon fill="#A6452A" points="20,960 20,890 60,888 75,862 150,860 165,890 230,896 250,872 320,870 338,905 420,912 440,960"/>
+<polygon fill="#5A1E1B" points="20,962 106,960 124,1000 134,1080 20,1080"/>
+<polygon fill="#5A1E1B" points="262,964 360,966 400,980 420,1080 238,1080 248,1010"/>
+<rect x="132" y="964" width="7" height="116" fill="#1B1D1F"/>
+<rect x="196" y="964" width="7" height="116" fill="#1B1D1F"/>
+<polyline fill="none" stroke="#1B1D1F" stroke-width="2.5" points="90,964 110,990 130,964 150,990 170,964 190,990 210,964 230,990 250,964 270,990 290,964"/>
+<rect x="84" y="958" width="214" height="7" fill="#1B1D1F"/>
+<polygon fill="#1B1D1F" points="104,958 112,950 112,958"/>
+<rect x="112" y="944" width="30" height="14" fill="#1B1D1F"/>
+<rect x="138" y="936" width="14" height="22" fill="#1B1D1F"/>
+<rect x="116" y="934" width="6" height="10" fill="#1B1D1F"/>
+<rect x="156" y="942" width="30" height="16" fill="#1B1D1F"/>
+<rect x="190" y="942" width="30" height="16" fill="#1B1D1F"/>
+<rect x="224" y="942" width="30" height="16" fill="#1B1D1F"/>
+<g fill="#F1ECE1"><circle cx="120" cy="926" r="6"/><circle cx="132" cy="915" r="8"/><circle cx="150" cy="905" r="10"/><circle cx="173" cy="899" r="11"/><circle cx="198" cy="897" r="9"/><circle cx="218" cy="899" r="6"/></g>
+<polygon fill="#1B1D1F" points="240,1080 300,1040 330,1048 380,1010 420,1000 450,985 500,965 540,958 580,930 620,915 660,885 700,870 740,850 790,835 830,805 870,800 910,770 950,760 980,735 1004,722 1004,1080"/>
+<polyline fill="none" stroke="#A6452A" stroke-width="5" stroke-linejoin="round" points="240,1080 300,1040 330,1048 380,1010 420,1000 450,985 500,965 540,958 580,930 620,915 660,885 700,870 740,850 790,835 830,805 870,800 910,770 950,760 980,735 1004,722"/>
+<polygon fill="#5A1E1B" points="620,1080 640,1010 700,980 780,990 820,1040 830,1080"/>
+<polyline fill="none" stroke="#A6452A" stroke-width="6" points="642,1008 700,982 778,992"/>
+<polygon fill="#5A1E1B" points="850,1080 870,960 930,920 1004,930 1004,1080"/>
+<polyline fill="none" stroke="#A6452A" stroke-width="6" points="872,958 930,922 1004,932"/>
+<polygon fill="#16272B" points="20,1080 20,1010 70,990 150,1000 210,1050 230,1080"/>
+<polyline fill="none" stroke="#A6452A" stroke-width="5" points="22,1008 70,992 150,1002 208,1050"/>
+<use href="#dc" transform="translate(470,960)" fill="#9C7A2E"/>
+<use href="#dc" transform="translate(740,845) scale(1.1)" fill="#9C7A2E"/>
+<use href="#dc" transform="translate(330,1045) scale(0.8)" fill="#9C7A2E"/>
+<g transform="translate(735,850) scale(1.08)">
+<use href="#horse" fill="#1B1D1F"/>
+<use href="#scarf" fill="#C8321E" stroke="#1B1D1F" stroke-width="2"/>
+<use href="#rider" fill="#1B1D1F"/>
+<polygon fill="#1B1D1F" points="-30,-282 -16,-278 8,-360 -6,-366"/>
+<circle cx="2" cy="-370" r="9" fill="#1B1D1F"/>
+</g>
+<g transform="translate(470,972)">
+<use href="#horse" fill="#1B1D1F" stroke="#FFA24A" stroke-width="3" stroke-linejoin="round"/>
+<use href="#scarf" fill="#C8321E" stroke="#1B1D1F" stroke-width="2"/>
+<use href="#rider" fill="#1B1D1F" stroke="#FFA24A" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon fill="#1B1D1F" stroke="#FFA24A" stroke-width="2.5" points="-44,-278 -30,-270 -70,-238 -80,-246"/>
+</g>
+<use href="#dc" transform="translate(470,975) scale(1.05)" fill="url(#dustA)"/>
+<use href="#dc" transform="translate(745,860) scale(1.15)" fill="url(#dustA)"/>
+<use href="#dc" transform="translate(330,1050) scale(0.9)" fill="url(#dustA)"/>
+<use href="#dc" transform="translate(490,940) scale(0.8)" fill="url(#dustB)"/>
+<use href="#dc" transform="translate(760,830) scale(0.85)" fill="url(#dustB)"/>
+<use href="#em" transform="translate(300,600) rotate(30)" fill="#E6B81C"/>
+<use href="#em" transform="translate(340,720) rotate(-20) scale(1.3)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(262,830) rotate(45)" fill="#FFA24A"/>
+<use href="#em" transform="translate(420,540) rotate(15)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(862,560) rotate(-35) scale(1.4)" fill="#E6B81C"/>
+<use href="#em" transform="translate(925,690) rotate(20)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(820,760) rotate(60)" fill="#E6B81C"/>
+<use href="#em" transform="translate(960,880) rotate(-15) scale(1.2)" fill="#FFA24A"/>
+<use href="#em" transform="translate(385,885) rotate(35)" fill="#E6B81C"/>
+<use href="#em" transform="translate(560,880) rotate(-40)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(640,800) rotate(25) scale(1.2)" fill="#E6B81C"/>
+<use href="#em" transform="translate(600,1010) rotate(-25)" fill="#FFA24A"/>
+<use href="#em" transform="translate(690,960) rotate(50)" fill="#E6B81C"/>
+<use href="#em" transform="translate(560,1050) rotate(10) scale(1.3)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(900,1000) rotate(-30)" fill="#E6B81C"/>
+<use href="#em" transform="translate(150,640) rotate(-10)" fill="#E6B81C"/>
+<use href="#em" transform="translate(70,760) rotate(40) scale(1.2)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(960,460) rotate(-45)" fill="#E6B81C"/>
+<use href="#em" transform="translate(860,420) rotate(20)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(300,960) rotate(-30)" fill="#FFA24A"/>
+<use href="#em" transform="translate(420,1030) rotate(20) scale(1.3)" fill="#E6B81C"/>
+</g>
+<rect x="20" y="1092" width="984" height="424" fill="#1B1D1F"/>
+<rect x="20" y="1092" width="984" height="424" fill="url(#bandD)"/>
+<use href="#fl" transform="translate(88,1214) scale(1)"/>
+<use href="#fl" transform="translate(128,1212) scale(1.3)"/>
+<use href="#fl" transform="translate(172,1212) scale(-0.9,0.9)"/>
+<use href="#fl" transform="translate(239,1214) scale(1.2)"/>
+<use href="#fl" transform="translate(321,1212) scale(-1,1)"/>
+<use href="#fl" transform="translate(386,1214) scale(0.9)"/>
+<use href="#fl" transform="translate(428,1212) scale(-1.4,1.4)"/>
+<use href="#fl" transform="translate(470,1214) scale(1)"/>
+<use href="#fl" transform="translate(535,1212) scale(1.2)"/>
+<use href="#fl" transform="translate(604,1384) scale(-0.8,0.8)"/>
+<use href="#fl" transform="translate(700,1218) scale(0.9)"/>
+<use href="#fl" transform="translate(724,1210) scale(-1.3,1.3)"/>
+<use href="#fl" transform="translate(752,1214) scale(0.9)"/>
+<use href="#fl" transform="translate(831,1214) scale(1.1)"/>
+<use href="#fl" transform="translate(913,1212) scale(-1.2,1.2)"/>
+<use href="#L" transform="translate(28,30)" fill="#C8321E"/>
+<use href="#L" transform="translate(2,2)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(4,4)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(6,6)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(8,8)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(10,10)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(12,12)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(14,14)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(16,16)" fill="#5A1E1B"/>
+<use href="#L" transform="translate(18,18)" fill="#5A1E1B"/>
+<use href="#L" fill="#CFC6B4" stroke="#1B1D1F" stroke-width="4" stroke-linejoin="round"/>
+<use href="#L" fill="url(#crk)"/>
+<use href="#em" transform="translate(90,1160) rotate(20)" fill="#E6B81C"/>
+<use href="#em" transform="translate(200,1138) rotate(-30) scale(1.3)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(350,1128) rotate(15)" fill="#FFA24A"/>
+<use href="#em" transform="translate(482,1150) rotate(-20)" fill="#E6B81C"/>
+<use href="#em" transform="translate(620,1132) rotate(35) scale(1.2)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(764,1146) rotate(-15)" fill="#E6B81C"/>
+<use href="#em" transform="translate(900,1150) rotate(25) scale(1.3)" fill="#FFA24A"/>
+<use href="#em" transform="translate(970,1210) rotate(-35)" fill="#F1ECE1"/>
+<use href="#em" transform="translate(48,1300) rotate(10)" fill="#E6B81C"/>
+<use href="#em" transform="translate(984,1380) rotate(-20)" fill="#E6B81C"/>
+<use href="#em" transform="translate(150,1475) rotate(30) scale(1.2)" fill="#FFA24A"/>
+<use href="#em" transform="translate(560,1480) rotate(-25)" fill="#E6B81C"/>
+<use href="#em" transform="translate(850,1482) rotate(15)" fill="#F1ECE1"/>
+</svg>

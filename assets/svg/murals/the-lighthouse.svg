@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600">
+<defs>
+<pattern id="chk" width="100" height="100" patternUnits="userSpaceOnUse">
+<rect width="100" height="100" fill="#F1ECE1"/>
+<rect width="50" height="50" fill="#1F4FA3"/>
+<rect x="50" y="50" width="50" height="50" fill="#1F4FA3"/>
+</pattern>
+<clipPath id="inner"><rect x="58" y="58" width="784" height="1484"/></clipPath>
+<clipPath id="tower"><polygon points="370,600 530,600 592,1260 308,1260"/></clipPath>
+<clipPath id="shade"><polygon points="482,600 540,600 602,1260 508,1260"/></clipPath>
+<path id="wb" d="M-126 0q64 80 128 0q64 80 128 0q64 80 128 0q64 80 128 0q64 80 128 0q64 80 128 0q64 80 128 0q64 80 128 0q64 80 128 0V600H-126Z"/>
+<path id="wf" d="M-126 0q96 140 192 0q96 140 192 0q96 140 192 0q96 140 192 0q96 140 192 0q96 140 192 0V400H-126Z"/>
+<polygon id="spike" points="434,222 450,30 466,222"/>
+<g id="gull" stroke-linejoin="round">
+<polygon points="-125,-30 -60,-58 0,-8 45,-75 120,-95 70,-35 48,8 88,18 50,38 0,44 -55,62 -38,28 -20,14 -60,-18" fill="#F1ECE1" stroke="#2F4A52" stroke-width="30"/>
+<polygon points="-125,-30 -60,-58 0,-8 45,-75 120,-95 70,-35 48,8 88,18 50,38 0,44 -55,62 -38,28 -20,14 -60,-18" fill="#F1ECE1"/>
+<polygon points="-125,-30 -82,-48.5 -86,-23" fill="#1F4FA3"/>
+<polygon points="120,-95 66,-80.6 84,-52" fill="#1F4FA3"/>
+<polygon points="52,9 88,18 54,36" fill="#A6452A"/>
+</g>
+</defs>
+
+<rect width="900" height="1600" fill="url(#chk)"/>
+
+<g clip-path="url(#inner)">
+<rect x="50" y="50" width="800" height="1500" fill="#9CC5B3"/>
+
+<!-- fan of beams -->
+<polygon points="450,430 1995.5,844.1 2049.8,-1170 -1149.8,-1170 -1095.5,844.1" fill="#E6B81C"/>
+<g fill="#F1ECE1">
+<polygon points="450,430 255,-1158 645,-1158"/>
+<polygon points="450,430 1023.4,-1063.8 1367.8,-880.6"/>
+<polygon points="450,430 1657.5,-619.7 1875.6,-296.4"/>
+<polygon points="450,430 2009,70.1 2049.8,457.9"/>
+<polygon points="450,430 -123.4,-1063.8 -467.8,-880.6"/>
+<polygon points="450,430 -757.5,-619.7 -975.6,-296.4"/>
+<polygon points="450,430 -1109,70.1 -1149.8,457.9"/>
+</g>
+<path d="M-1095.5 844.1L450 430L1995.5 844.1" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<g fill="#A6452A">
+<use href="#spike" transform="rotate(14 450 430)"/>
+<use href="#spike" transform="rotate(42 450 430)"/>
+<use href="#spike" transform="rotate(70 450 430)"/>
+<use href="#spike" transform="rotate(98 450 430)"/>
+<use href="#spike" transform="rotate(-14 450 430)"/>
+<use href="#spike" transform="rotate(-42 450 430)"/>
+<use href="#spike" transform="rotate(-70 450 430)"/>
+<use href="#spike" transform="rotate(-98 450 430)"/>
+</g>
+
+<!-- stepped cloud slabs -->
+<g fill="#F1ECE1">
+<rect x="50" y="780" width="210" height="30"/>
+<rect x="50" y="810" width="140" height="30"/>
+<rect x="630" y="600" width="220" height="30"/>
+<rect x="700" y="630" width="150" height="30"/>
+<rect x="640" y="930" width="210" height="30"/>
+<rect x="710" y="960" width="140" height="30"/>
+</g>
+
+<!-- halo -->
+<circle cx="450" cy="430" r="212" fill="#9CC5B3" stroke="#2F4A52" stroke-width="18"/>
+<circle cx="450" cy="430" r="186" fill="none" stroke="#1F4FA3" stroke-width="34"/>
+<circle cx="450" cy="430" r="186" fill="none" stroke="#F1ECE1" stroke-width="34" stroke-dasharray="32.5 32.4"/>
+<circle cx="450" cy="430" r="162" fill="none" stroke="#2F4A52" stroke-width="16"/>
+
+<!-- distant sea -->
+<g stroke-linejoin="round">
+<use href="#wb" y="1050" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<use href="#wb" y="1078" fill="#1F4FA3"/>
+<use href="#wb" x="64" y="1118" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<use href="#wb" x="64" y="1146" fill="#9CC5B3"/>
+<use href="#wb" y="1186" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<use href="#wb" y="1214" fill="#1F4FA3"/>
+<use href="#wb" x="64" y="1254" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<use href="#wb" x="64" y="1282" fill="#9CC5B3"/>
+</g>
+
+<!-- tower -->
+<g clip-path="url(#tower)">
+<rect x="300" y="600" width="300" height="660" fill="#F1ECE1"/>
+<g fill="#A6452A">
+<rect x="300" y="600" width="300" height="90"/>
+<rect x="300" y="780" width="300" height="90"/>
+<rect x="300" y="960" width="300" height="90"/>
+<rect x="300" y="1140" width="300" height="120"/>
+</g>
+<g clip-path="url(#shade)">
+<rect x="470" y="600" width="140" height="660" fill="#9CC5B3"/>
+<g fill="#1F4FA3">
+<rect x="470" y="600" width="140" height="90"/>
+<rect x="470" y="780" width="140" height="90"/>
+<rect x="470" y="960" width="140" height="90"/>
+<rect x="470" y="1140" width="140" height="120"/>
+</g>
+</g>
+</g>
+<polygon points="370,600 530,600 592,1260 308,1260" fill="none" stroke="#2F4A52" stroke-width="20"/>
+<g fill="#2F4A52">
+<path d="M408 768V724a19 19 0 0 1 38 0V768Z"/>
+<path d="M402 950V902a20 20 0 0 1 40 0V950Z"/>
+<path d="M396 1130V1082a21 21 0 0 1 42 0V1130Z"/>
+</g>
+
+<!-- gallery and lantern -->
+<polygon points="340,590 560,590 532,646 368,646" fill="#E6B81C" stroke="#2F4A52" stroke-width="18" stroke-linejoin="round"/>
+<rect x="384" y="356" width="132" height="200" fill="#E6B81C" stroke="#2F4A52" stroke-width="18"/>
+<circle cx="450" cy="430" r="46" fill="#F1ECE1" stroke="#2F4A52" stroke-width="16"/>
+<circle cx="450" cy="430" r="20" fill="#A6452A"/>
+<path d="M450 476V500" stroke="#2F4A52" stroke-width="18"/>
+<path d="M334 502H566M342 502V560M396 502V560M450 502V560M504 502V560M558 502V560" fill="none" stroke="#2F4A52" stroke-width="16"/>
+<rect x="322" y="552" width="256" height="42" fill="#1F4FA3" stroke="#2F4A52" stroke-width="18" stroke-linejoin="round"/>
+<path d="M450 170V270" stroke="#2F4A52" stroke-width="18"/>
+<polygon points="352,360 392,296 450,262 508,296 548,360" fill="#A6452A" stroke="#2F4A52" stroke-width="18" stroke-linejoin="round"/>
+<polygon points="450,276 498,304 526,350 466,350" fill="#1F4FA3"/>
+<circle cx="450" cy="236" r="22" fill="#E6B81C" stroke="#2F4A52" stroke-width="16"/>
+
+<!-- angular rocks -->
+<g stroke="#2F4A52" stroke-width="18" stroke-linejoin="round">
+<polygon points="90,1460 150,1265 262,1130 240,1460" fill="#A6452A"/>
+<polygon points="150,1265 262,1130 200,1345" fill="#E6B81C"/>
+<polygon points="262,1130 320,1190 350,1460 240,1460" fill="#F1ECE1"/>
+<polygon points="320,1190 385,1235 350,1460" fill="#1F4FA3"/>
+<polygon points="385,1235 455,1195 500,1460 350,1460" fill="#A6452A"/>
+<polygon points="455,1195 535,1245 560,1460 500,1460" fill="#F1ECE1"/>
+<polygon points="535,1245 640,1110 650,1460 560,1460" fill="#1F4FA3"/>
+<polygon points="640,1110 755,1255 720,1460 650,1460" fill="#A6452A"/>
+<polygon points="640,1110 755,1255 690,1330" fill="#E6B81C"/>
+<polygon points="755,1255 815,1460 720,1460" fill="#F1ECE1"/>
+</g>
+
+<!-- foreground waves -->
+<g stroke-linejoin="round">
+<use href="#wf" x="96" y="1330" fill="#F1ECE1" stroke="#2F4A52" stroke-width="18"/>
+<use href="#wf" x="96" y="1364" fill="#1F4FA3"/>
+<use href="#wf" y="1406" fill="#F1ECE1" stroke="#2F4A52" stroke-width="18"/>
+<use href="#wf" y="1440" fill="#9CC5B3"/>
+<use href="#wf" x="96" y="1476" fill="#F1ECE1" stroke="#2F4A52" stroke-width="18"/>
+<use href="#wf" x="96" y="1510" fill="#1F4FA3"/>
+</g>
+
+<!-- gulls -->
+<use href="#gull" transform="translate(208 660)"/>
+<use href="#gull" transform="translate(694 800) scale(-1 1)"/>
+<use href="#gull" transform="translate(206 950)"/>
+</g>
+
+<rect x="58" y="58" width="784" height="1484" fill="none" stroke="#2F4A52" stroke-width="18"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- MIRAZH: a salt-white disc, a cobalt horizon band, a sulfur sun low over it -->
+  <rect width="64" height="64" rx="10" fill="#F1ECE1"/>
+  <rect y="38" width="64" height="8" fill="#1F4FA3"/>
+  <circle cx="40" cy="30" r="9" fill="#E6B81C"/>
+  <rect y="46" width="64" height="18" fill="#CFC6B4"/>
+  <rect x="10" y="22" width="6" height="24" fill="#1B1D1F"/>
+</svg>

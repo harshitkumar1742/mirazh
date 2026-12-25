@@ -1,0 +1,85 @@
+/* Loading sheet: a tide gauge. White bond, flat ink, one cobalt plate (the sea). */
+.ld { position: fixed; inset: 0; z-index: 50; background: #f1ece1; color: #1b1d1f; overflow: hidden; }
+.ld-sheet { position: absolute; left: 0; top: 0; width: calc(100vw / var(--k, 1)); height: calc(100vh / var(--k, 1)); zoom: var(--k, 1);
+  padding: 44px 72px 40px; display: flex; flex-direction: column; }
+.ld-body { flex: 1; display: flex; align-items: center; justify-content: center; gap: 96px; min-height: 0; }
+.ld-gauge { position: relative; margin: 0; width: 480px; height: 540px; flex: none; }
+.ld-gauge > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ld-gauge .bed { stroke: #1b1d1f; stroke-width: 2; }
+.ld-gauge .crack { fill: none; stroke: #8c8474; stroke-width: 1; }
+.ld-gauge .pile { fill: #cfc6b4; stroke: #1b1d1f; stroke-width: 1; }
+.ld-gauge .staff { fill: #f1ece1; stroke: #1b1d1f; stroke-width: 1.5; }
+.ld-gauge .blk { fill: #1b1d1f; } .ld-gauge .blk2 { fill: #c8321e; }
+.ld-gauge .grad text { font: 400 11px 'Martian Mono', monospace; fill: #1b1d1f; }
+/* the tide line: the white band every man-made thing in Mirazh carries */
+.ld-gauge .tide { fill: #f1ece1; stroke: #1b1d1f; stroke-width: .6; }
+/* the sea: one flat cobalt plate, hatched, printed over the drawing (multiply), falling */
+.ld-sea { position: absolute; left: 0; right: 0; top: 100px; height: 418px; overflow: hidden; mix-blend-mode: multiply; }
+.ld-water { position: absolute; inset: 0; transition: transform 2.2s linear; will-change: transform;
+  background: repeating-linear-gradient(135deg, rgba(31, 79, 163, .62) 0 1.2px, rgba(31, 79, 163, .2) 1.2px 6px); }
+.ld-water svg { position: absolute; left: 0; top: -11px; width: 100%; height: 12px; fill: rgba(31, 79, 163, .2); stroke: #1f4fa3; stroke-width: 1.2; }
+.ld-text { position: relative; width: 560px; }
+.ld-text h1 { margin: 14px 0 0; font: 900 112px/.84 'Sofia Sans Extra Condensed', sans-serif; letter-spacing: .005em; text-transform: uppercase;
+  text-shadow: 2px 1.5px 0 rgba(166, 69, 42, .3); }
+.ld-stamp { position: absolute; left: 150px; top: 210px; padding: 10px 18px 7px; border: 4px solid #1f4fa3; color: #1f4fa3; rotate: -8deg; text-align: center;
+  mix-blend-mode: multiply; visibility: hidden; -webkit-mask: var(--stamp, none) 0 0 / 220px; mask: var(--stamp, none) 0 0 / 220px; }
+.ld-stamp span { display: block; font: 900 58px/.9 'Sofia Sans Extra Condensed', sans-serif; letter-spacing: .08em; }
+.ld.stamped .ld-stamp { visibility: visible; animation: ld-slam 110ms steps(2, jump-end) both; }
+@keyframes ld-slam { 0% { scale: 1.6; } 100% { scale: 1; } }
+.ld.lifted { animation: ld-lift 180ms steps(3, jump-end) both; }
+@keyframes ld-lift { 100% { translate: 0 -100%; } }
+body.calm .ld.lifted { animation: none; visibility: hidden; }
+body.calm .ld.stamped .ld-stamp { animation: none; }
+/* --- comic-book loading sheet (user, 22 Dec: "too plain, make it more comic") --- */
+.ld { background:
+    radial-gradient(circle at 1.5px 1.5px, rgba(239, 232, 218, .10) 1.2px, transparent 1.6px) 0 0 / 9px 9px,
+    repeating-conic-gradient(from 0deg at 34% 52%, #1d3236 0deg 7deg, #16272b 7deg 14deg);
+  color: #efe8da; }
+/* the gauge sits in a hard-inked comic panel, a little off true */
+.ld-gauge { background: #efe8da; border: 6px solid #0b1214; box-shadow: 12px 12px 0 #0b1214; rotate: -2.5deg; padding: 0; overflow: hidden; }
+.ld-gauge .pile { fill: #c9bfa9; stroke: #0b1214; stroke-width: 2; }
+.ld-gauge .staff { stroke: #0b1214; stroke-width: 2.5; }
+.ld-gauge .blk2 { fill: #a6452a; }
+.ld-water { background: repeating-radial-gradient(circle at 3px 3px, rgba(22, 60, 92, .78) 0 2.2px, rgba(22, 60, 92, .35) 2.4px 6px); }
+.ld-water svg { fill: rgba(22, 60, 92, .45); stroke: #0b1214; stroke-width: 2.4; }
+/* title as a caption box: ochre paper, heavy ink border, hard shadow */
+.ld-text { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+.ld-cap { background: #0b1214; color: #efe8da; font: 900 22px/1 'Sofia Sans Extra Condensed', sans-serif; letter-spacing: .14em; text-transform: uppercase; padding: 8px 14px 6px; rotate: -1.5deg; position: relative; z-index: 1; margin-left: -6px; }
+.ld-text h1 { margin: 0; background: #d9a441; color: #0b1214; padding: 20px 28px 16px; border: 6px solid #0b1214; box-shadow: 12px 12px 0 #0b1214; rotate: 1.5deg;
+  font: 900 116px/.84 'Sofia Sans Extra Condensed', sans-serif; text-shadow: 4px 4px 0 rgba(239, 232, 218, .55); }
+/* a sound effect: the sea coming in */
+.ld-burst { position: absolute; right: -40px; top: -70px; width: 190px; height: 170px; display: grid; place-items: center; rotate: 12deg;
+  background: #a6452a; filter: drop-shadow(6px 6px 0 #0b1214);
+  clip-path: polygon(50% 0%, 61% 22%, 86% 8%, 80% 34%, 100% 42%, 81% 56%, 96% 80%, 70% 74%, 62% 100%, 48% 79%, 30% 98%, 27% 72%, 2% 82%, 17% 58%, 0% 40%, 22% 32%, 12% 8%, 38% 20%);
+  animation: ld-wobble 900ms ease-in-out infinite alternate; }
+.ld-burst span { font: 900 46px/1 'Sofia Sans Extra Condensed', sans-serif; color: #efe8da; letter-spacing: .04em; -webkit-text-stroke: 2px #0b1214; rotate: -6deg; }
+@keyframes ld-wobble { from { scale: .94; rotate: 10deg; } to { scale: 1.06; rotate: 15deg; } }
+body.calm .ld-burst { animation: none; }
+
+/* --- dark, frightening, sad (user, 22 Dec: "looks like a comedy poster") --- */
+.ld { background:
+    radial-gradient(ellipse at 38% 50%, rgba(90, 30, 27, .22) 0%, rgba(0, 0, 0, 0) 55%),
+    radial-gradient(circle at 1px 1px, rgba(239, 232, 218, .05) 1px, transparent 1.4px) 0 0 / 5px 5px,
+    radial-gradient(ellipse at 50% 50%, #142124 0%, #070b0c 78%);
+  color: #cfc7b8; }
+.ld::after { content: ''; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 260px 80px rgba(0, 0, 0, .85); animation: ld-breathe 5s ease-in-out infinite alternate; }
+@keyframes ld-breathe { from { opacity: .85; } to { opacity: 1; } }
+/* the gauge: an old photograph pinned in the dark, bleached, the sea coming in dark red */
+.ld-gauge { background: #b9b1a1; border: 0; box-shadow: 0 30px 60px rgba(0, 0, 0, .8), 0 0 0 10px #d8d0c0; rotate: -3deg; filter: sepia(.35) contrast(1.1) brightness(.78); }
+.ld-gauge .pile { fill: #8f877a; stroke: #1b1d1f; stroke-width: 1.4; }
+.ld-gauge .blk2 { fill: #5a1e1b; }
+.ld-water { background: repeating-linear-gradient(180deg, rgba(60, 14, 12, .82) 0 3px, rgba(40, 10, 9, .66) 3px 6px); }
+.ld-water svg { fill: rgba(60, 14, 12, .6); stroke: #1b0808; stroke-width: 1.6; }
+/* the words: quiet, faded, alone */
+.ld-cap { background: none; color: #7d877f; font: 400 16px/1 'Martian Mono', monospace; letter-spacing: .32em; text-transform: uppercase; padding: 0 0 18px; rotate: 0deg; margin: 0; }
+.ld-text h1 { background: none; border: 0; box-shadow: none; rotate: 0deg; padding: 0; color: #d8d0c0;
+  font: italic 400 92px/1 'Old Standard TT', serif; letter-spacing: -.01em; text-transform: none;
+  text-shadow: 0 0 40px rgba(90, 30, 27, .55), 0 2px 0 rgba(0, 0, 0, .6); animation: ld-fade 3.2s ease-in-out infinite alternate; }
+@keyframes ld-fade { from { opacity: .72; } to { opacity: 1; } }
+body.calm .ld::after, body.calm .ld-text h1 { animation: none; }
+/* a thin horizontal loader under the title (user: the gauge and the caption were too much) */
+.ld-body { justify-content: center; }
+.ld-text { width: auto; align-items: center; text-align: center; }
+.ld-text h1 { font-size: 84px; }
+.ld-bar { position: relative; width: 420px; height: 3px; margin-top: 34px; background: rgba(216, 208, 192, .14); overflow: hidden; }
+.ld-bar .ld-water { position: absolute; inset: 0; background: linear-gradient(90deg, #5a1e1b, #a6452a 70%, #d8d0c0); transform-origin: left center; transform: scaleX(0); transition: transform 2.2s linear; }

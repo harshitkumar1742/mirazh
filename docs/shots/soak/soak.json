@@ -1,0 +1,414 @@
+{
+  "url": "http://localhost:5179",
+  "points": 21,
+  "fell": [],
+  "stuck": [
+    "spawn-avenue",
+    "mikro-avenue",
+    "mikro-east",
+    "mikro-west",
+    "mikro-north-edge",
+    "terraces-road",
+    "lighthouse-road",
+    "corniche-east",
+    "corniche-west",
+    "port-road",
+    "port-yards",
+    "ramp-centre-down",
+    "ramp-west-down",
+    "pier-deck",
+    "floor-by-wall",
+    "floor-trawler",
+    "floor-freighter",
+    "floor-brine-pool",
+    "floor-ferry",
+    "floor-far",
+    "coast-highway-west"
+  ],
+  "errors": [],
+  "warnings": [
+    "THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed."
+  ],
+  "pageErrors": [],
+  "failedRequests": [],
+  "results": [
+    {
+      "name": "spawn-avenue",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        4,
+        1.5,
+        -70
+      ],
+      "kmh": 0,
+      "fpsMin": 33,
+      "fpsAvg": 35,
+      "calls": 534,
+      "tris": 1367111
+    },
+    {
+      "name": "mikro-avenue",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -92,
+        1.5,
+        -400
+      ],
+      "kmh": 0,
+      "fpsMin": 28,
+      "fpsAvg": 31,
+      "calls": 419,
+      "tris": 2283073
+    },
+    {
+      "name": "mikro-east",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        196,
+        1.5,
+        -560
+      ],
+      "kmh": 0,
+      "fpsMin": 30,
+      "fpsAvg": 33,
+      "calls": 290,
+      "tris": 1611642
+    },
+    {
+      "name": "mikro-west",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -284,
+        1.5,
+        -620
+      ],
+      "kmh": 0,
+      "fpsMin": 32,
+      "fpsAvg": 34,
+      "calls": 258,
+      "tris": 1307627
+    },
+    {
+      "name": "mikro-north-edge",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        0,
+        1.5,
+        -735
+      ],
+      "kmh": 0,
+      "fpsMin": 33,
+      "fpsAvg": 33,
+      "calls": 292,
+      "tris": 1547269
+    },
+    {
+      "name": "terraces-road",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        100,
+        1.5,
+        -180
+      ],
+      "kmh": 0,
+      "fpsMin": 27,
+      "fpsAvg": 29,
+      "calls": 516,
+      "tris": 2203982
+    },
+    {
+      "name": "lighthouse-road",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        196,
+        1.5,
+        -150
+      ],
+      "kmh": 0,
+      "fpsMin": 28,
+      "fpsAvg": 28,
+      "calls": 453,
+      "tris": 1793392
+    },
+    {
+      "name": "corniche-east",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        300,
+        1.5,
+        -14
+      ],
+      "kmh": 0,
+      "fpsMin": 25,
+      "fpsAvg": 32,
+      "calls": 644,
+      "tris": 1363814
+    },
+    {
+      "name": "corniche-west",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -300,
+        1.5,
+        -14
+      ],
+      "kmh": 0,
+      "fpsMin": 29,
+      "fpsAvg": 31,
+      "calls": 734,
+      "tris": 1490790
+    },
+    {
+      "name": "port-road",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -188,
+        1.5,
+        -100
+      ],
+      "kmh": 0,
+      "fpsMin": 27,
+      "fpsAvg": 28,
+      "calls": 476,
+      "tris": 2033507
+    },
+    {
+      "name": "port-yards",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -284,
+        1.5,
+        -190
+      ],
+      "kmh": 0,
+      "fpsMin": 31,
+      "fpsAvg": 31,
+      "calls": 440,
+      "tris": 1519836
+    },
+    {
+      "name": "ramp-centre-down",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        4,
+        1.5,
+        -10
+      ],
+      "kmh": 0,
+      "fpsMin": 28,
+      "fpsAvg": 31,
+      "calls": 524,
+      "tris": 1180921
+    },
+    {
+      "name": "ramp-west-down",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -188,
+        1.5,
+        -10
+      ],
+      "kmh": 0,
+      "fpsMin": 34,
+      "fpsAvg": 35,
+      "calls": 399,
+      "tris": 1080034
+    },
+    {
+      "name": "pier-deck",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.2,
+      "end": [
+        150,
+        1.2,
+        20
+      ],
+      "kmh": 0,
+      "fpsMin": 33,
+      "fpsAvg": 34,
+      "calls": 412,
+      "tris": 964723
+    },
+    {
+      "name": "floor-by-wall",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": -3,
+      "end": [
+        60,
+        -3,
+        60
+      ],
+      "kmh": 0,
+      "fpsMin": 27,
+      "fpsAvg": 28,
+      "calls": 494,
+      "tris": 1084951
+    },
+    {
+      "name": "floor-trawler",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": -3,
+      "end": [
+        -240,
+        -3,
+        110
+      ],
+      "kmh": 0,
+      "fpsMin": 31,
+      "fpsAvg": 33,
+      "calls": 340,
+      "tris": 866703
+    },
+    {
+      "name": "floor-freighter",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": -3,
+      "end": [
+        -10,
+        -3,
+        640
+      ],
+      "kmh": 0,
+      "fpsMin": 33,
+      "fpsAvg": 34,
+      "calls": 170,
+      "tris": 518004
+    },
+    {
+      "name": "floor-brine-pool",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": -3,
+      "end": [
+        240,
+        -3,
+        380
+      ],
+      "kmh": 0,
+      "fpsMin": 38,
+      "fpsAvg": 40,
+      "calls": 170,
+      "tris": 450413
+    },
+    {
+      "name": "floor-ferry",
+      "t": 0.3,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": -3,
+      "end": [
+        760,
+        -3,
+        470
+      ],
+      "kmh": 0,
+      "fpsMin": 36,
+      "fpsAvg": 37,
+      "calls": 122,
+      "tris": 329601
+    },
+    {
+      "name": "floor-far",
+      "t": 0.55,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": -1,
+      "end": [
+        0,
+        -1,
+        1800
+      ],
+      "kmh": 0,
+      "fpsMin": 35,
+      "fpsAvg": 37,
+      "calls": 114,
+      "tris": 331874
+    },
+    {
+      "name": "coast-highway-west",
+      "t": 0.9,
+      "fell": false,
+      "stuck": true,
+      "moved": 0,
+      "minY": 1.5,
+      "end": [
+        -1200,
+        1.5,
+        -14
+      ],
+      "kmh": 0,
+      "fpsMin": 31,
+      "fpsAvg": 35,
+      "calls": 764,
+      "tris": 971172
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "category": "portraits",
+  "$comment": "Dialogue portraits for mission characters (art doc §2.6, prompt 6). Procedural fallback is a deliberate silhouette dossier card; an image model replaces them with hand-tinted photographs.",
+  "defaults": {
+    "aspect": "4:5",
+    "size": [
+      800,
+      1000
+    ],
+    "format": "webp",
+    "suffix": "portrait",
+    "refs": [
+      "palette-card",
+      "studio-portrait"
+    ],
+    "claude": {
+      "texture": "litho",
+      "viewBox": [
+        800,
+        1000
+      ],
+      "brief": "4:5 cabinet-card portrait: a thin salt/cream border (about 24 px) around a plain painted backdrop in the colour named in the brief; head and shoulders, three-quarter view, face built from 4-6 flat planes of tone (light, mid, shadowTeal shadow) like a screenprinted hand-tinted photo, with real anatomy and a specific personality. NOT a cartoon, NOT an emoji, NOT a faceless silhouette."
+    }
+  },
+  "assets": [
+    {
+      "name": "fixer",
+      "title": "The fixer",
+      "procedural": {
+        "kind": "portrait",
+        "params": {
+          "character": "fixer"
+        }
+      },
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A wiry man in his late thirties, slicked-back hair, small dark sunglasses, open-collared apricot shirt under a pale linen jacket, a faint knowing smile. Plain painted backdrop in faded sky blue. Head and shoulders."
+    },
+    {
+      "name": "harbour-pilot",
+      "title": "The harbour pilot",
+      "procedural": {
+        "kind": "portrait",
+        "params": {
+          "character": "harbour-pilot"
+        }
+      },
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A woman in her fifties, harbour pilot's cap with a small brass badge, grey hair, weathered face, navy roll-neck, direct calm gaze. Plain painted backdrop in mint green. Head and shoulders."
+    },
+    {
+      "name": "authority-captain",
+      "title": "The Authority captain",
+      "procedural": {
+        "kind": "portrait",
+        "params": {
+          "character": "authority-captain"
+        }
+      },
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A heavy-set harbour authority captain in his fifties, tall peaked cap with a yellow band, dark teal tunic with yellow epaulettes, thick moustache, unimpressed stare. Plain painted backdrop in bone grey. Head and shoulders."
+    },
+    {
+      "name": "mechanic",
+      "title": "The mechanic",
+      "procedural": {
+        "kind": "portrait",
+        "params": {
+          "character": "mechanic"
+        }
+      },
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A young woman mechanic, rust-red headscarf knotted at the top, welding goggles pushed up on the forehead, mint overalls, a smudge of grease on one cheek, amused expression. Plain painted backdrop in apricot. Head and shoulders."
+    },
+    {
+      "name": "protagonist",
+      "title": "The driver",
+      "procedural": {
+        "kind": "portrait",
+        "params": {
+          "character": "protagonist"
+        }
+      },
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A driver in their late twenties, close-cropped dark hair, sulfur-yellow work jacket with the collar up, sun-browned face, guarded steady gaze. Plain painted backdrop in cream. Head and shoulders."
+    },
+    {
+      "name": "syndicate-boss",
+      "title": "The syndicate boss",
+      "procedural": {
+        "kind": "portrait",
+        "params": {
+          "character": "syndicate-boss"
+        }
+      },
+      "prompt": "Studio portrait from a small-town photo studio, hand-tinted black-and-white photograph with aniline dyes, colour slightly misregistered. A broad bald man in his sixties, round wire spectacles, cream suit with a cobalt tie, heavy rings, a patient, unreadable expression. Plain painted backdrop in faded rust. Head and shoulders."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+/* Full-screen paperwork: chart (M), archive (P), pause / controls (Esc). */
+
+/* ---------- chart ---------- */
+.chart { position: fixed; inset: 0; z-index: 12; display: none; pointer-events: auto; background: var(--salt); --fx: 0px; --fy: 30px; --fr: 0deg; }
+.chart.on { display: block; }
+.ch-base, .ch-over { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ch-side { position: absolute; top: 44px; right: 44px; bottom: 44px; width: 316px; padding: 0 0 0 26px; border-left: 3px double var(--ink); display: flex; flex-direction: column; gap: 14px; }
+
+.cs-title { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 10px 0 12px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.cs-title small { font: 800 13px/1 var(--sign); letter-spacing: .5em; margin-left: .5em; }
+.cs-title b { font: 900 72px/.86 var(--sign); letter-spacing: .1em; margin: 6px 0 6px .1em; }
+.cs-title i { font: italic 400 14px/1.3 var(--text); }
+
+.cs-stamp { align-self: flex-start; margin: 4px 0 10px 30px; transform: rotate(-6deg); border: 3px solid var(--cobalt); color: var(--cobalt); padding: 5px 12px 4px; display: flex; flex-direction: column; align-items: center; mix-blend-mode: multiply;
+  -webkit-mask: var(--stamp) 0 0 / 200px; mask: var(--stamp) 0 0 / 200px; }
+.cs-stamp span { font: 900 26px/1 var(--sign); letter-spacing: .2em; }
+.cs-stamp small { font: 800 12px/1 var(--sign); letter-spacing: .24em; margin-top: 2px; }
+.cs-h { font: 900 12px/1 var(--sign); letter-spacing: .34em; border-bottom: 1px solid var(--ink); padding-bottom: 5px; margin-bottom: 4px; }
+.cs-legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 10px; font: 400 12px/1.1 var(--text); }
+.cs-legend li { display: flex; align-items: center; gap: 8px; }
+.sw { width: 26px; height: 12px; flex: none; display: inline-block; border: 1px solid var(--ink); }
+
+.sw-you { border: 0; }
+.sw svg { width: 100%; height: 100%; fill: none; stroke: var(--ink); stroke-width: 1.4; }
+.sw-you svg { fill: var(--ink); stroke: none; width: 14px; }
+
+.sw-obj { width: 14px; height: 14px; border-radius: 50%; background: var(--sulfur); border-width: 1.5px; }
+.cs-obj { display: flex; flex-direction: column; gap: 4px; }
+.cs-obj b { font: 900 24px/.95 var(--sign); text-transform: uppercase; }
+.cs-obj i { font: italic 400 13px/1.2 var(--text); }
+.cs-obj .mono { font-size: 11px; color: var(--asphalt); margin-top: 2px; }
+.cs-scale { margin-top: auto; }
+.cs-scale .bar { display: flex; height: 6px; border: 1px solid var(--ink); }
+.cs-scale .bar i { flex: 1; }
+.cs-scale .bar i:nth-child(odd) { background: var(--ink); }
+.cs-scale .lab { display: flex; justify-content: space-between; font: 400 11px/1 var(--mono); margin-top: 4px; width: 100%; }
+.cs-keys { display: flex; justify-content: space-between; align-items: center; font: 800 12px/1 var(--sign); letter-spacing: .18em; border-top: 1px solid var(--ink); padding-top: 9px; }
+.cs-keys .mono { display: none; }
+
+.cs-title b { text-shadow: 2px 1.5px 0 rgba(166, 69, 42, .3); -webkit-text-stroke: .4px currentColor; }
+
+/* ---------- round 6: the chart's side panel is its own margin cartouche ---------- */
+.ch-side { border-left: 0; padding: 18px 22px 16px; background: var(--bond) var(--paper); box-shadow: inset 0 0 0 1.4px var(--ink), inset 0 0 0 5px var(--bond), inset 0 0 0 5.6px var(--ink); }
+.cs-title { border-top: 3px double var(--ink); border-bottom: 3px double var(--ink); }
+
+.ch-side { gap: 10px; }
+
